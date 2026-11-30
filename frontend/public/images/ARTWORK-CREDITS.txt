@@ -1,0 +1,12 @@
+Nataraja artwork
+================
+
+File: nataraja-login.jpg
+Title: Bronze statue of Nataraja
+Photographer: Natasha Khaitan
+Source: https://commons.wikimedia.org/wiki/File:Bronze_statue_of_Nataraja.jpg
+License: Creative Commons Attribution-ShareAlike 4.0 International
+License URL: https://creativecommons.org/licenses/by-sa/4.0/
+
+The image is cropped to reduce the museum placard. The login page applies a
+warm color treatment and fade in CSS.
