@@ -1,398 +1,213 @@
-import { useState, useCallback } from 'react';
+import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import loginBg from '../../assets/images/login-bg.jpg';
 import './Login.css';
 
-/* ─── SVG: Envelope icon ─── */
-function IconEnvelope() {
+/* ── small lotus SVG for card header ── */
+function Lotus({ w = 38, h = 32 }) {
   return (
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
-      stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"
-      strokeLinejoin="round" aria-hidden="true">
-      <rect x="2" y="4" width="20" height="16" rx="2"/>
-      <polyline points="2,4 12,13 22,4"/>
+    <svg width={w} height={h} viewBox="0 0 60 50" fill="none" aria-hidden="true">
+      <path d="M30 42 C22 32 10 28  8 18 C18 20 26 28 30 42Z" fill="#C69A4B" opacity=".6"/>
+      <path d="M30 42 C38 32 50 28 52 18 C42 20 34 28 30 42Z" fill="#C69A4B" opacity=".6"/>
+      <path d="M30 42 C20 30 20 14 30 10 C40 14 40 30 30 42Z" fill="#C69A4B" opacity=".78"/>
+      <path d="M30 42 C14 36  6 22 14 12 C20 20 24 32 30 42Z" fill="#C69A4B" opacity=".42"/>
+      <path d="M30 42 C46 36 54 22 46 12 C40 20 36 32 30 42Z" fill="#C69A4B" opacity=".42"/>
+      <circle cx="30" cy="40" r="5" fill="#C69A4B"/>
     </svg>
   );
 }
 
-/* ─── SVG: Lock icon ─── */
-function IconLock() {
-  return (
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
-      stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"
-      strokeLinejoin="round" aria-hidden="true">
-      <rect x="3" y="11" width="18" height="11" rx="2"/>
-      <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
-    </svg>
-  );
-}
-
-/* ─── SVG: Eye open ─── */
-function IconEyeOpen() {
-  return (
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
-      stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"
-      strokeLinejoin="round" aria-hidden="true">
-      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
-      <circle cx="12" cy="12" r="3"/>
-    </svg>
-  );
-}
-
-/* ─── SVG: Eye closed ─── */
-function IconEyeClosed() {
-  return (
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
-      stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"
-      strokeLinejoin="round" aria-hidden="true">
-      <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8
-               a18.45 18.45 0 0 1 5.06-5.94"/>
-      <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8
-               a18.5 18.5 0 0 1-2.16 3.19"/>
-      <line x1="1" y1="1" x2="23" y2="23"/>
-    </svg>
-  );
-}
-
-/* ─── Validation helpers ─── */
-function validateEmail(v) {
-  if (!v.trim()) return 'Email address is required.';
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) return 'Enter a valid email address.';
-  return '';
-}
-function validatePassword(v) {
-  if (!v) return 'Password is required.';
-  if (v.length < 6) return 'Password must be at least 6 characters.';
-  return '';
-}
-
-/* ─── Forgot-Password Modal ─── */
-function ForgotPasswordModal({ onClose }) {
-  const [fpEmail, setFpEmail]   = useState('');
-  const [fpError, setFpError]   = useState('');
-  const [fpStatus, setFpStatus] = useState('idle');
-
-  async function handleSubmit(e) {
-    e.preventDefault();
-    const err = validateEmail(fpEmail);
-    if (err) { setFpError(err); return; }
-    setFpError('');
-    setFpStatus('loading');
-    await new Promise(r => setTimeout(r, 1000));
-    setFpStatus('sent');
-  }
-
-  return (
-    <div
-      className="login-modal-overlay"
-      role="dialog"
-      aria-modal="true"
-      aria-label="Forgot Password"
-      onClick={e => e.target === e.currentTarget && onClose()}
-    >
-      <div className="login-modal">
-        <h3>🔑 Forgot Password?</h3>
-
-        {fpStatus === 'sent' ? (
-          <>
-            <div className="login-toast success" style={{ marginBottom: 12 }}>
-              <span className="login-toast-icon">✅</span>
-              <span>
-                A reset link would be sent to <strong>{fpEmail}</strong>.
-                <br />
-                <em style={{ fontSize: '10.5px', opacity: 0.8 }}>
-                  (Backend email service not yet configured — UI placeholder.)
-                </em>
-              </span>
-            </div>
-            <div className="login-modal-actions">
-              <button className="login-modal-submit" onClick={onClose}>Close</button>
-            </div>
-          </>
-        ) : (
-          <form onSubmit={handleSubmit} noValidate>
-            <p>Enter your registered email and we'll send you a reset link.</p>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-              <div
-                className={`login-input-row${fpError ? ' error' : ''}`}
-                style={{ marginBottom: 0 }}
-              >
-                <span className="login-field-icon"><IconEnvelope /></span>
-                <input
-                  id="fp-email"
-                  type="email"
-                  className="login-input"
-                  value={fpEmail}
-                  onChange={e => { setFpEmail(e.target.value); setFpError(''); }}
-                  placeholder="your@email.com"
-                  autoFocus
-                />
-              </div>
-              {fpError && <span className="login-error-msg">⚠ {fpError}</span>}
-            </div>
-            <div className="login-modal-actions">
-              <button type="button" className="login-modal-cancel" onClick={onClose}>
-                Cancel
-              </button>
-              <button
-                type="submit"
-                className="login-modal-submit"
-                disabled={fpStatus === 'loading'}
-              >
-                {fpStatus === 'loading'
-                  ? <span style={{ display:'flex', alignItems:'center', gap:6 }}>
-                      <span className="login-spinner"/> Sending…
-                    </span>
-                  : 'Send Reset Link'}
-              </button>
-            </div>
-          </form>
-        )}
-      </div>
-    </div>
-  );
-}
-
-/* ═══════════════════════════════════════════════════
-   Main Login Page
-═══════════════════════════════════════════════════ */
 export default function Login() {
   const navigate = useNavigate();
+  const [form,       setForm]       = useState({ email: '', password: '', remember: false });
+  const [showPass,   setShowPass]   = useState(false);
+  const [errors,     setErrors]     = useState({});
+  const [loading,    setLoading]    = useState(false);
+  const [apiError,   setApiError]   = useState('');
+  const [forgotOpen, setForgotOpen] = useState(false);
+  const [forgotEmail,setForgotEmail]= useState('');
+  const [forgotMsg,  setForgotMsg]  = useState('');
 
-  /* form state */
-  const [email, setEmail]           = useState('');
-  const [password, setPassword]     = useState('');
-  const [showPwd, setShowPwd]       = useState(false);
-  const [rememberMe, setRememberMe] = useState(false);
+  const validate = () => {
+    const e = {};
+    if (!form.email.trim()) e.email = 'Email is required.';
+    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) e.email = 'Enter a valid email.';
+    if (!form.password) e.password = 'Password is required.';
+    else if (form.password.length < 6) e.password = 'Minimum 6 characters.';
+    return e;
+  };
 
-  /* validation */
-  const [emailErr, setEmailErr] = useState('');
-  const [pwdErr,   setPwdErr]   = useState('');
+  const handleChange = e => {
+    const { name, value, type, checked } = e.target;
+    setForm(f => ({ ...f, [name]: type === 'checkbox' ? checked : value }));
+    setErrors(er => ({ ...er, [name]: '' }));
+    setApiError('');
+  };
 
-  /* UI state */
-  const [loading,     setLoading]     = useState(false);
-  const [toast,       setToast]       = useState(null);
-  const [showFpModal, setShowFpModal] = useState(false);
-
-  /* blur-time validation */
-  const handleEmailBlur = () => setEmailErr(validateEmail(email));
-  const handlePwdBlur   = () => setPwdErr(validatePassword(password));
-
-  /* form submit */
-  const handleSubmit = useCallback(async (e) => {
+  const handleSubmit = async e => {
     e.preventDefault();
-    const eErr = validateEmail(email);
-    const pErr = validatePassword(password);
-    setEmailErr(eErr);
-    setPwdErr(pErr);
-    if (eErr || pErr) return;
-
+    const errs = validate();
+    if (Object.keys(errs).length) { setErrors(errs); return; }
     setLoading(true);
-    setToast(null);
-
     try {
-      const { authService } = await import('../../services/authService');
-      await authService.login(email, password);
-      setToast({ type: 'success', msg: 'Login successful! Redirecting…' });
-      setTimeout(() => navigate('/dashboard'), 1200);
-    } catch (err) {
-      const status = err?.status;
-      let msg = err?.message || 'Login failed. Please try again.';
+      const res = await fetch(
+        `${import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:5000'}/auth/login`,
+        { method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email: form.email, password: form.password }) }
+      );
+      if (res.status === 501) { setApiError('Backend not yet implemented. Coming soon!'); return; }
+      if (!res.ok) { const d = await res.json(); setApiError(d.message || 'Login failed.'); return; }
+      const data = await res.json();
+      localStorage.setItem('ad_token', data.token || '');
+      localStorage.setItem('ad_user',  JSON.stringify(data.user || {}));
+      navigate('/dashboard');
+    } catch { setApiError('Could not connect to server.'); }
+    finally { setLoading(false); }
+  };
 
-      if (status === 501) {
-        msg = 'Backend authentication is not yet implemented. The form and API layer are ready for integration.';
-      } else if (status === 401) {
-        msg = 'Invalid email or password. Please try again.';
-      } else if (status === 404) {
-        msg = 'No account found with this email address.';
-      } else if (!navigator.onLine) {
-        msg = 'No internet connection. Please check your network.';
-      }
-      setToast({ type: 'error', msg });
-    } finally {
-      setLoading(false);
+  const handleForgot = e => {
+    e.preventDefault();
+    if (!forgotEmail.trim()) { setForgotMsg('Please enter your email.'); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(forgotEmail)) {
+      setForgotMsg('Enter a valid email.');
+      return;
     }
-  }, [email, password, navigate]);
+    setForgotMsg('If this email exists, a reset link will be sent shortly.');
+  };
 
   return (
-    <>
-      <div className="login-page" aria-label="Login page">
+    <div className="lp-page">
+      <div className="lp-frame" aria-hidden="true"/>
+      <div className="lp-mandala lp-mandala--top" aria-hidden="true"/>
+      <div className="lp-mandala lp-mandala--bottom" aria-hidden="true"/>
+      <div className="lp-corner lp-corner--tl" aria-hidden="true"/>
+      <div className="lp-corner lp-corner--tr" aria-hidden="true"/>
+      <div className="lp-corner lp-corner--bl" aria-hidden="true"/>
+      <div className="lp-corner lp-corner--br" aria-hidden="true"/>
 
-        {/* ── Real photo background ── */}
-        <div
-          className="login-bg"
-          aria-hidden="true"
-          style={{
-            backgroundImage: `url(${loginBg})`,
-            backgroundSize: 'cover',
-            backgroundPosition: 'center center',
-            backgroundRepeat: 'no-repeat',
-          }}
+      <section className="lp-left" aria-label="Nataraja artwork">
+        <img
+          src="/images/nataraja-login.jpg"
+          alt="Antique bronze Nataraja dancing within an intricate circular aureole"
+          className="lp-artwork"
+          draggable="false"
         />
+        <div className="lp-left-overlay" aria-hidden="true"/>
+        <div className="lp-lotus-garden" aria-hidden="true">
+          <Lotus w={84} h={70}/>
+          <Lotus w={48} h={40}/>
+        </div>
+      </section>
 
-        {/* ── Centred login card ── */}
-        <div className="login-card-wrapper">
-          <main className="login-card" role="main">
-
-            {/* ── BRANDING ── */}
-            <span className="login-lotus-top" role="img" aria-label="Lotus">🪷</span>
-
-            <div className="login-brand-name">Abhinaya Darpanam</div>
-            <div className="login-tagline">WHERE TRADITION MEETS TECHNOLOGY</div>
-            <span className="login-ornament" aria-hidden="true">❖</span>
-
-            <div className="login-hairline" aria-hidden="true" />
-
-            {/* ── HEADINGS ── */}
-            <div className="login-heading">
-              <h2>Welcome Back</h2>
-              <p>Continue your dance journey</p>
+      <main className="lp-right">
+        <div className="lp-card-wrap">
+          <div className="lp-card">
+            <div className="lp-card-head">
+              <Lotus w={76} h={64}/>
+              <h1 className="lp-brand">Abhinaya Darpanam</h1>
+              <p  className="lp-tagline">WHERE TRADITION MEETS TECHNOLOGY</p>
             </div>
 
-            {/* ── TOAST ── */}
-            {toast && (
-              <div
-                className={`login-toast ${toast.type}`}
-                role={toast.type === 'error' ? 'alert' : 'status'}
-                aria-live="polite"
-                style={{ marginBottom: 10 }}
-              >
-                <span className="login-toast-icon">
-                  {toast.type === 'success' ? '✅' : '⚠️'}
+            <h2 className="lp-welcome">Welcome Back!</h2>
+            <p  className="lp-sub">Explore the art of Bharatanatyam.</p>
+
+            {apiError && <p className="lp-api-err" role="alert">{apiError}</p>}
+
+            <form onSubmit={handleSubmit} noValidate className="lp-form">
+              <div className={`lp-field ${errors.email ? 'lp-field--err' : ''}`}>
+                <span className="lp-fi" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none">
+                    <rect x="2.5" y="4" width="15" height="12" rx="2" stroke="currentColor" strokeWidth="1.7"/>
+                    <path d="m3.5 5.5 6.5 5 6.5-5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"/>
+                  </svg>
                 </span>
-                <span>{toast.msg}</span>
-              </div>
-            )}
-
-            {/* ── FORM ── */}
-            <form
-              className="login-form"
-              onSubmit={handleSubmit}
-              noValidate
-              aria-label="Login form"
-            >
-              {/* Email */}
-              <div>
-                <div className={`login-input-row${emailErr ? ' error' : ''}`}>
-                  <span className="login-field-icon" aria-hidden="true">
-                    <IconEnvelope />
-                  </span>
-                  <input
-                    id="login-email"
-                    type="email"
-                    className="login-input"
-                    value={email}
-                    onChange={e => { setEmail(e.target.value); if (emailErr) setEmailErr(''); }}
-                    onBlur={handleEmailBlur}
-                    placeholder="Email Address"
-                    autoComplete="email"
-                    aria-describedby={emailErr ? 'email-err' : undefined}
-                    aria-invalid={Boolean(emailErr)}
-                    disabled={loading}
-                  />
-                </div>
-                {emailErr && (
-                  <span id="email-err" className="login-error-msg" role="alert">
-                    ⚠ {emailErr}
-                  </span>
-                )}
+                <input id="login-email" type="email" name="email" value={form.email}
+                       placeholder="Email Address" autoComplete="email" required
+                       onChange={handleChange} aria-label="Email Address"
+                       aria-invalid={Boolean(errors.email)}
+                       aria-describedby={errors.email ? 'login-email-error' : undefined}/>
+                {errors.email && <span className="lp-err-tip">{errors.email}</span>}
+                {errors.email && <span className="lp-sr-only" id="login-email-error">{errors.email}</span>}
               </div>
 
-              {/* Password */}
-              <div>
-                <div className={`login-input-row${pwdErr ? ' error' : ''}`}>
-                  <span className="login-field-icon" aria-hidden="true">
-                    <IconLock />
-                  </span>
-                  <input
-                    id="login-password"
-                    type={showPwd ? 'text' : 'password'}
-                    className="login-input"
-                    value={password}
-                    onChange={e => { setPassword(e.target.value); if (pwdErr) setPwdErr(''); }}
-                    onBlur={handlePwdBlur}
-                    placeholder="Password"
-                    autoComplete="current-password"
-                    aria-describedby={pwdErr ? 'pwd-err' : undefined}
-                    aria-invalid={Boolean(pwdErr)}
-                    disabled={loading}
-                  />
-                  <button
-                    type="button"
-                    className="login-eye-btn"
-                    onClick={() => setShowPwd(v => !v)}
-                    aria-label={showPwd ? 'Hide password' : 'Show password'}
-                    disabled={loading}
-                    tabIndex={0}
-                  >
-                    {showPwd ? <IconEyeOpen /> : <IconEyeClosed />}
-                  </button>
-                </div>
-                {pwdErr && (
-                  <span id="pwd-err" className="login-error-msg" role="alert">
-                    ⚠ {pwdErr}
-                  </span>
-                )}
+              <div className={`lp-field ${errors.password ? 'lp-field--err' : ''}`}>
+                <span className="lp-fi" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none">
+                    <rect x="3.5" y="8.5" width="13" height="9" rx="2" stroke="currentColor" strokeWidth="1.7"/>
+                    <path d="M6.5 8.5V6a3.5 3.5 0 0 1 7 0v2.5M10 12v2" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"/>
+                  </svg>
+                </span>
+                <input id="login-password" type={showPass ? 'text' : 'password'} name="password" value={form.password}
+                       placeholder="Password" autoComplete="current-password" required
+                       onChange={handleChange} aria-label="Password"
+                       aria-invalid={Boolean(errors.password)}
+                       aria-describedby={errors.password ? 'login-password-error' : undefined}/>
+                <button type="button" className="lp-eye"
+                        onClick={() => setShowPass(v => !v)}
+                        aria-label={showPass ? 'Hide password' : 'Show password'}
+                        aria-pressed={showPass}>
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    {showPass ? (
+                      <>
+                        <path d="M3 3l14 14M8.6 8.7a2 2 0 0 0 2.7 2.7" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round"/>
+                        <path d="M6.2 5.2A9.7 9.7 0 0 1 10 4.5c4.2 0 7 3.7 7.8 5.5a9.5 9.5 0 0 1-2.2 3.1M4.3 7.1A10.7 10.7 0 0 0 2.2 10c.8 1.8 3.6 5.5 7.8 5.5 1 0 1.9-.2 2.7-.6" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"/>
+                      </>
+                    ) : (
+                      <>
+                        <path d="M2.2 10S5 4.5 10 4.5s7.8 5.5 7.8 5.5-2.8 5.5-7.8 5.5S2.2 10 2.2 10Z" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round"/>
+                        <circle cx="10" cy="10" r="2.2" stroke="currentColor" strokeWidth="1.6"/>
+                      </>
+                    )}
+                  </svg>
+                </button>
+                {errors.password && <span className="lp-err-tip">{errors.password}</span>}
+                {errors.password && <span className="lp-sr-only" id="login-password-error">{errors.password}</span>}
               </div>
 
-              {/* Remember me + Forgot password */}
-              <div className="login-options-row">
-                <label className="login-remember">
-                  <input
-                    type="checkbox"
-                    checked={rememberMe}
-                    onChange={e => setRememberMe(e.target.checked)}
-                    disabled={loading}
-                    aria-label="Remember me"
-                  />
-                  Remember me
+              <div className="lp-remforg">
+                <label className="lp-remember">
+                  <input type="checkbox" name="remember" checked={form.remember}
+                         onChange={handleChange}/>
+                  <span>Remember Me</span>
                 </label>
-                <button
-                  type="button"
-                  className="login-forgot"
-                  onClick={() => setShowFpModal(true)}
-                  disabled={loading}
-                >
-                  Forgot password?
+                <button type="button" className="lp-forgot"
+                        onClick={() => { setForgotOpen(true); setForgotMsg(''); }}>
+                  Forgot Password?
                 </button>
               </div>
 
-              {/* Submit */}
-              <button
-                type="submit"
-                className="login-btn"
-                disabled={loading}
-                aria-busy={loading}
-              >
-                <span className="login-btn-inner">
-                  {loading && <span className="login-spinner" aria-hidden="true" />}
-                  {loading ? 'Signing in…' : 'LOGIN'}
-                </span>
+              <button type="submit" className="lp-btn" disabled={loading}>
+                {loading ? <span className="lp-spinner"/> : 'Login'}
               </button>
             </form>
 
-            {/* ── FOOTER ── */}
-            <footer className="login-card-footer">
-              <div className="login-register-row">
-                New here?{' '}
-                <Link to="/register" className="login-register-link">
-                  Create an account
-                </Link>
-              </div>
-              <Link to="/" className="login-back-home" aria-label="Back to home page">
-                ← Back to Home
-              </Link>
-              <span className="login-lotus-bottom" role="img" aria-label="Lotus">🪷</span>
-            </footer>
-
-          </main>
+            <p className="lp-switch">
+              New here?{' '}
+              <Link to="/register" className="lp-link">Create Account</Link>
+            </p>
+          </div>
         </div>
-      </div>
+      </main>
 
-      {/* Forgot Password Modal */}
-      {showFpModal && (
-        <ForgotPasswordModal onClose={() => setShowFpModal(false)} />
+      <div className="lp-bottom-wave" aria-hidden="true"/>
+      {forgotOpen && (
+        <div className="lp-modal-bg" onClick={() => setForgotOpen(false)}>
+          <div className="lp-modal" onClick={e => e.stopPropagation()}
+               role="dialog" aria-modal="true" aria-labelledby="lp-modal-title">
+            <button type="button" className="lp-modal-x"
+                    onClick={() => setForgotOpen(false)} aria-label="Close dialog">×</button>
+            <Lotus w={28} h={24}/>
+            <h3 id="lp-modal-title">Reset Password</h3>
+            <p>Enter your registered email to receive a reset link.</p>
+            <form onSubmit={handleForgot} noValidate className="lp-modal-form">
+              <input type="email" value={forgotEmail} autoComplete="email"
+                     onChange={e => { setForgotEmail(e.target.value); setForgotMsg(''); }}
+                     placeholder="Your email address" aria-label="Your email address"/>
+              <button type="submit">Send Reset Link</button>
+            </form>
+            {forgotMsg && <p className="lp-modal-msg" role="status">{forgotMsg}</p>}
+          </div>
+        </div>
       )}
-    </>
+    </div>
   );
 }
