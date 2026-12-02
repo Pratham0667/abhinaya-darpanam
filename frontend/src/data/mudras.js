@@ -1,1 +1,32 @@
-// TODO: Implement mudras.js
+const mudras = [
+  { name: 'Pataka', slug: 'pataka' },
+  { name: 'Tripataka', slug: 'tripataka' },
+  { name: 'Ardhapataka', slug: 'ardhapataka' },
+  { name: 'Kartarimukha', slug: 'kartarimukha' },
+  { name: 'Mayura', slug: 'mayura' },
+  { name: 'Ardhachandra', slug: 'ardhachandra' },
+  { name: 'Arala', slug: 'arala' },
+  { name: 'Shukatunda', slug: 'shukatunda' },
+  { name: 'Mushti', slug: 'mushti' },
+  { name: 'Shikhara', slug: 'shikhara' },
+  { name: 'Kapittha', slug: 'kapittha' },
+  { name: 'Katakamukha', slug: 'katakamukha' },
+  { name: 'Suchi', slug: 'suchi' },
+  { name: 'Chandrakala', slug: 'chandrakala' },
+  { name: 'Padmakosha', slug: 'padmakosha' },
+  { name: 'Sarpashirsha', slug: 'sarpashirsha' },
+  { name: 'Mrigashirsha', slug: 'mrigashirsha' },
+  { name: 'Simhamukha', slug: 'simhamukha' },
+  { name: 'Kangula', slug: 'kangula' },
+  { name: 'Alapadma', slug: 'alapadma' },
+  { name: 'Chatura', slug: 'chatura' },
+  { name: 'Bhramara', slug: 'bhramara' },
+  { name: 'Hamsasya', slug: 'hamsasya' },
+  { name: 'Hamsapaksha', slug: 'hamsapaksha' },
+  { name: 'Sandamsha', slug: 'sandamsha' },
+  { name: 'Mukula', slug: 'mukula' },
+  { name: 'Tamrachuda', slug: 'tamrachuda' },
+  { name: 'Trishula', slug: 'trishula' },
+];
+
+export default mudras;

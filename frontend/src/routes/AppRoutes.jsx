@@ -1,8 +1,8 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Home      from '../pages/Home';
 import Login     from '../pages/Login/Login';
-import Register  from '../pages/Register/Register';
-import Dashboard from '../pages/Dashboard/Dashboard';
+import Register from "../pages/Register";
+import Dashboard from '../pages/Dashboard';
 import Practice  from '../pages/Practice';
 import Feedback  from '../pages/Feedback';
 import Progress  from '../pages/Progress';

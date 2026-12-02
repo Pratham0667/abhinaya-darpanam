@@ -102,8 +102,14 @@ export default function Login() {
         <div className="lp-card-wrap">
           <div className="lp-card">
             <div className="lp-card-head">
-              <Lotus w={76} h={64}/>
-              <h1 className="lp-brand">Abhinaya Darpanam</h1>
+              <div className="lp-brand-row">
+                <img
+                  className="lp-logo"
+                  src="/images/abhinaya-darpanam-logo.png"
+                  alt="Abhinaya Darpanam logo"
+                />
+                <h1 className="lp-brand">Abhinaya Darpanam</h1>
+              </div>
               <p  className="lp-tagline">WHERE TRADITION MEETS TECHNOLOGY</p>
             </div>
 
