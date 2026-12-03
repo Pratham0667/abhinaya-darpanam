@@ -1,0 +1,274 @@
+
+.feedback-page {
+  min-height: 100vh;
+  background: #101522;
+  color: #f4efe5;
+  font-family: inherit;
+  padding-bottom: 50px;
+}
+
+.feedback-header {
+  height: 75px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(198, 160, 94, 0.2);
+}
+
+.feedback-brand {
+  color: #d7b477;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.feedback-back-btn {
+  background: transparent;
+  border: 1px solid rgba(215, 180, 119, 0.5);
+  color: #e5c58c;
+  padding: 9px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.feedback-back-btn:hover {
+  background: rgba(215, 180, 119, 0.12);
+}
+
+.feedback-container {
+  width: min(720px, 90%);
+  margin: 65px auto 0;
+}
+
+.feedback-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.feedback-eyebrow {
+  color: #cba76c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.feedback-heading h1 {
+  color: #e6c58c;
+  font-size: 34px;
+  margin: 14px 0;
+}
+
+.feedback-heading p {
+  color: #aaaeb9;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.feedback-card {
+  background: #191f2e;
+  border: 1px solid rgba(203, 167, 108, 0.25);
+  border-radius: 16px;
+  padding: 35px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+}
+
+.feedback-section {
+  margin-bottom: 28px;
+}
+
+.feedback-section h2 {
+  font-size: 18px;
+  color: #eee5d5;
+  margin-bottom: 8px;
+}
+
+.feedback-section label {
+  display: block;
+  color: #e8d6b5;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.feedback-hint {
+  color: #9299a8;
+  font-size: 13px;
+}
+
+.rating-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.rating-star {
+  background: transparent;
+  border: none;
+  color: #555d6c;
+  font-size: 38px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.rating-star:hover,
+.rating-star.active {
+  color: #d7ad68;
+  transform: scale(1.12);
+}
+
+.rating-label {
+  text-align: center;
+  color: #d7b477;
+  font-size: 13px;
+  margin-top: 10px;
+  min-height: 18px;
+}
+
+.feedback-divider {
+  height: 1px;
+  background: rgba(203, 167, 108, 0.2);
+  margin: 28px 0;
+}
+
+.feedback-section select,
+.feedback-section textarea {
+  width: 100%;
+  box-sizing: border-box;
+  background: #111827;
+  border: 1px solid #353e50;
+  border-radius: 9px;
+  color: #f1e8d9;
+  padding: 14px 15px;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.feedback-section select:focus,
+.feedback-section textarea:focus {
+  border-color: #cba76c;
+}
+
+.feedback-section select option {
+  background: #191f2e;
+  color: #f1e8d9;
+}
+
+.feedback-section textarea {
+  resize: vertical;
+  min-height: 140px;
+  line-height: 1.6;
+}
+
+.feedback-section textarea::placeholder {
+  color: #727c8d;
+}
+
+.feedback-character-count {
+  text-align: right;
+  font-size: 11px;
+  color: #858d9c;
+  margin-top: 8px;
+}
+
+.feedback-error {
+  color: #ff8585;
+  font-size: 13px;
+  margin: 0 0 15px;
+}
+
+.feedback-submit-btn {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #d7b477, #b78c4d);
+  color: #171a23;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.feedback-submit-btn:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+}
+
+.feedback-submit-btn span {
+  margin-left: 8px;
+}
+
+.feedback-success {
+  background: #191f2e;
+  border: 1px solid rgba(203, 167, 108, 0.3);
+  border-radius: 16px;
+  padding: 50px 30px;
+  text-align: center;
+}
+
+.success-icon {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: rgba(80, 180, 120, 0.15);
+  color: #75d39b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  margin: 0 auto 20px;
+}
+
+.feedback-success h2 {
+  color: #e6c58c;
+}
+
+.feedback-success p {
+  color: #aeb4c0;
+  line-height: 1.7;
+}
+
+.feedback-success {
+  font-size: 12px;
+  color: #d7b477;
+  margin: 18px 0 25px;
+}
+
+@media (max-width: 600px) {
+  .feedback-header {
+    padding: 0 5%;
+  }
+
+  .feedback-brand {
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
+  .feedback-container {
+    margin-top: 40px;
+  }
+
+  .feedback-heading h1 {
+    font-size: 27px;
+  }
+
+  .feedback-card {
+    padding: 23px 18px;
+  }
+
+  .rating-container {
+    gap: 9px;
+  }
+
+  .rating-star {
+    font-size: 32px;
+  }
+}
