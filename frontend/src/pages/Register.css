@@ -1,0 +1,558 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+.rg-page,
+.rg-page * {
+  box-sizing: border-box;
+}
+
+.rg-page {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 12% 35%, rgba(190, 150, 76, .10), transparent 28rem),
+    radial-gradient(ellipse at 88% 45%, rgba(190, 150, 76, .09), transparent 30rem),
+    #F8F4E9;
+  color: #19354A;
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+
+/* HEADER */
+
+.rg-topbar {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  min-height: 78px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px clamp(20px, 4.5vw, 68px);
+  border-bottom: 1px solid rgba(177, 153, 105, .22);
+  background: rgba(255, 252, 243, .88);
+}
+
+.rg-brand-lockup,
+.rg-home-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #19354A;
+  text-decoration: none;
+}
+
+.rg-logo {
+  display: block;
+  flex-shrink: 0;
+  width: 43px;
+  height: 43px;
+  padding: 4px;
+  border: 1px solid #D9C99E;
+  border-radius: 50%;
+  background: #FFFDF7;
+  object-fit: contain;
+}
+
+.rg-brand-copy {
+  display: grid;
+  gap: 4px;
+}
+
+.rg-brand-name,
+.rg-card-brand {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 700;
+}
+
+.rg-brand-name {
+  font-size: 1.15rem;
+}
+
+.rg-brand-caption {
+  color: #82765E;
+  font-size: .59rem;
+  letter-spacing: .08em;
+}
+
+.rg-home-link {
+  gap: 8px;
+  font-size: .82rem;
+  font-weight: 600;
+  transition: color .2s ease;
+}
+
+.rg-home-link:hover {
+  color: #A77C35;
+}
+
+.rg-home-link svg {
+  width: 19px;
+  height: 19px;
+}
+
+/* PNG SIDE ILLUSTRATIONS */
+
+.rg-side-art {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  bottom: auto;
+
+  width: clamp(280px, 25vw, 390px);
+  height: min(75vh, 650px);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: visible;
+  pointer-events: none;
+
+  transform: translateY(-50%);
+}
+
+.rg-side-art--left {
+  left: clamp(5px, 1.5vw, 28px);
+}
+
+.rg-side-art--right {
+  right: clamp(5px, 1.5vw, 28px);
+}
+
+.rg-side-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+  object-position: center;
+
+  opacity: 0.30;
+}
+
+
+/* MAIN CONTENT */
+
+.rg-main {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  flex: 1;
+  place-items: center;
+  padding: 30px 18px 75px;
+}
+
+/* REGISTRATION CARD */
+
+.rg-card {
+  position: relative;
+  z-index: 3;
+  width: min(560px, 100%);
+  padding: 34px clamp(25px, 4vw, 38px) 27px;
+  border: 1px solid rgba(190, 163, 105, .72);
+  border-radius: 30px;
+  background: rgba(255, 253, 245, .97);
+  box-shadow:
+    0 18px 48px rgba(63, 54, 34, .10),
+    inset 0 0 0 4px rgba(255, 255, 255, .45);
+}
+
+/* CARD BRANDING */
+
+.rg-card-heading {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+
+.rg-card-lotus {
+  width: 49px;
+  height: 43px;
+  color: #B88B3D;
+}
+
+.rg-card-brand {
+  margin: 8px 0 0;
+  color: #19354A;
+  font-size: 1.48rem;
+}
+
+.rg-tagline {
+  margin: 7px 0 0;
+  color: #9C804D;
+  font-size: .59rem;
+  font-weight: 700;
+  letter-spacing: .17em;
+}
+
+/* TITLES */
+
+.rg-title {
+  margin: 23px 0 0;
+  color: #19354A;
+  font: 700 1.85rem 'Playfair Display', Georgia, serif;
+  text-align: center;
+}
+
+.rg-intro {
+  margin: 5px 0 23px;
+  color: #78818A;
+  font-size: .86rem;
+  text-align: center;
+}
+
+/* API ERROR */
+
+.rg-api-error {
+  margin: 0 0 15px;
+  padding: 11px 13px;
+  border: 1px solid #E6B8AE;
+  border-radius: 8px;
+  background: #FFF4F1;
+  color: #963C2D;
+  font-size: .82rem;
+}
+
+/* FORM */
+
+.rg-form {
+  display: grid;
+  gap: 11px;
+}
+
+.rg-field {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr) 30px;
+  align-items: center;
+  gap: 8px;
+}
+
+.rg-field-icon {
+  display: grid;
+  grid-column: 1;
+  grid-row: 1;
+  color: #9D8049;
+  place-items: center;
+}
+
+.rg-field-icon svg,
+.rg-password-toggle svg {
+  width: 19px;
+  height: 19px;
+}
+
+.rg-field input:not([type='checkbox']) {
+  grid-column: 2 / -1;
+  grid-row: 1;
+  width: 100%;
+  min-width: 0;
+  min-height: 49px;
+  padding: 12px 14px;
+  border: 1px solid #DED9CC;
+  border-radius: 10px;
+  outline: none;
+  background: rgba(255, 255, 255, .76);
+  color: #19354A;
+  font: inherit;
+  font-size: .88rem;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.rg-field:has(.rg-password-toggle) input {
+  grid-column: 2;
+}
+
+.rg-field input::placeholder {
+  color: #92999C;
+}
+
+.rg-field input:focus {
+  border-color: #B18A48;
+  box-shadow: 0 0 0 3px rgba(184, 135, 59, .12);
+}
+
+.rg-field--error input {
+  border-color: #B94A3A;
+}
+
+.rg-password-toggle {
+  display: grid;
+  grid-column: 3;
+  grid-row: 1;
+  width: 30px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #77818A;
+  cursor: pointer;
+  place-items: center;
+}
+
+.rg-password-toggle:hover {
+  color: #A17D43;
+}
+
+.rg-field-error {
+  grid-column: 2 / -1;
+  color: #A13B2F;
+  font-size: .73rem;
+}
+
+/* TERMS */
+
+.rg-terms {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 2px;
+  color: #687783;
+  font-size: .78rem;
+  line-height: 1.45;
+}
+
+.rg-terms input {
+  flex: 0 0 auto;
+  width: 16px;
+  height: 16px;
+  margin: 1px 0 0;
+  accent-color: #19354A;
+  cursor: pointer;
+}
+
+.rg-terms label {
+  cursor: pointer;
+}
+
+.rg-terms label span {
+  color: #9B773C;
+  font-weight: 700;
+}
+
+.rg-terms-error {
+  margin-top: -7px;
+}
+
+/* REGISTER BUTTON */
+
+.rg-submit {
+  min-height: 51px;
+  margin-top: 5px;
+  border: 1px solid #153750;
+  border-radius: 11px;
+  background: #153750;
+  color: #FFFDF7;
+  font: 700 .95rem 'DM Sans', Arial, sans-serif;
+  cursor: pointer;
+  box-shadow: 0 5px 13px rgba(21, 55, 80, .13);
+  transition: background .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+
+.rg-submit:hover:not(:disabled) {
+  transform: translateY(-1px);
+  background: #214D69;
+  box-shadow: 0 7px 17px rgba(21, 55, 80, .18);
+}
+
+.rg-submit:disabled {
+  cursor: wait;
+  opacity: .7;
+}
+
+.rg-spinner {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255, 255, 255, .45);
+  border-top-color: #FFFDF8;
+  border-radius: 50%;
+  animation: rg-spin .7s linear infinite;
+}
+
+@keyframes rg-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* LOGIN LINK */
+
+.rg-login-prompt {
+  margin: 14px 0 0;
+  color: #78818A;
+  font-size: .81rem;
+  text-align: center;
+}
+
+.rg-login-link {
+  color: #9B773C;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.rg-login-link:hover {
+  color: #19354A;
+  text-decoration: underline;
+}
+
+/* BOTTOM LOTUS ORNAMENT */
+
+.rg-card-ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 19px;
+  color: #B88B3D;
+}
+
+.rg-card-ornament span {
+  width: 45px;
+  height: 1px;
+  background: #DCC99F;
+}
+
+.rg-card-ornament svg {
+  width: 24px;
+  height: 21px;
+}
+
+/* FOOTER WAVE */
+
+.rg-bottom-wave {
+  position: absolute;
+  z-index: 1;
+  right: -4%;
+  bottom: -42px;
+  left: -4%;
+  height: 75px;
+  border-top: 3px solid #C3A46B;
+  border-radius: 50% 50% 0 0 / 35% 35% 0 0;
+  background: #153750;
+  transform: rotate(-1deg);
+}
+
+.rg-bottom-wave::after {
+  position: absolute;
+  top: -9px;
+  right: 0;
+  left: 0;
+  height: 2px;
+  background: #D8BD88;
+  content: '';
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .rg-side-art {
+    width: 230px;
+    height: 58vh;
+  }
+
+  .rg-side-art--left {
+    left: -15px;
+  }
+
+  .rg-side-art--right {
+    right: -15px;
+  }
+
+  .rg-card {
+    width: min(540px, calc(100% - 150px));
+  }
+
+  .rg-side-art img{
+    opacity: 0.22;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .rg-topbar {
+    min-height: 70px;
+    padding: 12px 14px;
+  }
+
+  .rg-logo {
+    width: 37px;
+    height: 37px;
+  }
+
+  .rg-brand-lockup {
+    gap: 8px;
+  }
+
+  .rg-brand-name {
+    font-size: .98rem;
+  }
+
+  .rg-brand-caption {
+    max-width: 205px;
+    font-size: .48rem;
+    line-height: 1.4;
+  }
+
+  .rg-home-link {
+    gap: 5px;
+    font-size: .7rem;
+  }
+
+  .rg-home-link svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .rg-side-art {
+    display: none;
+  }
+
+  .rg-main {
+    padding: 27px 14px 75px;
+  }
+
+  .rg-card {
+    width: 100%;
+    padding: 27px 21px 23px;
+    border-radius: 23px;
+  }
+
+  .rg-card-brand {
+    font-size: 1.3rem;
+  }
+
+  .rg-title {
+    font-size: 1.65rem;
+  }
+
+  .rg-field input:not([type='checkbox']) {
+    min-height: 46px;
+  }
+}
+
+@media (max-width: 360px) {
+  .rg-brand-caption {
+    max-width: 165px;
+  }
+
+  .rg-home-link span {
+    display: none;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .rg-spinner {
+    animation-duration: 1.5s;
+  }
+
+  .rg-submit {
+    transition: none;
+  }
+}

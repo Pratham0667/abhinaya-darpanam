@@ -87,11 +87,7 @@ h1 em, h2 em { color: var(--gold); font-weight: 500; }
 .art-orbit { position: absolute; border: 1px solid rgba(184, 135, 59, .25); border-radius: 50%; }
 .art-orbit--outer { width: 390px; height: 390px; }
 .art-orbit--inner { width: 310px; height: 310px; border-style: dashed; border-color: rgba(184, 135, 59, .36); }
-.art-disc {
-  width: 260px; height: 260px; border-radius: 50%; position: relative; display: flex; flex-direction: column;
-  align-items: center; justify-content: center; gap: 12px; background: radial-gradient(circle at 50% 40%, #fffdf7 0%, #f2e6cf 100%);
-  border: 1px solid #d8bd8d; box-shadow: 0 20px 60px rgba(67, 49, 21, .08), inset 0 0 0 8px inset 0 0 0 9px #d9bd8a; 
-}
+
 .art-disc > .brand-mark { width: 86px; height: 86px; border-color: #bd914c; }
 .art-disc > .brand-mark .brand-mark__letters { font-size: 29px; }
 .art-disc__top, .art-disc__bottom { color: #a37b3e; font-size: 9px; letter-spacing: 2px; font-weight: 700; }
@@ -216,4 +212,29 @@ h1 em, h2 em { color: var(--gold); font-weight: 500; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
+
+.art-disc {
+  width: 260px;
+  height: 260px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Remove the golden circle */
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+  overflow: visible;
+}
+
+.art-disc__logo {
+  width: 260px;
+  height: 260px;
+  object-fit: contain;
+  display: block;
+  transform: scale(10);
+  transform-origin: center;
 }
