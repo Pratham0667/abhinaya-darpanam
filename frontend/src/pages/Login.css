@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
 
 .lg-page,
@@ -20,6 +19,9 @@
 
 /* HEADER */
 
+
+/* HEADER */
+
 .lg-topbar {
   position: relative;
   z-index: 5;
@@ -33,8 +35,7 @@
   background: rgba(255, 252, 243, .88);
 }
 
-.lg-brand-lockup,
-.lg-home-link {
+.lg-brand-lockup {
   display: inline-flex;
   align-items: center;
   gap: 12px;
@@ -74,30 +75,37 @@
   letter-spacing: .08em;
 }
 
+/* BACK TO HOME */
+
 .lg-home-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 9px;
-  color: #82765E;
+  padding: 9px 15px;
+  border: 1px solid #D9C99E;
+  border-radius: 8px;
+  background: transparent;
+  color: #19354A;
   font-family: 'DM Sans', Arial, sans-serif;
-  font-size: 0.82rem;
+  font-size: .82rem;
   font-weight: 600;
   text-decoration: none;
-  transition: color 0.2s ease;
+  white-space: nowrap;
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
 }
 
 .lg-home-link:hover {
-  color: #A77C35;
+  background: #19354A;
+  border-color: #19354A;
+  color: #FFFDF7;
 }
 
-.lg-home-link svg {
-  width: 19px;
-  height: 19px;
-  color: #82765E;
-  stroke: currentColor;
-  stroke-width: 1.8;
+.lg-home-link:focus-visible {
+  outline: 3px solid rgba(177, 138, 72, .4);
+  outline-offset: 3px;
 }
+
 
 /* SIDE ILLUSTRATIONS */
 
@@ -420,6 +428,7 @@
   }
 
   .lg-home-link {
+    padding: 8px 10px;
     font-size: .7rem;
   }
 
@@ -464,21 +473,4 @@
   .lg-submit {
     transition: none;
   }
-}
-
-.lg-home-link {
-  color: #19354A !important;
-}
-
-.lg-home-link svg {
-  color: #19354A !important;
-  stroke: #19354A;
-}
-
-.lg-home-link:hover {
-  color: #A77C35 !important;
-}
-
-.lg-home-link:hover svg {
-  stroke: #A77C35;
 }
