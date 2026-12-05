@@ -1,0 +1,474 @@
+/* Login page layout, artwork, form fields and small-screen behavior. */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+.lg-page,
+.lg-page * {
+  box-sizing: border-box;
+}
+
+.lg-page {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  overflow: hidden;
+  background: #F8F4E9;
+  color: #19354A;
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+
+/* HEADER */
+
+.lg-topbar {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  min-height: 78px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px clamp(20px, 4.5vw, 68px);
+  border-bottom: 1px solid rgba(177, 153, 105, .22);
+  background: rgba(255, 252, 243, .88);
+}
+
+.lg-brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #19354A;
+  text-decoration: none;
+}
+
+.lg-logo {
+  display: block;
+  width: 43px;
+  height: 43px;
+  padding: 4px;
+  border: 1px solid #D9C99E;
+  border-radius: 50%;
+  background: #FFFDF7;
+  object-fit: contain;
+}
+
+.lg-brand-copy {
+  display: grid;
+  gap: 4px;
+}
+
+.lg-brand-name,
+.lg-card-brand {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 700;
+}
+
+.lg-brand-name {
+  font-size: 1.15rem;
+}
+
+.lg-brand-caption {
+  color: #82765E;
+  font-size: .59rem;
+  letter-spacing: .08em;
+}
+
+/* BACK TO HOME */
+
+.lg-home-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 9px 15px;
+  border: 1px solid #D9C99E;
+  border-radius: 8px;
+  background: transparent;
+  color: #19354A;
+  font-family: 'DM Sans', Arial, sans-serif;
+  font-size: .82rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+
+.lg-home-link:hover {
+  background: #19354A;
+  border-color: #19354A;
+  color: #FFFDF7;
+}
+
+.lg-home-link:focus-visible {
+  outline: 3px solid rgba(177, 138, 72, .4);
+  outline-offset: 3px;
+}
+
+
+/* SIDE ILLUSTRATIONS */
+
+.lg-side-art {
+  position: absolute;
+  z-index: 0;
+  top: 90px;
+  bottom: 65px;
+  display: flex;
+  width: clamp(220px, 23vw, 340px);
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.lg-side-art--left {
+  left: 12px;
+}
+
+.lg-side-art--right {
+  right: 12px;
+}
+
+.lg-side-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  opacity: .55;
+}
+
+/* MAIN */
+
+.lg-main {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  flex: 1;
+  place-items: center;
+  padding: 35px 18px 80px;
+}
+
+/* LOGIN CARD */
+
+.lg-card {
+  position: relative;
+  z-index: 3;
+  width: min(100%, 448px);
+  padding: 34px clamp(25px, 4vw, 38px) 27px;
+  border: 1px solid rgba(190, 163, 105, .72);
+  border-radius: 30px;
+  background: rgba(255, 253, 245, .97);
+  box-shadow:
+    0 18px 48px rgba(63, 54, 34, .10),
+    inset 0 0 0 4px rgba(255, 255, 255, .45);
+}
+
+/* CARD BRANDING */
+
+.lg-card-heading {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+
+.lg-lotus {
+  width: 49px;
+  height: 43px;
+}
+
+.lg-card-brand {
+  margin: 8px 0 0;
+  color: #19354A;
+  font-size: 1.48rem;
+}
+
+.lg-tagline {
+  margin: 7px 0 0;
+  color: #9C804D;
+  font-size: .59rem;
+  font-weight: 700;
+  letter-spacing: .17em;
+}
+
+/* TITLE */
+
+.lg-title {
+  margin: 27px 0 0;
+  color: #19354A;
+  font: 700 1.85rem 'Playfair Display', Georgia, serif;
+  text-align: center;
+}
+
+.lg-intro {
+  margin: 7px 0 27px;
+  color: #78818A;
+  font-size: .86rem;
+  text-align: center;
+}
+
+/* FORM */
+
+.lg-form {
+  display: grid;
+  gap: 15px;
+}
+
+.lg-field {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+}
+
+.lg-field-icon {
+  display: grid;
+  grid-column: 1;
+  grid-row: 1;
+  color: #9D8049;
+  place-items: center;
+}
+
+.lg-field-icon svg {
+  width: 19px;
+  height: 19px;
+}
+
+.lg-field input {
+  grid-column: 2 / -1;
+  grid-row: 1;
+  width: 100%;
+  min-width: 0;
+  min-height: 52px;
+  padding: 12px 14px;
+  border: 1px solid #DED9CC;
+  border-radius: 10px;
+  outline: none;
+  background: rgba(255, 255, 255, .76);
+  color: #19354A;
+  font: inherit;
+  font-size: .88rem;
+}
+
+.lg-field input:focus {
+  border-color: #B18A48;
+  box-shadow: 0 0 0 3px rgba(184, 135, 59, .12);
+}
+
+.lg-field input::placeholder {
+  color: #92999C;
+}
+
+.lg-field:has(.lg-password-toggle) input {
+  grid-column: 2;
+}
+
+.lg-password-toggle {
+  grid-column: 3;
+  grid-row: 1;
+  padding: 6px;
+  border: 0;
+  background: transparent;
+  color: #9B773C;
+  font: 600 .72rem 'DM Sans', sans-serif;
+  cursor: pointer;
+}
+
+.lg-password-toggle:hover {
+  color: #19354A;
+}
+
+/* FORGOT PASSWORD */
+
+.lg-forgot {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -5px;
+}
+
+.lg-forgot a {
+  color: #9B773C;
+  font-size: .78rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.lg-forgot a:hover {
+  color: #19354A;
+  text-decoration: underline;
+}
+
+/* LOGIN BUTTON */
+
+.lg-submit {
+  min-height: 52px;
+  margin-top: 3px;
+  border: 1px solid #153750;
+  border-radius: 11px;
+  background: #153750;
+  color: #FFFDF7;
+  font: 700 .95rem 'DM Sans', Arial, sans-serif;
+  cursor: pointer;
+  box-shadow: 0 5px 13px rgba(21, 55, 80, .13);
+  transition: background .2s ease, transform .2s ease;
+}
+
+.lg-submit:hover {
+  transform: translateY(-1px);
+  background: #214D69;
+}
+
+/* REGISTER LINK */
+
+.lg-register-prompt {
+  margin: 19px 0 0;
+  color: #78818A;
+  font-size: .81rem;
+  text-align: center;
+}
+
+.lg-register-link {
+  color: #9B773C;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.lg-register-link:hover {
+  color: #19354A;
+  text-decoration: underline;
+}
+
+/* LOTUS ORNAMENT */
+
+.lg-card-ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 23px;
+}
+
+.lg-card-ornament span {
+  width: 45px;
+  height: 1px;
+  background: #DCC99F;
+}
+
+.lg-card-ornament svg {
+  width: 24px;
+  height: 21px;
+}
+
+/* FOOTER WAVE */
+
+.lg-bottom-wave {
+  position: absolute;
+  z-index: 1;
+  right: -4%;
+  bottom: -42px;
+  left: -4%;
+  height: 75px;
+  border-top: 3px solid #C3A46B;
+  border-radius: 50% 50% 0 0 / 35% 35% 0 0;
+  background: #153750;
+  transform: rotate(-1deg);
+}
+
+.lg-bottom-wave::after {
+  position: absolute;
+  top: -9px;
+  right: 0;
+  left: 0;
+  height: 2px;
+  background: #D8BD88;
+  content: '';
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .lg-side-art {
+    width: 190px;
+  }
+
+  .lg-side-art--left {
+    left: -35px;
+  }
+
+  .lg-side-art--right {
+    right: -35px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .lg-topbar {
+    min-height: 70px;
+    padding: 12px 14px;
+  }
+
+  .lg-logo {
+    width: 37px;
+    height: 37px;
+  }
+
+  .lg-brand-lockup {
+    gap: 8px;
+  }
+
+  .lg-brand-name {
+    font-size: .98rem;
+  }
+
+  .lg-brand-caption {
+    max-width: 190px;
+    font-size: .47rem;
+    line-height: 1.4;
+  }
+
+  .lg-home-link {
+    padding: 8px 10px;
+    font-size: .7rem;
+  }
+
+  .lg-side-art {
+    display: none;
+  }
+
+  .lg-main {
+    padding: 27px 14px 75px;
+  }
+
+  .lg-card {
+    width: 100%;
+    padding: 29px 21px 24px;
+    border-radius: 23px;
+  }
+
+  .lg-card-brand {
+    font-size: 1.3rem;
+  }
+
+  .lg-title {
+    font-size: 1.65rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .lg-brand-caption {
+    max-width: 145px;
+  }
+
+  .lg-home-link {
+    font-size: 0;
+  }
+
+  .lg-home-link span {
+    font-size: 1.1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lg-submit {
+    transition: none;
+  }
+}

@@ -1,8 +1,8 @@
-
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import './Feedback.css';
 
+// Feedback form validates the selected rating before showing a submission confirmation.
 export default function Feedback() {
   const navigate = useNavigate();
 
@@ -15,6 +15,7 @@ export default function Feedback() {
   const handleSubmit = (event) => {
     event.preventDefault();
 
+    // Require a rating, category and written message before submitting.
     if (!rating) {
       setError('Please select a rating.');
       return;
@@ -31,7 +32,7 @@ export default function Feedback() {
     }
 
     // Frontend-only submission for now.
-    // Backend integration will be added later.
+    
     setError('');
     setSubmitted(true);
   };

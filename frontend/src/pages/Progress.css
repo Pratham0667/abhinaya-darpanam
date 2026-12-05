@@ -1,3 +1,4 @@
+/* Progress overview layout for summary cards, charts, and recent activity. */
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
 
 .progress-page {
@@ -140,7 +141,7 @@
 }
 
 .art-disc {
-  width: 26px; height: 26px; border-radius: 50%; position: relative; display: flex; flex-direction: column;
+  width: 5px; height: 5px; border-radius: 50%; position: relative; display: flex; flex-direction: column;
   align-items: center; justify-content: center; gap: 12px; background: radial-gradient(circle at 50% 40%, #fffdf7 0%, #f2e6cf 100%);
   border: 1px solid #d8bd8d; box-shadow: 0 20px 60px rgba(67, 49, 21, .08), inset 0 0 0 8px inset 0 0 0 9px #d9bd8a; 
 }

@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import logo from '../assets/images/Transparent_logo.png';
 import './Home.css';
 
+// Landing-page workflow cards explain the three steps of a practice session.
 const steps = [
   {
     number: '01',
@@ -39,6 +40,7 @@ const benefits = [
 ];
 
 function BrandMark() {
+  // BrandMark is a decorative inline seal for the landing-page artwork.
   return (
     <span className="brand-mark" aria-hidden="true">
       <span className="brand-mark__sun" />
@@ -79,7 +81,7 @@ export default function Home() {
 
       <section className="hero" aria-labelledby="hero-title">
         <div className="hero-copy">
-          <p className="eyebrow"><span className="eyebrow-line" /> Classical art, thoughtfully explored</p>
+          <p className="eyebrow"> Classical art, thoughtfully explored</p>
           <h1 id="hero-title">Every gesture<br />tells a <em>story.</em></h1>
           <p className="hero-description">
             Discover the language of Bharatanatyam hand gestures with Abhinaya Darpanam,
@@ -88,10 +90,6 @@ export default function Home() {
           <div className="hero-actions">
             <Link className="button button--primary" to="/register">Begin your practice <span aria-hidden="true">↗</span></Link>
             <a className="text-link" href="#how-it-works">Discover how it works <span aria-hidden="true">↓</span></a>
-          </div>
-          <div className="hero-note">
-            <span className="hero-note__dot" />
-            <span>Created to support the learning of classical dance</span>
           </div>
         </div>
 

@@ -1,32 +1,65 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import authService from '../services/authService';
+
+import logo from '../assets/images/Transparent_logo.png';
+import dancerIllustration from '../assets/register_images/dancer.png';
+import templeIllustration from '../assets/register_images/temple.png';
+
 import './Register.css';
 
+// Reusable lotus ornament used to give the registration page a traditional visual accent.
 function Lotus({ className = '' }) {
   return (
-    <svg className={className} viewBox="0 0 60 50" fill="none" aria-hidden="true">
-      <path d="M30 42C22 32 10 28 8 18c10 2 18 10 22 24Z" fill="currentColor" opacity=".6"/>
-      <path d="M30 42c8-10 20-14 22-24-10 2-18 10-22 24Z" fill="currentColor" opacity=".6"/>
-      <path d="M30 42c-10-12-10-28 0-32 10 4 10 20 0 32Z" fill="currentColor" opacity=".82"/>
-      <path d="M30 42C14 36 6 22 14 12c6 8 10 20 16 30Z" fill="currentColor" opacity=".42"/>
-      <path d="M30 42c16-6 24-20 16-30-6 8-10 20-16 30Z" fill="currentColor" opacity=".42"/>
-      <circle cx="30" cy="40" r="4.5" fill="currentColor"/>
+    <svg
+      className={className}
+      viewBox="0 0 60 50"
+      fill="none"
+      aria-hidden="true"
+    >
+      <path d="M30 42C22 32 10 28 8 18c10 2 18 10 22 24Z" fill="currentColor" opacity=".6" />
+      <path d="M30 42c8-10 20-14 22-24-10 2-18 10-22 24Z" fill="currentColor" opacity=".6" />
+      <path d="M30 42c-10-12-10-28 0-32 10 4 10 20 0 32Z" fill="currentColor" opacity=".82" />
+      <path d="M30 42C14 36 6 22 14 12c6 8 10 20 16 30Z" fill="currentColor" opacity=".42" />
+      <path d="M30 42c16-6 24-20 16-30-6 8-10 20-16 30Z" fill="currentColor" opacity=".42" />
+      <circle cx="30" cy="40" r="4.5" fill="currentColor" />
     </svg>
   );
 }
 
 function FieldIcon({ type }) {
   const paths = {
-    name: <><circle cx="10" cy="6.5" r="3" /><path d="M4.5 17v-1.5a5.5 5.5 0 0 1 11 0V17Z" /></>,
-    email: <><rect x="2.5" y="4" width="15" height="12" rx="2" /><path d="m3.5 5.5 6.5 5 6.5-5" /></>,
-    lock: <><rect x="3.5" y="8.5" width="13" height="9" rx="2" /><path d="M6.5 8.5V6a3.5 3.5 0 0 1 7 0v2.5M10 12v2" /></>,
-    home: <><path d="m2.5 9 7.5-6 7.5 6v8H12v-5H8v5H2.5Z" /></>,
+    name: (
+      <>
+        <circle cx="10" cy="6.5" r="3" />
+        <path d="M4.5 17v-1.5a5.5 5.5 0 0 1 11 0V17Z" />
+      </>
+    ),
+    email: (
+      <>
+        <rect x="2.5" y="4" width="15" height="12" rx="2" />
+        <path d="m3.5 5.5 6.5 5 6.5-5" />
+      </>
+    ),
+    lock: (
+      <>
+        <rect x="3.5" y="8.5" width="13" height="9" rx="2" />
+        <path d="M6.5 8.5V6a3.5 3.5 0 0 1 7 0v2.5M10 12v2" />
+      </>
+    ),
+    home: (
+      <path d="m2.5 9 7.5-6 7.5 6v8H12v-5H8v5H2.5Z" />
+    ),
   };
 
   return (
     <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
-      <g stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+      <g
+        stroke="currentColor"
+        strokeWidth="1.7"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      >
         {paths[type]}
       </g>
     </svg>
@@ -51,71 +84,132 @@ function EyeIcon({ visible }) {
   );
 }
 
-function Field({ id, icon, error, children }) {
+function Field({ icon, error, children }) {
   return (
     <div className={`rg-field${error ? ' rg-field--error' : ''}`}>
-      <span className="rg-field-icon" aria-hidden="true"><FieldIcon type={icon}/></span>
+      <span className="rg-field-icon" aria-hidden="true">
+        <FieldIcon type={icon} />
+      </span>
+
       {children}
-      {error && <span className="rg-field-error" id={`${id}-error`} role="alert">{error}</span>}
+
+      {error && (
+        <span className="rg-field-error" role="alert">
+          {error}
+        </span>
+      )}
     </div>
   );
 }
 
 export default function Register() {
   const navigate = useNavigate();
+
+  // Form fields and password visibility are maintained as separate pieces of UI state.
   const [form, setForm] = useState({
     name: '',
     email: '',
     password: '',
     confirm: '',
-    terms: false,
   });
-  const [visible, setVisible] = useState({ password: false, confirm: false });
+
+  const [visible, setVisible] = useState({
+    password: false,
+    confirm: false,
+  });
+
+  const [acceptedTerms, setAcceptedTerms] = useState(false);
   const [errors, setErrors] = useState({});
   const [apiError, setApiError] = useState('');
   const [loading, setLoading] = useState(false);
 
+  // Validate all fields and terms acceptance before sending the account to the backend.
   const validate = () => {
     const nextErrors = {};
-    if (!form.name.trim()) nextErrors.name = 'Full name is required.';
-    if (!form.email.trim()) nextErrors.email = 'Email address is required.';
-    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) {
+
+    if (!form.name.trim()) {
+      nextErrors.name = 'Full name is required.';
+    }
+
+    if (!form.email.trim()) {
+      nextErrors.email = 'Email address is required.';
+    } else if (
+      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())
+    ) {
       nextErrors.email = 'Enter a valid email address.';
     }
-    if (!form.password) nextErrors.password = 'Password is required.';
-    else if (form.password.length < 6) nextErrors.password = 'Password must be at least 6 characters.';
-    if (!form.confirm) nextErrors.confirm = 'Please confirm your password.';
-    else if (form.confirm !== form.password) nextErrors.confirm = 'Passwords do not match.';
-    if (!form.terms) nextErrors.terms = 'Please accept the Terms and Conditions.';
+
+    if (!form.password) {
+      nextErrors.password = 'Password is required.';
+    } else if (form.password.length < 6) {
+      nextErrors.password = 'Password must be at least 6 characters.';
+    }
+
+    if (!form.confirm) {
+      nextErrors.confirm = 'Please confirm your password.';
+    } else if (form.confirm !== form.password) {
+      nextErrors.confirm = 'Passwords do not match.';
+    }
+
+    if (!acceptedTerms) {
+      nextErrors.terms = 'Please accept the Terms and Conditions.';
+    }
+
     return nextErrors;
   };
 
   const handleChange = (event) => {
-    const { name, value, type, checked } = event.target;
-    setForm((current) => ({ ...current, [name]: type === 'checkbox' ? checked : value }));
-    setErrors((current) => ({ ...current, [name]: '' }));
+    const { name, value } = event.target;
+
+    // Update only the field named by the input, preserving the other form values.
+    setForm((current) => ({
+      ...current,
+      [name]: value,
+    }));
+
+    // Clear field-specific errors as soon as the user edits that field.
+    setErrors((current) => ({
+      ...current,
+      [name]: '',
+    }));
+
     setApiError('');
   };
 
   const togglePassword = (field) => {
-    setVisible((current) => ({ ...current, [field]: !current[field] }));
+    // Switch the selected password field between visible text and masked input.
+    setVisible((current) => ({
+      ...current,
+      [field]: !current[field],
+    }));
   };
 
   const handleSubmit = async (event) => {
     event.preventDefault();
+
+    // Stop submission when client-side validation identifies invalid fields.
     const nextErrors = validate();
-    if (Object.keys(nextErrors).length) {
+
+    if (Object.keys(nextErrors).length > 0) {
       setErrors(nextErrors);
       return;
     }
 
     setLoading(true);
     setApiError('');
+
     try {
-      await authService.register(form.name.trim(), form.email.trim(), form.password);
+      await authService.register(
+        form.name.trim(),
+        form.email.trim(),
+        form.password
+      );
+
       navigate('/login');
     } catch (error) {
-      setApiError(error.message || 'Registration failed. Please try again.');
+      setApiError(
+        error.message || 'Registration failed. Please try again.'
+      );
     } finally {
       setLoading(false);
     }
@@ -123,48 +217,84 @@ export default function Register() {
 
   return (
     <div className="rg-page">
-      <div className="rg-art-backdrop" aria-hidden="true">
-        <img className="rg-art-panel rg-art-panel--dancer" src="/images/register-reference-dancer-crop.png" alt="" draggable="false"/>
-        <img className="rg-art-panel rg-art-panel--temple" src="/images/register-reference-temple-crop.png" alt="" draggable="false"/>
-      </div>
-      <div className="rg-backdrop-wash" aria-hidden="true"/>
-      <div className="rg-frame" aria-hidden="true"/>
-      <div className="rg-corner rg-corner--tl" aria-hidden="true"/>
-      <div className="rg-corner rg-corner--tr" aria-hidden="true"/>
-      <div className="rg-corner rg-corner--bl" aria-hidden="true"/>
-      <div className="rg-corner rg-corner--br" aria-hidden="true"/>
-      <div className="rg-mandala rg-mandala--left" aria-hidden="true"/>
-      <div className="rg-mandala rg-mandala--right" aria-hidden="true"/>
 
+      {/* HEADER */}
       <header className="rg-topbar">
-        <Link to="/" className="rg-brand-lockup" aria-label="Abhinaya Darpanam home">
-          <img className="rg-logo" src="/images/abhinaya-darpanam-logo.png" alt=""/>
+        <Link
+          to="/"
+          className="rg-brand-lockup"
+          aria-label="Abhinaya Darpanam home"
+        >
+          <img
+            className="rg-logo"
+            src={logo}
+            alt="Abhinaya Darpanam logo"
+          />
+
           <span className="rg-brand-copy">
-            <span className="rg-brand-name">Abhinaya Darpanam</span>
-            <span className="rg-brand-caption">AI-Powered Bharatanatyam Mudra Recognition System</span>
+            <span className="rg-brand-name">
+              Abhinaya Darpanam
+            </span>
+
+            <span className="rg-brand-caption">
+              AI-POWERED BHARATANATYAM MUDRA RECOGNITION SYSTEM
+            </span>
           </span>
         </Link>
+
         <Link to="/" className="rg-home-link">
-          <FieldIcon type="home"/>
+          <FieldIcon type="home" />
           <span>Back to Home</span>
         </Link>
       </header>
 
+      {/* LEFT PNG ILLUSTRATION */}
+      <div className="rg-side-art rg-side-art--left" aria-hidden="true">
+        <img src={dancerIllustration} alt="" />
+      </div>
+
+      {/* RIGHT PNG ILLUSTRATION */}
+      <div className="rg-side-art rg-side-art--right" aria-hidden="true">
+        <img src={templeIllustration} alt="" />
+      </div>
+
+      {/* MAIN CONTENT */}
       <main className="rg-main">
         <section className="rg-card" aria-labelledby="register-title">
+
           <div className="rg-card-heading">
-            <Lotus className="rg-card-lotus"/>
-            <h1 className="rg-card-brand">Abhinaya Darpanam</h1>
-            <p className="rg-tagline">WHERE TRADITION MEETS TECHNOLOGY</p>
+            <Lotus className="rg-card-lotus" />
+
+            <h1 className="rg-card-brand">
+              Abhinaya Darpanam
+            </h1>
+
+            <p className="rg-tagline">
+              WHERE TRADITION MEETS TECHNOLOGY
+            </p>
           </div>
 
-          <h2 className="rg-title" id="register-title">Create Account</h2>
-          <p className="rg-intro">Begin your Bharatanatyam journey</p>
+          <h2 className="rg-title" id="register-title">
+            Create Account
+          </h2>
 
-          {apiError && <p className="rg-api-error" role="alert">{apiError}</p>}
+          <p className="rg-intro">
+            Begin your Bharatanatyam journey
+          </p>
 
-          <form className="rg-form" onSubmit={handleSubmit} noValidate>
-            <Field id="register-name" icon="name" error={errors.name}>
+          {apiError && (
+            <p className="rg-api-error" role="alert">
+              {apiError}
+            </p>
+          )}
+
+          <form
+            className="rg-form"
+            onSubmit={handleSubmit}
+            noValidate
+          >
+
+            <Field icon="name" error={errors.name}>
               <input
                 id="register-name"
                 name="name"
@@ -175,11 +305,10 @@ export default function Register() {
                 onChange={handleChange}
                 aria-label="Full Name"
                 aria-invalid={Boolean(errors.name)}
-                aria-describedby={errors.name ? 'register-name-error' : undefined}
               />
             </Field>
 
-            <Field id="register-email" icon="email" error={errors.email}>
+            <Field icon="email" error={errors.email}>
               <input
                 id="register-email"
                 name="email"
@@ -190,11 +319,10 @@ export default function Register() {
                 onChange={handleChange}
                 aria-label="Email Address"
                 aria-invalid={Boolean(errors.email)}
-                aria-describedby={errors.email ? 'register-email-error' : undefined}
               />
             </Field>
 
-            <Field id="register-password" icon="lock" error={errors.password}>
+            <Field icon="lock" error={errors.password}>
               <input
                 id="register-password"
                 name="password"
@@ -205,20 +333,22 @@ export default function Register() {
                 onChange={handleChange}
                 aria-label="Password"
                 aria-invalid={Boolean(errors.password)}
-                aria-describedby={errors.password ? 'register-password-error' : undefined}
               />
+
               <button
                 type="button"
                 className="rg-password-toggle"
                 onClick={() => togglePassword('password')}
-                aria-label={visible.password ? 'Hide password' : 'Show password'}
+                aria-label={
+                  visible.password ? 'Hide password' : 'Show password'
+                }
                 aria-pressed={visible.password}
               >
-                <EyeIcon visible={visible.password}/>
+                <EyeIcon visible={visible.password} />
               </button>
             </Field>
 
-            <Field id="register-confirm" icon="lock" error={errors.confirm}>
+            <Field icon="lock" error={errors.confirm}>
               <input
                 id="register-confirm"
                 name="confirm"
@@ -229,51 +359,57 @@ export default function Register() {
                 onChange={handleChange}
                 aria-label="Confirm Password"
                 aria-invalid={Boolean(errors.confirm)}
-                aria-describedby={errors.confirm ? 'register-confirm-error' : undefined}
               />
+
               <button
                 type="button"
                 className="rg-password-toggle"
                 onClick={() => togglePassword('confirm')}
-                aria-label={visible.confirm ? 'Hide confirm password' : 'Show confirm password'}
+                aria-label={
+                  visible.confirm
+                    ? 'Hide confirm password'
+                    : 'Show confirm password'
+                }
                 aria-pressed={visible.confirm}
               >
-                <EyeIcon visible={visible.confirm}/>
+                <EyeIcon visible={visible.confirm} />
               </button>
             </Field>
 
-            <div className="rg-terms-wrap">
-              <label className="rg-terms">
-                <input
-                  type="checkbox"
-                  name="terms"
-                  checked={form.terms}
-                  onChange={handleChange}
-                  aria-invalid={Boolean(errors.terms)}
-                  aria-describedby={errors.terms ? 'register-terms-error' : undefined}
+            {/* REGISTER BUTTON */}
+            <button
+              type="submit"
+              className="rg-submit"
+              disabled={loading}
+            >
+              {loading ? (
+                <span
+                  className="rg-spinner"
+                  aria-label="Registering"
                 />
-                <span>I agree to the <span className="rg-terms-emphasis">Terms and Conditions</span></span>
-              </label>
-              {errors.terms && <span className="rg-terms-error" id="register-terms-error" role="alert">{errors.terms}</span>}
-            </div>
-
-            <button type="submit" className="rg-submit" disabled={loading}>
-              {loading ? <span className="rg-spinner" aria-label="Registering"/> : 'Register'}
+              ) : (
+                'Register'
+              )}
             </button>
           </form>
 
           <p className="rg-login-prompt">
-            Already have an account? <Link to="/login" className="rg-login-link">Login</Link>
+            Already have an account?{' '}
+            <Link to="/login" className="rg-login-link">
+              Login
+            </Link>
           </p>
+
           <div className="rg-card-ornament" aria-hidden="true">
-            <span/>
-            <Lotus/>
-            <span/>
+            <span />
+            <Lotus />
+            <span />
           </div>
+
         </section>
       </main>
 
-      <div className="rg-bottom-wave" aria-hidden="true"/>
+      <div className="rg-bottom-wave" aria-hidden="true" />
     </div>
   );
 }

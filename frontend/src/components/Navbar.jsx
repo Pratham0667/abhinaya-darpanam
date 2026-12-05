@@ -1,1 +1,1 @@
-// TODO: Implement Navbar.jsx
+// Placeholder for a shared top navigation bar.

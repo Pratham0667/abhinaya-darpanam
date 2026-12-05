@@ -1,1 +1,1 @@
-// TODO: Implement Footer.jsx
+// Placeholder for a shared page footer.

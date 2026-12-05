@@ -1,9 +1,16 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router-dom';
-import authService from '../services/authService';
 import mudras from '../data/mudras';
+import logo from '../assets/images/Transparent_logo.png';
+import dashboardMark from '../assets/dashboard_images/logo.png';
+import patakaImage from '../assets/dashboard_images/pataka.png';
+import tripatakaImage from '../assets/dashboard_images/tripataka.png';
+import suchiImage from '../assets/dashboard_images/suchi.png';
+import chandrakalaImage from '../assets/dashboard_images/chandrakala.png';
+import authService from '../services/authService';
 import './Dashboard.css';
 
+// Inline icon component keeps small navigation and status icons independent of an icon package.
 function Icon({ name, size = 20 }) {
   const paths = {
     overview: <><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></>,
@@ -65,22 +72,25 @@ const navigation = [
   { label: 'Profile', to: '/profile', icon: 'profile' },
 ];
 
-const statistics = [
-  { label: 'Mudras Learned', icon: 'book' },
-  { label: 'Average Score', icon: 'accuracy' },
-  { label: 'Recognition Accuracy', icon: 'accuracy' },
-  { label: 'Practice Streak', icon: 'streak' },
-  { label: 'Practice Sessions', icon: 'sessions' },
-];
 
 const featuredMudraSlugs = ['pataka', 'tripataka', 'suchi', 'chandrakala'];
+// Filter the mudra catalog to keep the dashboard gallery limited to featured examples.
 const featuredMudras = mudras.filter((mudra) => featuredMudraSlugs.includes(mudra.slug));
+
+const mudraImages = {
+  pataka: patakaImage,
+  tripataka: tripatakaImage,
+  suchi: suchiImage,
+  chandrakala: chandrakalaImage,
+};
 
 export default function Dashboard() {
   const navigate = useNavigate();
+  // Account-menu state and refs support outside-click and Escape-key dismissal.
   const [accountMenuOpen, setAccountMenuOpen] = useState(false);
   const accountMenuRef = useRef(null);
   const mudraGalleryRef = useRef(null);
+  // Read the logged-in user once on render so names and initials come from saved account data.
   const user = authService.getUser();
   const savedName = [
     user?.name,
@@ -91,7 +101,7 @@ export default function Dashboard() {
   ].find((value) => typeof value === 'string' && value.trim());
   const emailName = typeof user?.email === 'string' ? user.email.split('@')[0].trim() : '';
   const displayName = savedName?.trim() || emailName || 'there';
-  const accountDisplayName = displayName === 'there' ? 'Guest' : displayName;
+  const accountDisplayName = savedName?.trim() || emailName || 'My account';
   const initials = (savedName || emailName)
     ? displayName
         .split(/\s+/)
@@ -99,9 +109,10 @@ export default function Dashboard() {
         .join('')
         .slice(0, 2)
         .toUpperCase()
-    : '?';
+    : 'AD';
 
   useEffect(() => {
+    // Register dismissal listeners only while the account menu is open.
     if (!accountMenuOpen) return undefined;
 
     const closeOnOutsideClick = (event) => {
@@ -122,6 +133,7 @@ export default function Dashboard() {
   }, [accountMenuOpen]);
 
   const handleLogout = () => {
+    // Clear stored authentication and replace the route so users cannot go back to the dashboard.
     authService.logout();
     setAccountMenuOpen(false);
     navigate('/login', { replace: true });
@@ -130,11 +142,13 @@ export default function Dashboard() {
   return (
     <div className="db-page">
       <header className="db-header">
-        <Link className="db-brand" to="/" aria-label="Abhinaya Darpanam home">
-          <img src="/images/abhinaya-darpanam-logo.png" alt="" className="db-logo"/>
+        <Link className="db-brand" to="/dashboard" aria-label="Abhinaya Darpanam dashboard">
+          <span className="db-brand-seal">
+            <img src={logo} alt="Abhinaya Darpanam logo" className="db-logo"/>
+          </span>
           <span className="db-brand-copy">
             <span className="db-brand-name">Abhinaya Darpanam</span>
-            <span className="db-brand-subtitle">AI-Powered Bharatanatyam Mudra Recognition System</span>
+            <span className="db-brand-subtitle">Practice dashboard</span>
           </span>
         </Link>
 
@@ -145,6 +159,7 @@ export default function Dashboard() {
               to={item.to}
               end={item.to === '/dashboard'}
               className={({ isActive }) => `db-nav-link${isActive ? ' is-active' : ''}`}
+              aria-label={item.label}
             >
               <span className="db-nav-icon"><Icon name={item.icon} size={17}/></span>
               {item.label}
@@ -162,7 +177,7 @@ export default function Dashboard() {
             onClick={() => setAccountMenuOpen((open) => !open)}
           >
             <span className="db-avatar">{initials}</span>
-            <span className="db-account-label" title={accountDisplayName}>{accountDisplayName}</span>
+            <span className="db-account-label" title="My account">My account</span>
             <span className="db-account-chevron" aria-hidden="true">⌄</span>
           </button>
           {accountMenuOpen && (
@@ -183,18 +198,7 @@ export default function Dashboard() {
             <h1>Hello, {displayName}!</h1>
             <p className="db-welcome-subtitle">Keep practising to perfect your mudras!</p>
           </div>
-          <div className="db-welcome-flower"><LotusMark size={54}/></div>
-        </section>
-
-        <section className="db-stats" aria-label="Practice statistics">
-          {statistics.map((stat) => (
-            <article className="db-stat-card" key={stat.label}>
-              <span className="db-stat-icon"><Icon name={stat.icon} size={19}/></span>
-              <span className="db-stat-value">--</span>
-              <span className="db-stat-label">{stat.label}</span>
-              <span className="db-stat-note">No data yet</span>
-            </article>
-          ))}
+          <div className="db-welcome-flower"><img src={dashboardMark} alt="" /></div>
         </section>
 
         <Link className="db-practice-banner" to="/practice">
@@ -207,9 +211,6 @@ export default function Dashboard() {
             <span className="db-play-icon"><Icon name="practice" size={17}/></span>
             Continue Practice
             <Icon name="arrow" size={18}/>
-          </span>
-          <span className="db-banner-art" aria-hidden="true">
-            <img src="/images/dancer-login.jpg" alt="" draggable="false"/>
           </span>
         </Link>
 
@@ -229,7 +230,7 @@ export default function Dashboard() {
             <div className="db-mudra-grid">
               {featuredMudras.map((mudra) => (
                 <article className="db-mudra-card" key={mudra.slug}>
-                  <div className="db-mudra-icon"><LotusMark size={25}/></div>
+                  <div className="db-mudra-icon"><img src={mudraImages[mudra.slug] || dashboardMark} alt={`${mudra.name} mudra`} /></div>
                   <h3>{mudra.name}</h3>
                   <Link
                     className="db-mudra-learn"
@@ -261,7 +262,7 @@ export default function Dashboard() {
             <div className="db-gallery-grid">
               {mudras.map((mudra) => (
                 <article className="db-gallery-card" key={mudra.slug}>
-                  <div className="db-mudra-icon"><LotusMark size={23}/></div>
+                  <div className="db-mudra-icon"><img src={mudraImages[mudra.slug] || dashboardMark} alt={`${mudra.name} mudra`} /></div>
                   <h3>{mudra.name}</h3>
                   <Link
                     className="db-mudra-learn"
@@ -282,7 +283,7 @@ export default function Dashboard() {
                   <p className="db-eyebrow">AT A GLANCE</p>
                   <h2>Your Progress</h2>
                 </div>
-                <span className="db-progress-flower"><LotusMark size={32}/></span>
+                <span className="db-progress-flower"><img src={dashboardMark} alt="" /></span>
               </div>
               <div className="db-progress-empty">
                 <span className="db-progress-ring"><span>--</span></span>
@@ -294,23 +295,27 @@ export default function Dashboard() {
               <Link className="db-outline-link" to="/progress">View Progress <Icon name="arrow" size={16}/></Link>
             </section>
 
-            <section className="db-panel db-quick">
-              <div className="db-section-heading">
-                <div>
-                  <p className="db-eyebrow">SHORTCUTS</p>
-                  <h2>Quick Access</h2>
-                </div>
-              </div>
-              <div className="db-quick-links">
-                <Link to="/practice#mudra-library"><Icon name="book" size={17}/><span>Mudra Library</span></Link>
-                <Link to="/progress"><Icon name="progress" size={17}/><span>View Progress</span></Link>
-                <Link to="/profile"><Icon name="profile" size={17}/><span>Profile</span></Link>
-                <Link to="/login"><Icon name="login" size={17}/><span>Login</span></Link>
-                <Link to="/register"><Icon name="register" size={17}/><span>Register</span></Link>
-              </div>
-            </section>
+
           </aside>
         </div>
+
+        <section className="db-panel db-history" aria-labelledby="db-history-title">
+          <div className="db-section-heading">
+            <div>
+              <p className="db-eyebrow">THE CLASSICAL DANCE TRADITION</p>
+              <h2 id="db-history-title">History of Bharatanatyam</h2>
+            </div>
+          </div>
+          <p>
+            Bharatanatyam is one of India’s oldest classical dance traditions, rooted in the
+            temples and cultural life of Tamil Nadu. Its foundations are traditionally associated
+            with the <em>Natya Shastra</em>, an ancient Sanskrit treatise on performance.
+            The dance brings together precise footwork, expressive gestures (mudras), facial
+            expression and rhythmic movement to communicate stories and ideas. Over generations,
+            it has evolved from temple performance into a widely practised classical art form,
+            while continuing to preserve its distinctive vocabulary of movement and expression.
+          </p>
+        </section>
       </main>
     </div>
   );
