@@ -1,1 +1,1 @@
-// TODO: Implement Modal.jsx
+// Placeholder for a reusable accessible modal dialog.

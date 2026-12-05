@@ -4,7 +4,9 @@ import { useEffect, useRef, useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import './Practice.css';
 
+// Practice workspace manages camera access and mudra selection.
 export default function Practice() {
+  // Refs connect browser media streams and hidden file input; state controls the visible UI.
   const videoRef = useRef(null);
   const streamRef = useRef(null);
   const fileInputRef = useRef(null);
@@ -15,6 +17,7 @@ export default function Practice() {
   const [selectedMudra, setSelectedMudra] = useState('');
 
   useEffect(() => {
+    // Attach the active media stream to the video element after the preview becomes visible.
     if (videoRef.current && streamRef.current) {
       videoRef.current.srcObject = streamRef.current;
     }
@@ -39,12 +42,14 @@ export default function Practice() {
   async function startCamera() {
     setCameraError('');
 
+    // First verify that the browser exposes the MediaDevices camera API.
     if (!navigator.mediaDevices?.getUserMedia) {
       setCameraError('Camera access is not supported by this browser.');
       return;
     }
 
     try {
+      // Request video only, audio and microphone access are not needed for mudra practice.
       const stream = await navigator.mediaDevices.getUserMedia({
         video: true,
         audio: false,
@@ -63,6 +68,7 @@ export default function Practice() {
   }
 
   function stopCamera() {
+    // Stop every media track to release the camera and its browser permission indicator.
     streamRef.current?.getTracks().forEach((track) => track.stop());
     streamRef.current = null;
     setCameraActive(false);
@@ -72,6 +78,7 @@ export default function Practice() {
 function handleImageUpload(event) {
   const file = event.target.files?.[0];
 
+  // Ignore cancellation when no file is selected.
   if (!file) return;
 
   if (!file.type.startsWith('image/')) {
@@ -81,6 +88,7 @@ function handleImageUpload(event) {
   }
 
   setCameraError('');
+  // An uploaded image replaces the live preview, so stop an active camera stream.
   stopCamera();
 
   setSelectedImage(URL.createObjectURL(file));
@@ -90,6 +98,7 @@ function handleImageUpload(event) {
 
 
   function clearImage() {
+    // Revoke the temporary browser URL while removing the preview state.
     setSelectedImage((previousImage) => {
       if (previousImage) URL.revokeObjectURL(previousImage);
       return null;

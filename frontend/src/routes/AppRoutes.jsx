@@ -8,8 +8,10 @@ import Feedback  from '../pages/Feedback';
 import Progress  from '../pages/Progress';
 import Profile   from '../pages/Profile';
 
+// Central route table for public, practice, progress, and profile pages.
 export function AppRoutes() {
   return (
+    // BrowserRouter enables URL paths while Routes selects exactly one matching page.
     <BrowserRouter>
       <Routes>
         <Route path="/"          element={<Home />}      />

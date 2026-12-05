@@ -8,6 +8,7 @@ import templeIllustration from '../assets/register_images/temple.png';
 
 import './Register.css';
 
+// Reusable lotus ornament used to give the registration page a traditional visual accent.
 function Lotus({ className = '' }) {
   return (
     <svg
@@ -104,6 +105,7 @@ function Field({ icon, error, children }) {
 export default function Register() {
   const navigate = useNavigate();
 
+  // Form fields and password visibility are maintained as separate pieces of UI state.
   const [form, setForm] = useState({
     name: '',
     email: '',
@@ -121,6 +123,7 @@ export default function Register() {
   const [apiError, setApiError] = useState('');
   const [loading, setLoading] = useState(false);
 
+  // Validate all fields and terms acceptance before sending the account to the backend.
   const validate = () => {
     const nextErrors = {};
 
@@ -158,11 +161,13 @@ export default function Register() {
   const handleChange = (event) => {
     const { name, value } = event.target;
 
+    // Update only the field named by the input, preserving the other form values.
     setForm((current) => ({
       ...current,
       [name]: value,
     }));
 
+    // Clear field-specific errors as soon as the user edits that field.
     setErrors((current) => ({
       ...current,
       [name]: '',
@@ -172,6 +177,7 @@ export default function Register() {
   };
 
   const togglePassword = (field) => {
+    // Switch the selected password field between visible text and masked input.
     setVisible((current) => ({
       ...current,
       [field]: !current[field],
@@ -181,6 +187,7 @@ export default function Register() {
   const handleSubmit = async (event) => {
     event.preventDefault();
 
+    // Stop submission when client-side validation identifies invalid fields.
     const nextErrors = validate();
 
     if (Object.keys(nextErrors).length > 0) {

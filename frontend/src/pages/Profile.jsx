@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import './Profile.css';
 
-
+// Profile page combines account details with editable profile preferences.
 function Profile() {
   const navigate = useNavigate();
 
@@ -54,6 +54,7 @@ function Profile() {
   const handleChange = (event) => {
     const { name, value } = event.target;
 
+    // Update the in-progress profile copy without changing the saved copy.
     setProfile((previous) => ({
       ...previous,
       [name]: value,
@@ -96,6 +97,7 @@ function Profile() {
   const handleSave = (event) => {
     event.preventDefault();
 
+    // Copy the edit form into saved state so cancel can restore the last saved values.
     setSavedProfile({ ...profile });
     setSavedProfileImage(profileImage);
 
@@ -106,6 +108,7 @@ function Profile() {
 
   // Cancel profile editing
   const handleCancel = () => {
+    // Revert unsaved edits and return the profile to read-only mode.
     setProfile({ ...savedProfile });
     setProfileImage(savedProfileImage);
 
@@ -138,6 +141,7 @@ function Profile() {
   const handlePasswordSubmit = (event) => {
     event.preventDefault();
 
+    // Validate required fields before checking password length and matches.
     const {
       currentPassword,
       newPassword,
@@ -178,6 +182,7 @@ function Profile() {
   const handlePrivacyChange = (event) => {
     const { name, checked } = event.target;
 
+    // Update one privacy option while preserving every other preference.
     setPrivacy((previous) => ({
       ...previous,
       [name]: checked,
@@ -186,6 +191,7 @@ function Profile() {
 
   // Navigation
   const handleMenuClick = (section) => {
+    // Feedback is routed to a separate page; other menu items switch local sections.
     if (section === 'feedback') {
       navigate('/feedback');
       return;

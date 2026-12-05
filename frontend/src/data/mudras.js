@@ -1,3 +1,4 @@
+// Canonical list of supported mudras, keyed by URL-safe slugs.
 const mudras = [
   { slug: 'pataka', name: 'Pataka' },
   { slug: 'tripataka', name: 'Tripataka' },

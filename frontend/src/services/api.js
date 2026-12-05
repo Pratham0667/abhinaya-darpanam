@@ -1,6 +1,8 @@
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:5000';
 
+// Sends API requests and normalizes JSON, text, HTTP, and authentication errors.
 async function request(endpoint, options = {}) {
+  // Start with JSON headers and merge any caller-specific headers.
   const headers = {
     'Content-Type': 'application/json',
     ...options.headers,
@@ -18,6 +20,7 @@ async function request(endpoint, options = {}) {
   const responseText = await response.text();
   let data = {};
 
+  // Accept JSON responses normally and fall back to a plain-text message for other responses.
   if (responseText) {
     try {
       data = JSON.parse(responseText);
@@ -27,6 +30,7 @@ async function request(endpoint, options = {}) {
   }
 
   if (!response.ok) {
+    // Attach status and response data to the error for handlers that need specific API failures.
     const error = new Error(data.message || data.detail || `Request failed with status ${response.status}`);
     error.status = response.status;
     error.data = data;
@@ -37,6 +41,7 @@ async function request(endpoint, options = {}) {
 }
 
 const api = {
+  // Short HTTP method helpers keep endpoint calls consistent throughout the frontend.
   get: (endpoint, options = {}) => request(endpoint, { ...options, method: 'GET' }),
   post: (endpoint, body, options = {}) =>
     request(endpoint, { ...options, method: 'POST', body: JSON.stringify(body) }),

@@ -1,1 +1,1 @@
-// TODO: Implement Loader.jsx
+// Placeholder for a shared loading indicator.

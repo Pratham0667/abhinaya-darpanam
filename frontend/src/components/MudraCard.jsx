@@ -1,1 +1,1 @@
-// TODO: Implement MudraCard.jsx
+// Placeholder for a reusable mudra selection card.

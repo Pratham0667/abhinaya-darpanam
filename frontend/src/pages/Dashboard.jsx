@@ -10,6 +10,7 @@ import chandrakalaImage from '../assets/dashboard_images/chandrakala.png';
 import authService from '../services/authService';
 import './Dashboard.css';
 
+// Inline icon component keeps small navigation and status icons independent of an icon package.
 function Icon({ name, size = 20 }) {
   const paths = {
     overview: <><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></>,
@@ -73,6 +74,7 @@ const navigation = [
 
 
 const featuredMudraSlugs = ['pataka', 'tripataka', 'suchi', 'chandrakala'];
+// Filter the mudra catalog to keep the dashboard gallery limited to featured examples.
 const featuredMudras = mudras.filter((mudra) => featuredMudraSlugs.includes(mudra.slug));
 
 const mudraImages = {
@@ -84,9 +86,11 @@ const mudraImages = {
 
 export default function Dashboard() {
   const navigate = useNavigate();
+  // Account-menu state and refs support outside-click and Escape-key dismissal.
   const [accountMenuOpen, setAccountMenuOpen] = useState(false);
   const accountMenuRef = useRef(null);
   const mudraGalleryRef = useRef(null);
+  // Read the logged-in user once on render so names and initials come from saved account data.
   const user = authService.getUser();
   const savedName = [
     user?.name,
@@ -108,6 +112,7 @@ export default function Dashboard() {
     : 'AD';
 
   useEffect(() => {
+    // Register dismissal listeners only while the account menu is open.
     if (!accountMenuOpen) return undefined;
 
     const closeOnOutsideClick = (event) => {
@@ -128,6 +133,7 @@ export default function Dashboard() {
   }, [accountMenuOpen]);
 
   const handleLogout = () => {
+    // Clear stored authentication and replace the route so users cannot go back to the dashboard.
     authService.logout();
     setAccountMenuOpen(false);
     navigate('/login', { replace: true });

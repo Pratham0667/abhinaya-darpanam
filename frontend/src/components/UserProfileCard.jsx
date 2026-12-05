@@ -1,1 +1,1 @@
-// TODO: Implement UserProfileCard.jsx
+// Placeholder for a reusable compact user-profile card.

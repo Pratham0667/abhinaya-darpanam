@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import logo from '../assets/images/Transparent_logo.png';
 import './Home.css';
 
+// Landing-page workflow cards explain the three steps of a practice session.
 const steps = [
   {
     number: '01',
@@ -39,6 +40,7 @@ const benefits = [
 ];
 
 function BrandMark() {
+  // BrandMark is a decorative inline seal for the landing-page artwork.
   return (
     <span className="brand-mark" aria-hidden="true">
       <span className="brand-mark__sun" />

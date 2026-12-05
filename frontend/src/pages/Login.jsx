@@ -5,7 +5,9 @@ import dancerImage from '../assets/register_images/dancer.png';
 import templeImage from '../assets/register_images/temple.png';
 import logo from '../assets/images/logo.png';
 
+// Login page for returning users; form state is local until backend authentication is completed.
 export default function Login() {
+  // Track whether the password is visible and hold the submitted credentials.
   const [showPassword, setShowPassword] = useState(false);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');

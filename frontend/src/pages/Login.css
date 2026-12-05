@@ -1,3 +1,4 @@
+/* Login page layout, artwork, form fields and small-screen behavior. */
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
 
 .lg-page,
@@ -16,9 +17,6 @@
   color: #19354A;
   font-family: 'DM Sans', Arial, sans-serif;
 }
-
-/* HEADER */
-
 
 /* HEADER */
 
