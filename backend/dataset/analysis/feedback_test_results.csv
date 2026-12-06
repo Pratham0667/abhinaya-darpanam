@@ -1,4 +1,4 @@
-mudra,filename,finger,deviation,threshold,status
+﻿mudra,filename,finger,deviation,threshold,status
 Trishulam,Trishulam_347.jpg,thumb,0.17129537767229575,0.347144,close
 Trishulam,Trishulam_347.jpg,index,0.04089031430064757,0.470513,close
 Trishulam,Trishulam_347.jpg,middle,0.08819172670876987,0.365627,close
@@ -39,11 +39,11 @@ Katakamukha,Katakamukha 1_424.jpg,index,0.23518113941358132,0.727806,close
 Katakamukha,Katakamukha 1_424.jpg,middle,0.08669261360238951,0.649841,close
 Katakamukha,Katakamukha 1_424.jpg,ring,0.2519401499473055,0.662078,close
 Katakamukha,Katakamukha 1_424.jpg,little,0.1455176873757702,0.738168,close
-Shanka,Shanka _550.jpg,thumb,0.14764638582549228,0.490226,close
-Shanka,Shanka _550.jpg,index,0.09642616815200347,0.773722,close
-Shanka,Shanka _550.jpg,middle,0.07085576320730114,0.87716,close
-Shanka,Shanka _550.jpg,ring,0.10893378787462882,0.943626,close
-Shanka,Shanka _550.jpg,little,0.15806277622602066,0.941407,close
+Samdamsha,Shanka _550.jpg,thumb,0.14764638582549228,0.490226,close
+Samdamsha,Shanka _550.jpg,index,0.09642616815200347,0.773722,close
+Samdamsha,Shanka _550.jpg,middle,0.07085576320730114,0.87716,close
+Samdamsha,Shanka _550.jpg,ring,0.10893378787462882,0.943626,close
+Samdamsha,Shanka _550.jpg,little,0.15806277622602066,0.941407,close
 Ardhapathaka,Ardhapathaka_293.jpg,thumb,0.20316597140296055,0.415444,close
 Ardhapathaka,Ardhapathaka_293.jpg,index,0.17770599014227922,0.436403,close
 Ardhapathaka,Ardhapathaka_293.jpg,middle,0.13919417192157785,0.333375,close
@@ -129,11 +129,11 @@ Katakamukha,Katakamukha 3_208.jpg,index,0.29515308192969625,0.727806,close
 Katakamukha,Katakamukha 3_208.jpg,middle,0.22794315368994772,0.649841,close
 Katakamukha,Katakamukha 3_208.jpg,ring,0.24381982837353816,0.662078,close
 Katakamukha,Katakamukha 3_208.jpg,little,0.24176678671441001,0.738168,close
-Shanka,Shanka _305.jpg,thumb,0.27659312125707225,0.490226,close
-Shanka,Shanka _305.jpg,index,0.14952022960134712,0.773722,close
-Shanka,Shanka _305.jpg,middle,0.1228616440216846,0.87716,close
-Shanka,Shanka _305.jpg,ring,0.14794286791138078,0.943626,close
-Shanka,Shanka _305.jpg,little,0.1842760015888661,0.941407,close
+Samdamsha,Shanka _305.jpg,thumb,0.27659312125707225,0.490226,close
+Samdamsha,Shanka _305.jpg,index,0.14952022960134712,0.773722,close
+Samdamsha,Shanka _305.jpg,middle,0.1228616440216846,0.87716,close
+Samdamsha,Shanka _305.jpg,ring,0.14794286791138078,0.943626,close
+Samdamsha,Shanka _305.jpg,little,0.1842760015888661,0.941407,close
 Katakamukha,Katakamukha 2_441.jpg,thumb,0.33514125085996294,0.527608,close
 Katakamukha,Katakamukha 2_441.jpg,index,0.3614124696364379,0.727806,close
 Katakamukha,Katakamukha 2_441.jpg,middle,0.44876435612219356,0.649841,close
@@ -169,11 +169,11 @@ Sikharam,Sikharam_308.jpg,index,0.1566369079731558,0.936918,close
 Sikharam,Sikharam_308.jpg,middle,0.13701498028743367,0.92246,close
 Sikharam,Sikharam_308.jpg,ring,0.11802268567510579,0.846318,close
 Sikharam,Sikharam_308.jpg,little,0.1031713678452624,0.775294,close
-Shanka,Shanka _706.jpg,thumb,0.07436137025805326,0.490226,close
-Shanka,Shanka _706.jpg,index,0.047869363930677776,0.773722,close
-Shanka,Shanka _706.jpg,middle,0.0788412483968298,0.87716,close
-Shanka,Shanka _706.jpg,ring,0.11212196186873132,0.943626,close
-Shanka,Shanka _706.jpg,little,0.1402862334602969,0.941407,close
+Samdamsha,Shanka _706.jpg,thumb,0.07436137025805326,0.490226,close
+Samdamsha,Shanka _706.jpg,index,0.047869363930677776,0.773722,close
+Samdamsha,Shanka _706.jpg,middle,0.0788412483968298,0.87716,close
+Samdamsha,Shanka _706.jpg,ring,0.11212196186873132,0.943626,close
+Samdamsha,Shanka _706.jpg,little,0.1402862334602969,0.941407,close
 Tripathaka,Tripathaka_421.jpg,thumb,0.18053052861752134,0.386022,close
 Tripathaka,Tripathaka_421.jpg,index,0.0486959062783817,0.387306,close
 Tripathaka,Tripathaka_421.jpg,middle,0.04013715449463093,0.315569,close
@@ -289,16 +289,16 @@ Mayura,Mayura_285.jpg,index,0.07688569770476053,0.39396,close
 Mayura,Mayura_285.jpg,middle,0.1388291202207087,0.454632,close
 Mayura,Mayura_285.jpg,ring,0.1831612355665146,0.46043,close
 Mayura,Mayura_285.jpg,little,0.13756298334282457,0.594614,close
-Shanka,Shanka _177.jpg,thumb,0.18905933681755255,0.490226,close
-Shanka,Shanka _177.jpg,index,0.08799221315597029,0.773722,close
-Shanka,Shanka _177.jpg,middle,0.07281555799210537,0.87716,close
-Shanka,Shanka _177.jpg,ring,0.1169878330738858,0.943626,close
-Shanka,Shanka _177.jpg,little,0.18884658783934022,0.941407,close
-Shanka,Shanka _431.jpg,thumb,0.13281381743980372,0.490226,close
-Shanka,Shanka _431.jpg,index,0.1611137462674392,0.773722,close
-Shanka,Shanka _431.jpg,middle,0.1480653886026439,0.87716,close
-Shanka,Shanka _431.jpg,ring,0.1276753751468126,0.943626,close
-Shanka,Shanka _431.jpg,little,0.1276992320873946,0.941407,close
+Samdamsha,Shanka _177.jpg,thumb,0.18905933681755255,0.490226,close
+Samdamsha,Shanka _177.jpg,index,0.08799221315597029,0.773722,close
+Samdamsha,Shanka _177.jpg,middle,0.07281555799210537,0.87716,close
+Samdamsha,Shanka _177.jpg,ring,0.1169878330738858,0.943626,close
+Samdamsha,Shanka _177.jpg,little,0.18884658783934022,0.941407,close
+Samdamsha,Shanka _431.jpg,thumb,0.13281381743980372,0.490226,close
+Samdamsha,Shanka _431.jpg,index,0.1611137462674392,0.773722,close
+Samdamsha,Shanka _431.jpg,middle,0.1480653886026439,0.87716,close
+Samdamsha,Shanka _431.jpg,ring,0.1276753751468126,0.943626,close
+Samdamsha,Shanka _431.jpg,little,0.1276992320873946,0.941407,close
 Simhamukham,Simhamukham_116.jpg,thumb,0.193226848735948,0.595938,close
 Simhamukham,Simhamukham_116.jpg,index,0.6287208870480282,0.703532,close
 Simhamukham,Simhamukham_116.jpg,middle,0.4877022637208595,0.817839,close
@@ -379,11 +379,11 @@ Aralam,Aralam_50.jpg,index,0.15679068955479153,0.376781,close
 Aralam,Aralam_50.jpg,middle,0.10321545297844731,0.338393,close
 Aralam,Aralam_50.jpg,ring,0.09287269165051652,0.381203,close
 Aralam,Aralam_50.jpg,little,0.06621802219462891,0.470206,close
-Shanka,Shanka _359.jpg,thumb,0.4834113727931264,0.490226,close
-Shanka,Shanka _359.jpg,index,0.660893783976203,0.773722,close
-Shanka,Shanka _359.jpg,middle,0.758182330833176,0.87716,close
-Shanka,Shanka _359.jpg,ring,0.8174623006953945,0.943626,close
-Shanka,Shanka _359.jpg,little,0.8073446182517978,0.941407,close
+Samdamsha,Shanka _359.jpg,thumb,0.4834113727931264,0.490226,close
+Samdamsha,Shanka _359.jpg,index,0.660893783976203,0.773722,close
+Samdamsha,Shanka _359.jpg,middle,0.758182330833176,0.87716,close
+Samdamsha,Shanka _359.jpg,ring,0.8174623006953945,0.943626,close
+Samdamsha,Shanka _359.jpg,little,0.8073446182517978,0.941407,close
 Katrimukha,Katrimukha_169.jpg,thumb,0.09886205830002452,0.424605,close
 Katrimukha,Katrimukha_169.jpg,index,0.07304662518726633,0.601758,close
 Katrimukha,Katrimukha_169.jpg,middle,0.06467805481423007,0.488312,close
@@ -399,11 +399,11 @@ Ardhachandran,Ardhachandran_7.jpg,index,0.22202488753458172,1.390364,close
 Ardhachandran,Ardhachandran_7.jpg,middle,0.23722449746132046,1.476903,close
 Ardhachandran,Ardhachandran_7.jpg,ring,0.2646739685472569,1.415538,close
 Ardhachandran,Ardhachandran_7.jpg,little,0.2699762313869364,1.246188,close
-Shanka,Shanka _300.jpg,thumb,0.2242253897022055,0.490226,close
-Shanka,Shanka _300.jpg,index,0.08987758822601902,0.773722,close
-Shanka,Shanka _300.jpg,middle,0.08272802803447608,0.87716,close
-Shanka,Shanka _300.jpg,ring,0.12054855072965577,0.943626,close
-Shanka,Shanka _300.jpg,little,0.1633810660891214,0.941407,close
+Samdamsha,Shanka _300.jpg,thumb,0.2242253897022055,0.490226,close
+Samdamsha,Shanka _300.jpg,index,0.08987758822601902,0.773722,close
+Samdamsha,Shanka _300.jpg,middle,0.08272802803447608,0.87716,close
+Samdamsha,Shanka _300.jpg,ring,0.12054855072965577,0.943626,close
+Samdamsha,Shanka _300.jpg,little,0.1633810660891214,0.941407,close
 Kangulam,Kangulam_464.jpg,thumb,0.20587321731589026,0.470297,close
 Kangulam,Kangulam_464.jpg,index,0.16564846130383604,0.582136,close
 Kangulam,Kangulam_464.jpg,middle,0.1453906912783948,0.744235,close
@@ -754,11 +754,11 @@ Mayura,Mayura_6.jpg,index,0.2599697423564979,0.39396,close
 Mayura,Mayura_6.jpg,middle,0.28382485940325325,0.454632,close
 Mayura,Mayura_6.jpg,ring,0.2122282013088609,0.46043,close
 Mayura,Mayura_6.jpg,little,0.23665576886857362,0.594614,close
-Shanka,Shanka _34.jpg,thumb,0.04579418691241184,0.490226,close
-Shanka,Shanka _34.jpg,index,0.09437642092645601,0.773722,close
-Shanka,Shanka _34.jpg,middle,0.10879158770175085,0.87716,close
-Shanka,Shanka _34.jpg,ring,0.14292381817935837,0.943626,close
-Shanka,Shanka _34.jpg,little,0.17611486552902086,0.941407,close
+Samdamsha,Shanka _34.jpg,thumb,0.04579418691241184,0.490226,close
+Samdamsha,Shanka _34.jpg,index,0.09437642092645601,0.773722,close
+Samdamsha,Shanka _34.jpg,middle,0.10879158770175085,0.87716,close
+Samdamsha,Shanka _34.jpg,ring,0.14292381817935837,0.943626,close
+Samdamsha,Shanka _34.jpg,little,0.17611486552902086,0.941407,close
 Sikharam,Sikharam_164.jpg,thumb,0.05751845271729012,0.478594,close
 Sikharam,Sikharam_164.jpg,index,0.21382301928099096,0.936918,close
 Sikharam,Sikharam_164.jpg,middle,0.20820690206758108,0.92246,close
@@ -1029,11 +1029,11 @@ Hamsapaksha,Hamsapaksha_483.jpg,index,0.7006507280033462,0.813365,close
 Hamsapaksha,Hamsapaksha_483.jpg,middle,0.5405640559610929,0.923383,close
 Hamsapaksha,Hamsapaksha_483.jpg,ring,0.43216377686224644,0.97481,close
 Hamsapaksha,Hamsapaksha_483.jpg,little,0.46539080662015336,0.987464,close
-Shanka,Shanka _398.jpg,thumb,0.4357726572901749,0.490226,close
-Shanka,Shanka _398.jpg,index,0.6908750965238316,0.773722,close
-Shanka,Shanka _398.jpg,middle,0.7828964932401851,0.87716,close
-Shanka,Shanka _398.jpg,ring,0.8493772874991239,0.943626,close
-Shanka,Shanka _398.jpg,little,0.8534557243739631,0.941407,close
+Samdamsha,Shanka _398.jpg,thumb,0.4357726572901749,0.490226,close
+Samdamsha,Shanka _398.jpg,index,0.6908750965238316,0.773722,close
+Samdamsha,Shanka _398.jpg,middle,0.7828964932401851,0.87716,close
+Samdamsha,Shanka _398.jpg,ring,0.8493772874991239,0.943626,close
+Samdamsha,Shanka _398.jpg,little,0.8534557243739631,0.941407,close
 Katakamukha,Katakamukha 1_317.jpg,thumb,0.524624962034647,0.527608,close
 Katakamukha,Katakamukha 1_317.jpg,index,0.686835416135316,0.727806,close
 Katakamukha,Katakamukha 1_317.jpg,middle,0.5510312455743156,0.649841,close
@@ -1154,11 +1154,11 @@ Tripathaka,Tripathaka_199.jpg,index,0.5067017216298704,0.387306,needs_adjustment
 Tripathaka,Tripathaka_199.jpg,middle,0.4243716696301755,0.315569,needs_adjustment
 Tripathaka,Tripathaka_199.jpg,ring,0.3642212327633002,0.29717,needs_adjustment
 Tripathaka,Tripathaka_199.jpg,little,0.31664175635819014,0.357594,close
-Shanka,Shanka _5.jpg,thumb,0.3360392854404801,0.490226,close
-Shanka,Shanka _5.jpg,index,0.18120547093749237,0.773722,close
-Shanka,Shanka _5.jpg,middle,0.10689977651905841,0.87716,close
-Shanka,Shanka _5.jpg,ring,0.10983786057043844,0.943626,close
-Shanka,Shanka _5.jpg,little,0.18461195740927808,0.941407,close
+Samdamsha,Shanka _5.jpg,thumb,0.3360392854404801,0.490226,close
+Samdamsha,Shanka _5.jpg,index,0.18120547093749237,0.773722,close
+Samdamsha,Shanka _5.jpg,middle,0.10689977651905841,0.87716,close
+Samdamsha,Shanka _5.jpg,ring,0.10983786057043844,0.943626,close
+Samdamsha,Shanka _5.jpg,little,0.18461195740927808,0.941407,close
 Ardhapathaka,Ardhapathaka_505.jpg,thumb,0.11147759052517793,0.415444,close
 Ardhapathaka,Ardhapathaka_505.jpg,index,0.06980677276343733,0.436403,close
 Ardhapathaka,Ardhapathaka_505.jpg,middle,0.029970327624296408,0.333375,close
@@ -1284,11 +1284,11 @@ Shukatundam,Shukatundam_483.jpg,index,0.1484809082427863,0.689251,close
 Shukatundam,Shukatundam_483.jpg,middle,0.09962574103382167,0.885051,close
 Shukatundam,Shukatundam_483.jpg,ring,0.17805149402802858,0.725757,close
 Shukatundam,Shukatundam_483.jpg,little,0.29628000843879676,0.757154,close
-Shanka,Shanka _218.jpg,thumb,0.1129225644264726,0.490226,close
-Shanka,Shanka _218.jpg,index,0.05469410453151487,0.773722,close
-Shanka,Shanka _218.jpg,middle,0.06909740863740688,0.87716,close
-Shanka,Shanka _218.jpg,ring,0.1139701710708834,0.943626,close
-Shanka,Shanka _218.jpg,little,0.16747203532625146,0.941407,close
+Samdamsha,Shanka _218.jpg,thumb,0.1129225644264726,0.490226,close
+Samdamsha,Shanka _218.jpg,index,0.05469410453151487,0.773722,close
+Samdamsha,Shanka _218.jpg,middle,0.06909740863740688,0.87716,close
+Samdamsha,Shanka _218.jpg,ring,0.1139701710708834,0.943626,close
+Samdamsha,Shanka _218.jpg,little,0.16747203532625146,0.941407,close
 Katakamukha,Katakamukha 1_276.jpg,thumb,0.31438533154048903,0.527608,close
 Katakamukha,Katakamukha 1_276.jpg,index,0.449384951726541,0.727806,close
 Katakamukha,Katakamukha 1_276.jpg,middle,0.5867083949129277,0.649841,close
@@ -1529,11 +1529,11 @@ Hamsasyam,Hamsasyam_135.jpg,index,0.23528840659837275,0.537487,close
 Hamsasyam,Hamsasyam_135.jpg,middle,0.23113302792943435,0.550244,close
 Hamsasyam,Hamsasyam_135.jpg,ring,0.2518657964686924,0.562223,close
 Hamsasyam,Hamsasyam_135.jpg,little,0.27921370643358834,0.589893,close
-Shanka,Shanka _23.jpg,thumb,0.23501815130159376,0.490226,close
-Shanka,Shanka _23.jpg,index,0.1307995943597365,0.773722,close
-Shanka,Shanka _23.jpg,middle,0.09714049177709128,0.87716,close
-Shanka,Shanka _23.jpg,ring,0.12047893266977118,0.943626,close
-Shanka,Shanka _23.jpg,little,0.15629773956311568,0.941407,close
+Samdamsha,Shanka _23.jpg,thumb,0.23501815130159376,0.490226,close
+Samdamsha,Shanka _23.jpg,index,0.1307995943597365,0.773722,close
+Samdamsha,Shanka _23.jpg,middle,0.09714049177709128,0.87716,close
+Samdamsha,Shanka _23.jpg,ring,0.12047893266977118,0.943626,close
+Samdamsha,Shanka _23.jpg,little,0.15629773956311568,0.941407,close
 Chandrakala,Chandrakala_101.jpg,thumb,0.08139876955982434,0.409824,close
 Chandrakala,Chandrakala_101.jpg,index,1.1831620860443015,1.370715,close
 Chandrakala,Chandrakala_101.jpg,middle,0.7115378704423303,0.90653,close
@@ -1554,11 +1554,11 @@ Ardhachandran,Ardhachandran_55.jpg,index,0.5272379264856211,1.390364,close
 Ardhachandran,Ardhachandran_55.jpg,middle,0.5945802870570231,1.476903,close
 Ardhachandran,Ardhachandran_55.jpg,ring,0.5934790343198532,1.415538,close
 Ardhachandran,Ardhachandran_55.jpg,little,0.5356657950011972,1.246188,close
-Shanka,Shanka _435.jpg,thumb,0.13997660195914197,0.490226,close
-Shanka,Shanka _435.jpg,index,0.048959623608560564,0.773722,close
-Shanka,Shanka _435.jpg,middle,0.06571088033866586,0.87716,close
-Shanka,Shanka _435.jpg,ring,0.11241497464878134,0.943626,close
-Shanka,Shanka _435.jpg,little,0.1626857065403911,0.941407,close
+Samdamsha,Shanka _435.jpg,thumb,0.13997660195914197,0.490226,close
+Samdamsha,Shanka _435.jpg,index,0.048959623608560564,0.773722,close
+Samdamsha,Shanka _435.jpg,middle,0.06571088033866586,0.87716,close
+Samdamsha,Shanka _435.jpg,ring,0.11241497464878134,0.943626,close
+Samdamsha,Shanka _435.jpg,little,0.1626857065403911,0.941407,close
 Pathaka,Pathaka_451.jpg,thumb,0.3089344667810239,0.364319,close
 Pathaka,Pathaka_451.jpg,index,0.2330509094491626,0.305995,close
 Pathaka,Pathaka_451.jpg,middle,0.14009521065536767,0.247841,close
@@ -1634,11 +1634,11 @@ Chandrakala,Chandrakala_379.jpg,index,0.10364591082137027,1.370715,close
 Chandrakala,Chandrakala_379.jpg,middle,0.1330890324297075,0.90653,close
 Chandrakala,Chandrakala_379.jpg,ring,0.10790135714049229,0.776358,close
 Chandrakala,Chandrakala_379.jpg,little,0.08318232027612482,0.728704,close
-Shanka,Shanka _392.jpg,thumb,0.5393079814223916,0.490226,needs_adjustment
-Shanka,Shanka _392.jpg,index,0.85202999040263,0.773722,needs_adjustment
-Shanka,Shanka _392.jpg,middle,0.9459638005310752,0.87716,needs_adjustment
-Shanka,Shanka _392.jpg,ring,0.9992293605787057,0.943626,needs_adjustment
-Shanka,Shanka _392.jpg,little,0.9637801899367197,0.941407,needs_adjustment
+Samdamsha,Shanka _392.jpg,thumb,0.5393079814223916,0.490226,needs_adjustment
+Samdamsha,Shanka _392.jpg,index,0.85202999040263,0.773722,needs_adjustment
+Samdamsha,Shanka _392.jpg,middle,0.9459638005310752,0.87716,needs_adjustment
+Samdamsha,Shanka _392.jpg,ring,0.9992293605787057,0.943626,needs_adjustment
+Samdamsha,Shanka _392.jpg,little,0.9637801899367197,0.941407,needs_adjustment
 Tripathaka,Tripathaka_468.jpg,thumb,0.20842528068259253,0.386022,close
 Tripathaka,Tripathaka_468.jpg,index,0.25208470502839897,0.387306,close
 Tripathaka,Tripathaka_468.jpg,middle,0.20793824577840153,0.315569,close
@@ -1714,11 +1714,11 @@ Mukulam,Mukulam_220.jpg,index,0.19563629243764727,1.06409,close
 Mukulam,Mukulam_220.jpg,middle,0.19899151601675663,1.083299,close
 Mukulam,Mukulam_220.jpg,ring,0.19493767462653186,1.056322,close
 Mukulam,Mukulam_220.jpg,little,0.2269345127970248,0.938266,close
-Shanka,Shanka _9.jpg,thumb,0.38880574212691454,0.490226,close
-Shanka,Shanka _9.jpg,index,0.6662031867740565,0.773722,close
-Shanka,Shanka _9.jpg,middle,0.7889757672874074,0.87716,close
-Shanka,Shanka _9.jpg,ring,0.8818505230040544,0.943626,close
-Shanka,Shanka _9.jpg,little,0.8770777783460636,0.941407,close
+Samdamsha,Shanka _9.jpg,thumb,0.38880574212691454,0.490226,close
+Samdamsha,Shanka _9.jpg,index,0.6662031867740565,0.773722,close
+Samdamsha,Shanka _9.jpg,middle,0.7889757672874074,0.87716,close
+Samdamsha,Shanka _9.jpg,ring,0.8818505230040544,0.943626,close
+Samdamsha,Shanka _9.jpg,little,0.8770777783460636,0.941407,close
 Hamsasyam,Hamsasyam_550.jpg,thumb,0.3743272240732232,0.458776,close
 Hamsasyam,Hamsasyam_550.jpg,index,0.49063467790538784,0.537487,close
 Hamsasyam,Hamsasyam_550.jpg,middle,0.3645208719348047,0.550244,close
@@ -1749,11 +1749,11 @@ Aralam,Aralam_325.jpg,index,0.17452702752121632,0.376781,close
 Aralam,Aralam_325.jpg,middle,0.15165167618087932,0.338393,close
 Aralam,Aralam_325.jpg,ring,0.1797153049008043,0.381203,close
 Aralam,Aralam_325.jpg,little,0.16963014248499997,0.470206,close
-Shanka,Shanka _89.jpg,thumb,0.17165573992377386,0.490226,close
-Shanka,Shanka _89.jpg,index,0.08692688940578416,0.773722,close
-Shanka,Shanka _89.jpg,middle,0.06916537031507373,0.87716,close
-Shanka,Shanka _89.jpg,ring,0.10394611847363841,0.943626,close
-Shanka,Shanka _89.jpg,little,0.14931591068405545,0.941407,close
+Samdamsha,Shanka _89.jpg,thumb,0.17165573992377386,0.490226,close
+Samdamsha,Shanka _89.jpg,index,0.08692688940578416,0.773722,close
+Samdamsha,Shanka _89.jpg,middle,0.06916537031507373,0.87716,close
+Samdamsha,Shanka _89.jpg,ring,0.10394611847363841,0.943626,close
+Samdamsha,Shanka _89.jpg,little,0.14931591068405545,0.941407,close
 Chaturam,Chaturam_374.jpg,thumb,0.2777876398273269,0.734783,close
 Chaturam,Chaturam_374.jpg,index,0.5042526659944095,1.337445,close
 Chaturam,Chaturam_374.jpg,middle,0.46041135774876596,1.313401,close
@@ -1794,21 +1794,21 @@ Katakamukha,Katakamukha 2_104.jpg,index,0.2808960684295579,0.727806,close
 Katakamukha,Katakamukha 2_104.jpg,middle,0.25226526772378177,0.649841,close
 Katakamukha,Katakamukha 2_104.jpg,ring,0.237644331116665,0.662078,close
 Katakamukha,Katakamukha 2_104.jpg,little,0.17514436079350498,0.738168,close
-Shanka,Shanka _323.jpg,thumb,0.43264096706073696,0.490226,close
-Shanka,Shanka _323.jpg,index,0.5722242616870232,0.773722,close
-Shanka,Shanka _323.jpg,middle,0.6704635942160613,0.87716,close
-Shanka,Shanka _323.jpg,ring,0.7453644220274839,0.943626,close
-Shanka,Shanka _323.jpg,little,0.7618122299585792,0.941407,close
+Samdamsha,Shanka _323.jpg,thumb,0.43264096706073696,0.490226,close
+Samdamsha,Shanka _323.jpg,index,0.5722242616870232,0.773722,close
+Samdamsha,Shanka _323.jpg,middle,0.6704635942160613,0.87716,close
+Samdamsha,Shanka _323.jpg,ring,0.7453644220274839,0.943626,close
+Samdamsha,Shanka _323.jpg,little,0.7618122299585792,0.941407,close
 Mrigasirsha,Mrigasirsha_51.jpg,thumb,0.2597173463648367,0.416242,close
 Mrigasirsha,Mrigasirsha_51.jpg,index,0.4860300702856408,0.607173,close
 Mrigasirsha,Mrigasirsha_51.jpg,middle,0.5835558914463559,0.579788,needs_adjustment
 Mrigasirsha,Mrigasirsha_51.jpg,ring,0.5627866662307658,0.639158,close
 Mrigasirsha,Mrigasirsha_51.jpg,little,0.461326862450013,0.593251,close
-Shanka,Shanka _84.jpg,thumb,0.10145265766556451,0.490226,close
-Shanka,Shanka _84.jpg,index,0.3216793872143498,0.773722,close
-Shanka,Shanka _84.jpg,middle,0.4192656829496282,0.87716,close
-Shanka,Shanka _84.jpg,ring,0.4640105358387866,0.943626,close
-Shanka,Shanka _84.jpg,little,0.4713232332601839,0.941407,close
+Samdamsha,Shanka _84.jpg,thumb,0.10145265766556451,0.490226,close
+Samdamsha,Shanka _84.jpg,index,0.3216793872143498,0.773722,close
+Samdamsha,Shanka _84.jpg,middle,0.4192656829496282,0.87716,close
+Samdamsha,Shanka _84.jpg,ring,0.4640105358387866,0.943626,close
+Samdamsha,Shanka _84.jpg,little,0.4713232332601839,0.941407,close
 Kapith,Kapith_134.jpg,thumb,0.30337208529301896,0.376558,close
 Kapith,Kapith_134.jpg,index,0.6933377652730167,0.519106,needs_adjustment
 Kapith,Kapith_134.jpg,middle,0.7058334235552421,0.550719,needs_adjustment
@@ -1889,11 +1889,11 @@ Tripathaka,Tripathaka_416.jpg,index,0.04784167968359547,0.387306,close
 Tripathaka,Tripathaka_416.jpg,middle,0.043883233598550106,0.315569,close
 Tripathaka,Tripathaka_416.jpg,ring,0.0781483891199986,0.29717,close
 Tripathaka,Tripathaka_416.jpg,little,0.12099656796002921,0.357594,close
-Shanka,Shanka _262.jpg,thumb,0.45103312013372576,0.490226,close
-Shanka,Shanka _262.jpg,index,0.6631030395138451,0.773722,close
-Shanka,Shanka _262.jpg,middle,0.8084303016186426,0.87716,close
-Shanka,Shanka _262.jpg,ring,0.8931689912842596,0.943626,close
-Shanka,Shanka _262.jpg,little,0.9004511802687458,0.941407,close
+Samdamsha,Shanka _262.jpg,thumb,0.45103312013372576,0.490226,close
+Samdamsha,Shanka _262.jpg,index,0.6631030395138451,0.773722,close
+Samdamsha,Shanka _262.jpg,middle,0.8084303016186426,0.87716,close
+Samdamsha,Shanka _262.jpg,ring,0.8931689912842596,0.943626,close
+Samdamsha,Shanka _262.jpg,little,0.9004511802687458,0.941407,close
 Kapith,Kapith_42.jpg,thumb,0.6482741203827382,0.376558,needs_adjustment
 Kapith,Kapith_42.jpg,index,0.5916992680571804,0.519106,needs_adjustment
 Kapith,Kapith_42.jpg,middle,0.5278143024878603,0.550719,close
@@ -2009,11 +2009,11 @@ Chaturam,Chaturam_395.jpg,index,0.08840818124697403,1.337445,close
 Chaturam,Chaturam_395.jpg,middle,0.07349329340811275,1.313401,close
 Chaturam,Chaturam_395.jpg,ring,0.08888129254762958,1.319845,close
 Chaturam,Chaturam_395.jpg,little,0.11072891099639387,1.368564,close
-Shanka,Shanka _43.jpg,thumb,0.061262271706987836,0.490226,close
-Shanka,Shanka _43.jpg,index,0.04285433008081001,0.773722,close
-Shanka,Shanka _43.jpg,middle,0.05727887706583728,0.87716,close
-Shanka,Shanka _43.jpg,ring,0.10504397441239458,0.943626,close
-Shanka,Shanka _43.jpg,little,0.15310183940441385,0.941407,close
+Samdamsha,Shanka _43.jpg,thumb,0.061262271706987836,0.490226,close
+Samdamsha,Shanka _43.jpg,index,0.04285433008081001,0.773722,close
+Samdamsha,Shanka _43.jpg,middle,0.05727887706583728,0.87716,close
+Samdamsha,Shanka _43.jpg,ring,0.10504397441239458,0.943626,close
+Samdamsha,Shanka _43.jpg,little,0.15310183940441385,0.941407,close
 Trishulam,Trishulam_270.jpg,thumb,0.11896380882894665,0.347144,close
 Trishulam,Trishulam_270.jpg,index,0.02256310639898671,0.470513,close
 Trishulam,Trishulam_270.jpg,middle,0.0484955735401672,0.365627,close
@@ -2129,11 +2129,11 @@ Kangulam,Kangulam_225.jpg,index,0.6626061568349848,0.582136,needs_adjustment
 Kangulam,Kangulam_225.jpg,middle,0.575232202001248,0.744235,close
 Kangulam,Kangulam_225.jpg,ring,0.4841367051906864,0.593299,close
 Kangulam,Kangulam_225.jpg,little,0.5217134421495184,0.81682,close
-Shanka,Shanka _612.jpg,thumb,0.30134936488185515,0.490226,close
-Shanka,Shanka _612.jpg,index,0.31021025383805256,0.773722,close
-Shanka,Shanka _612.jpg,middle,0.2125051502168048,0.87716,close
-Shanka,Shanka _612.jpg,ring,0.1464927078560664,0.943626,close
-Shanka,Shanka _612.jpg,little,0.14115026990910362,0.941407,close
+Samdamsha,Shanka _612.jpg,thumb,0.30134936488185515,0.490226,close
+Samdamsha,Shanka _612.jpg,index,0.31021025383805256,0.773722,close
+Samdamsha,Shanka _612.jpg,middle,0.2125051502168048,0.87716,close
+Samdamsha,Shanka _612.jpg,ring,0.1464927078560664,0.943626,close
+Samdamsha,Shanka _612.jpg,little,0.14115026990910362,0.941407,close
 Suchi,Suchi_364.jpg,thumb,0.32849525372459487,0.527268,close
 Suchi,Suchi_364.jpg,index,0.7082685351237582,0.820151,close
 Suchi,Suchi_364.jpg,middle,0.4487319527170795,0.626319,close
@@ -2149,11 +2149,11 @@ Simhamukham,Simhamukham_465.jpg,index,0.15644859132020666,0.703532,close
 Simhamukham,Simhamukham_465.jpg,middle,0.32233680996709446,0.817839,close
 Simhamukham,Simhamukham_465.jpg,ring,0.3285853173866828,0.825536,close
 Simhamukham,Simhamukham_465.jpg,little,0.21635675746353294,0.8157,close
-Shanka,Shanka _390.jpg,thumb,0.13819154873380873,0.490226,close
-Shanka,Shanka _390.jpg,index,0.15748611758005726,0.773722,close
-Shanka,Shanka _390.jpg,middle,0.10487044202166504,0.87716,close
-Shanka,Shanka _390.jpg,ring,0.12638118744168375,0.943626,close
-Shanka,Shanka _390.jpg,little,0.12573560864306738,0.941407,close
+Samdamsha,Shanka _390.jpg,thumb,0.13819154873380873,0.490226,close
+Samdamsha,Shanka _390.jpg,index,0.15748611758005726,0.773722,close
+Samdamsha,Shanka _390.jpg,middle,0.10487044202166504,0.87716,close
+Samdamsha,Shanka _390.jpg,ring,0.12638118744168375,0.943626,close
+Samdamsha,Shanka _390.jpg,little,0.12573560864306738,0.941407,close
 Shukatundam,Shukatundam_247.jpg,thumb,0.32244463863509926,0.436607,close
 Shukatundam,Shukatundam_247.jpg,index,0.16114708914190226,0.689251,close
 Shukatundam,Shukatundam_247.jpg,middle,0.05158508744321046,0.885051,close
@@ -2434,11 +2434,11 @@ Shukatundam,Shukatundam_349.jpg,index,0.10708384151498969,0.689251,close
 Shukatundam,Shukatundam_349.jpg,middle,0.12767704125312052,0.885051,close
 Shukatundam,Shukatundam_349.jpg,ring,0.22473488982197687,0.725757,close
 Shukatundam,Shukatundam_349.jpg,little,0.3424727916239742,0.757154,close
-Shanka,Shanka _219.jpg,thumb,0.22348637925141993,0.490226,close
-Shanka,Shanka _219.jpg,index,0.14303888997157166,0.773722,close
-Shanka,Shanka _219.jpg,middle,0.1050319705842095,0.87716,close
-Shanka,Shanka _219.jpg,ring,0.1385925125758453,0.943626,close
-Shanka,Shanka _219.jpg,little,0.21306657635218318,0.941407,close
+Samdamsha,Shanka _219.jpg,thumb,0.22348637925141993,0.490226,close
+Samdamsha,Shanka _219.jpg,index,0.14303888997157166,0.773722,close
+Samdamsha,Shanka _219.jpg,middle,0.1050319705842095,0.87716,close
+Samdamsha,Shanka _219.jpg,ring,0.1385925125758453,0.943626,close
+Samdamsha,Shanka _219.jpg,little,0.21306657635218318,0.941407,close
 Hamsapaksha,Hamsapaksha_336.jpg,thumb,0.13971216047283172,0.486459,close
 Hamsapaksha,Hamsapaksha_336.jpg,index,0.1664772397864762,0.813365,close
 Hamsapaksha,Hamsapaksha_336.jpg,middle,0.12969291844592,0.923383,close
@@ -2579,11 +2579,11 @@ Katakamukha,Katakamukha 2_21.jpg,index,0.28566385858582793,0.727806,close
 Katakamukha,Katakamukha 2_21.jpg,middle,0.39374715419750883,0.649841,close
 Katakamukha,Katakamukha 2_21.jpg,ring,0.4218202878356227,0.662078,close
 Katakamukha,Katakamukha 2_21.jpg,little,0.3825042841593136,0.738168,close
-Shanka,Shanka _402.jpg,thumb,0.22079088528027566,0.490226,close
-Shanka,Shanka _402.jpg,index,0.07699552086097192,0.773722,close
-Shanka,Shanka _402.jpg,middle,0.06687528380331624,0.87716,close
-Shanka,Shanka _402.jpg,ring,0.0758899983498969,0.943626,close
-Shanka,Shanka _402.jpg,little,0.11134437061161814,0.941407,close
+Samdamsha,Shanka _402.jpg,thumb,0.22079088528027566,0.490226,close
+Samdamsha,Shanka _402.jpg,index,0.07699552086097192,0.773722,close
+Samdamsha,Shanka _402.jpg,middle,0.06687528380331624,0.87716,close
+Samdamsha,Shanka _402.jpg,ring,0.0758899983498969,0.943626,close
+Samdamsha,Shanka _402.jpg,little,0.11134437061161814,0.941407,close
 Hamsasyam,Hamsasyam_118.jpg,thumb,0.38167964709908386,0.458776,close
 Hamsasyam,Hamsasyam_118.jpg,index,0.48326587388422376,0.537487,close
 Hamsasyam,Hamsasyam_118.jpg,middle,0.38157663591780666,0.550244,close
@@ -2594,11 +2594,11 @@ Bramaram,Bramaram_399.jpg,index,0.1859532159405265,0.536419,close
 Bramaram,Bramaram_399.jpg,middle,0.20864006974231641,0.455256,close
 Bramaram,Bramaram_399.jpg,ring,0.09778280269199284,0.511156,close
 Bramaram,Bramaram_399.jpg,little,0.1337400287999777,0.490874,close
-Shanka,Shanka _382.jpg,thumb,0.08050110355346607,0.490226,close
-Shanka,Shanka _382.jpg,index,0.06008649175402839,0.773722,close
-Shanka,Shanka _382.jpg,middle,0.0796824504271592,0.87716,close
-Shanka,Shanka _382.jpg,ring,0.10692635259933185,0.943626,close
-Shanka,Shanka _382.jpg,little,0.1375993690586723,0.941407,close
+Samdamsha,Shanka _382.jpg,thumb,0.08050110355346607,0.490226,close
+Samdamsha,Shanka _382.jpg,index,0.06008649175402839,0.773722,close
+Samdamsha,Shanka _382.jpg,middle,0.0796824504271592,0.87716,close
+Samdamsha,Shanka _382.jpg,ring,0.10692635259933185,0.943626,close
+Samdamsha,Shanka _382.jpg,little,0.1375993690586723,0.941407,close
 Mayura,Mayura_14.jpg,thumb,0.24413925677583298,0.337406,close
 Mayura,Mayura_14.jpg,index,0.23088819424812743,0.39396,close
 Mayura,Mayura_14.jpg,middle,0.10614734367215221,0.454632,close
@@ -2684,11 +2684,11 @@ Aralam,Aralam_609.jpg,index,0.1926674632344435,0.376781,close
 Aralam,Aralam_609.jpg,middle,0.12372490267424568,0.338393,close
 Aralam,Aralam_609.jpg,ring,0.10240169522454344,0.381203,close
 Aralam,Aralam_609.jpg,little,0.06560888385076144,0.470206,close
-Shanka,Shanka _205.jpg,thumb,0.1989462917128294,0.490226,close
-Shanka,Shanka _205.jpg,index,0.07422891059348136,0.773722,close
-Shanka,Shanka _205.jpg,middle,0.08191839714313394,0.87716,close
-Shanka,Shanka _205.jpg,ring,0.12976545660324412,0.943626,close
-Shanka,Shanka _205.jpg,little,0.17762005829280236,0.941407,close
+Samdamsha,Shanka _205.jpg,thumb,0.1989462917128294,0.490226,close
+Samdamsha,Shanka _205.jpg,index,0.07422891059348136,0.773722,close
+Samdamsha,Shanka _205.jpg,middle,0.08191839714313394,0.87716,close
+Samdamsha,Shanka _205.jpg,ring,0.12976545660324412,0.943626,close
+Samdamsha,Shanka _205.jpg,little,0.17762005829280236,0.941407,close
 Pathaka,Pathaka_45.jpg,thumb,0.1303145702840292,0.364319,close
 Pathaka,Pathaka_45.jpg,index,0.15858091709046152,0.305995,close
 Pathaka,Pathaka_45.jpg,middle,0.10232550366965915,0.247841,close
@@ -2839,11 +2839,11 @@ Sikharam,Sikharam_77.jpg,index,0.14274954757232544,0.936918,close
 Sikharam,Sikharam_77.jpg,middle,0.14764960043912814,0.92246,close
 Sikharam,Sikharam_77.jpg,ring,0.16013567167694692,0.846318,close
 Sikharam,Sikharam_77.jpg,little,0.16758334257636814,0.775294,close
-Shanka,Shanka _598.jpg,thumb,0.05726947659438677,0.490226,close
-Shanka,Shanka _598.jpg,index,0.07061551080117578,0.773722,close
-Shanka,Shanka _598.jpg,middle,0.07008733569176812,0.87716,close
-Shanka,Shanka _598.jpg,ring,0.1078683442850207,0.943626,close
-Shanka,Shanka _598.jpg,little,0.14132506770843495,0.941407,close
+Samdamsha,Shanka _598.jpg,thumb,0.05726947659438677,0.490226,close
+Samdamsha,Shanka _598.jpg,index,0.07061551080117578,0.773722,close
+Samdamsha,Shanka _598.jpg,middle,0.07008733569176812,0.87716,close
+Samdamsha,Shanka _598.jpg,ring,0.1078683442850207,0.943626,close
+Samdamsha,Shanka _598.jpg,little,0.14132506770843495,0.941407,close
 Trishulam,Trishulam_176.jpg,thumb,0.12312412994308847,0.347144,close
 Trishulam,Trishulam_176.jpg,index,0.1363912627788207,0.470513,close
 Trishulam,Trishulam_176.jpg,middle,0.19136705951907923,0.365627,close
@@ -2854,11 +2854,11 @@ Shukatundam,Shukatundam_149.jpg,index,0.19357523053953957,0.689251,close
 Shukatundam,Shukatundam_149.jpg,middle,0.07313246114085972,0.885051,close
 Shukatundam,Shukatundam_149.jpg,ring,0.14069293757517995,0.725757,close
 Shukatundam,Shukatundam_149.jpg,little,0.17666446024057397,0.757154,close
-Shanka,Shanka _522.jpg,thumb,0.2423748667437756,0.490226,close
-Shanka,Shanka _522.jpg,index,0.1502923838229152,0.773722,close
-Shanka,Shanka _522.jpg,middle,0.10281969209232225,0.87716,close
-Shanka,Shanka _522.jpg,ring,0.11684308655000426,0.943626,close
-Shanka,Shanka _522.jpg,little,0.16148093318486578,0.941407,close
+Samdamsha,Shanka _522.jpg,thumb,0.2423748667437756,0.490226,close
+Samdamsha,Shanka _522.jpg,index,0.1502923838229152,0.773722,close
+Samdamsha,Shanka _522.jpg,middle,0.10281969209232225,0.87716,close
+Samdamsha,Shanka _522.jpg,ring,0.11684308655000426,0.943626,close
+Samdamsha,Shanka _522.jpg,little,0.16148093318486578,0.941407,close
 Kapith,Kapith_22.jpg,thumb,0.1524387166128029,0.376558,close
 Kapith,Kapith_22.jpg,index,0.10092730888874715,0.519106,close
 Kapith,Kapith_22.jpg,middle,0.18596950757365252,0.550719,close
@@ -2894,11 +2894,11 @@ Sikharam,Sikharam_107.jpg,index,0.11330381355185537,0.936918,close
 Sikharam,Sikharam_107.jpg,middle,0.12287566923682755,0.92246,close
 Sikharam,Sikharam_107.jpg,ring,0.1280688956491583,0.846318,close
 Sikharam,Sikharam_107.jpg,little,0.13926401777432768,0.775294,close
-Shanka,Shanka _527.jpg,thumb,0.08835049804961843,0.490226,close
-Shanka,Shanka _527.jpg,index,0.052129568652767244,0.773722,close
-Shanka,Shanka _527.jpg,middle,0.0684082626306108,0.87716,close
-Shanka,Shanka _527.jpg,ring,0.11518146204911883,0.943626,close
-Shanka,Shanka _527.jpg,little,0.16543331471778197,0.941407,close
+Samdamsha,Shanka _527.jpg,thumb,0.08835049804961843,0.490226,close
+Samdamsha,Shanka _527.jpg,index,0.052129568652767244,0.773722,close
+Samdamsha,Shanka _527.jpg,middle,0.0684082626306108,0.87716,close
+Samdamsha,Shanka _527.jpg,ring,0.11518146204911883,0.943626,close
+Samdamsha,Shanka _527.jpg,little,0.16543331471778197,0.941407,close
 Ardhachandran,Ardhachandran_121.jpg,thumb,0.22917718817101945,0.478216,close
 Ardhachandran,Ardhachandran_121.jpg,index,0.3105216557529882,1.390364,close
 Ardhachandran,Ardhachandran_121.jpg,middle,0.2831457213665677,1.476903,close
@@ -2939,11 +2939,11 @@ Katakamukha,Katakamukha 2_60.jpg,index,0.23961747360795793,0.727806,close
 Katakamukha,Katakamukha 2_60.jpg,middle,0.22023999203793454,0.649841,close
 Katakamukha,Katakamukha 2_60.jpg,ring,0.1837964109634475,0.662078,close
 Katakamukha,Katakamukha 2_60.jpg,little,0.2595334878178003,0.738168,close
-Shanka,Shanka _299.jpg,thumb,0.18795075892889918,0.490226,close
-Shanka,Shanka _299.jpg,index,0.09423419021223801,0.773722,close
-Shanka,Shanka _299.jpg,middle,0.062478974414264095,0.87716,close
-Shanka,Shanka _299.jpg,ring,0.09522357596582623,0.943626,close
-Shanka,Shanka _299.jpg,little,0.14210610341012986,0.941407,close
+Samdamsha,Shanka _299.jpg,thumb,0.18795075892889918,0.490226,close
+Samdamsha,Shanka _299.jpg,index,0.09423419021223801,0.773722,close
+Samdamsha,Shanka _299.jpg,middle,0.062478974414264095,0.87716,close
+Samdamsha,Shanka _299.jpg,ring,0.09522357596582623,0.943626,close
+Samdamsha,Shanka _299.jpg,little,0.14210610341012986,0.941407,close
 Hamsapaksha,Hamsapaksha_416.jpg,thumb,0.23649906207284105,0.486459,close
 Hamsapaksha,Hamsapaksha_416.jpg,index,0.29660138478822085,0.813365,close
 Hamsapaksha,Hamsapaksha_416.jpg,middle,0.2774203725651775,0.923383,close
@@ -2969,11 +2969,11 @@ Pathaka,Pathaka_28.jpg,index,0.1457931615276047,0.305995,close
 Pathaka,Pathaka_28.jpg,middle,0.09543358168711677,0.247841,close
 Pathaka,Pathaka_28.jpg,ring,0.06794830708745381,0.275526,close
 Pathaka,Pathaka_28.jpg,little,0.0634826258528611,0.370192,close
-Shanka,Shanka _153.jpg,thumb,0.05473914478325258,0.490226,close
-Shanka,Shanka _153.jpg,index,0.1373741024825599,0.773722,close
-Shanka,Shanka _153.jpg,middle,0.14922474569955368,0.87716,close
-Shanka,Shanka _153.jpg,ring,0.17047108845801837,0.943626,close
-Shanka,Shanka _153.jpg,little,0.18222680798166827,0.941407,close
+Samdamsha,Shanka _153.jpg,thumb,0.05473914478325258,0.490226,close
+Samdamsha,Shanka _153.jpg,index,0.1373741024825599,0.773722,close
+Samdamsha,Shanka _153.jpg,middle,0.14922474569955368,0.87716,close
+Samdamsha,Shanka _153.jpg,ring,0.17047108845801837,0.943626,close
+Samdamsha,Shanka _153.jpg,little,0.18222680798166827,0.941407,close
 Ardhachandran,Ardhachandran_274.jpg,thumb,0.3200372586287573,0.478216,close
 Ardhachandran,Ardhachandran_274.jpg,index,1.3451761691985356,1.390364,close
 Ardhachandran,Ardhachandran_274.jpg,middle,1.4436408692840965,1.476903,close
@@ -3184,11 +3184,11 @@ Pathaka,Pathaka_162.jpg,index,0.2483635545570067,0.305995,close
 Pathaka,Pathaka_162.jpg,middle,0.18285858477968253,0.247841,close
 Pathaka,Pathaka_162.jpg,ring,0.11935296911402213,0.275526,close
 Pathaka,Pathaka_162.jpg,little,0.11232128806130873,0.370192,close
-Shanka,Shanka _318.jpg,thumb,0.18690313608182035,0.490226,close
-Shanka,Shanka _318.jpg,index,0.07270445990947857,0.773722,close
-Shanka,Shanka _318.jpg,middle,0.059151233594906705,0.87716,close
-Shanka,Shanka _318.jpg,ring,0.10261843249011922,0.943626,close
-Shanka,Shanka _318.jpg,little,0.13904622119841353,0.941407,close
+Samdamsha,Shanka _318.jpg,thumb,0.18690313608182035,0.490226,close
+Samdamsha,Shanka _318.jpg,index,0.07270445990947857,0.773722,close
+Samdamsha,Shanka _318.jpg,middle,0.059151233594906705,0.87716,close
+Samdamsha,Shanka _318.jpg,ring,0.10261843249011922,0.943626,close
+Samdamsha,Shanka _318.jpg,little,0.13904622119841353,0.941407,close
 Suchi,Suchi_410.jpg,thumb,0.3900780043603441,0.527268,close
 Suchi,Suchi_410.jpg,index,0.5625072792724578,0.820151,close
 Suchi,Suchi_410.jpg,middle,0.4942945058919813,0.626319,close
@@ -3264,11 +3264,11 @@ Sikharam,Sikharam_129.jpg,index,0.20085011671844336,0.936918,close
 Sikharam,Sikharam_129.jpg,middle,0.19688950790039925,0.92246,close
 Sikharam,Sikharam_129.jpg,ring,0.1965467300993912,0.846318,close
 Sikharam,Sikharam_129.jpg,little,0.19930075567695282,0.775294,close
-Shanka,Shanka _82.jpg,thumb,0.06079399190538394,0.490226,close
-Shanka,Shanka _82.jpg,index,0.06915958175124347,0.773722,close
-Shanka,Shanka _82.jpg,middle,0.09484945638612079,0.87716,close
-Shanka,Shanka _82.jpg,ring,0.13247108642609973,0.943626,close
-Shanka,Shanka _82.jpg,little,0.16941513823736223,0.941407,close
+Samdamsha,Shanka _82.jpg,thumb,0.06079399190538394,0.490226,close
+Samdamsha,Shanka _82.jpg,index,0.06915958175124347,0.773722,close
+Samdamsha,Shanka _82.jpg,middle,0.09484945638612079,0.87716,close
+Samdamsha,Shanka _82.jpg,ring,0.13247108642609973,0.943626,close
+Samdamsha,Shanka _82.jpg,little,0.16941513823736223,0.941407,close
 Mukulam,Mukulam_412.jpg,thumb,0.2210340640708675,0.745171,close
 Mukulam,Mukulam_412.jpg,index,0.3693872315902155,1.06409,close
 Mukulam,Mukulam_412.jpg,middle,0.316403193230253,1.083299,close
@@ -3474,11 +3474,11 @@ Mayura,Mayura_507.jpg,index,0.16200666716626666,0.39396,close
 Mayura,Mayura_507.jpg,middle,0.09352146718922315,0.454632,close
 Mayura,Mayura_507.jpg,ring,0.09613394722100282,0.46043,close
 Mayura,Mayura_507.jpg,little,0.08796164965145217,0.594614,close
-Shanka,Shanka _486.jpg,thumb,0.4481633034462813,0.490226,close
-Shanka,Shanka _486.jpg,index,0.7152405541079248,0.773722,close
-Shanka,Shanka _486.jpg,middle,0.7959715973251209,0.87716,close
-Shanka,Shanka _486.jpg,ring,0.8734299319342866,0.943626,close
-Shanka,Shanka _486.jpg,little,0.8925115783970137,0.941407,close
+Samdamsha,Shanka _486.jpg,thumb,0.4481633034462813,0.490226,close
+Samdamsha,Shanka _486.jpg,index,0.7152405541079248,0.773722,close
+Samdamsha,Shanka _486.jpg,middle,0.7959715973251209,0.87716,close
+Samdamsha,Shanka _486.jpg,ring,0.8734299319342866,0.943626,close
+Samdamsha,Shanka _486.jpg,little,0.8925115783970137,0.941407,close
 Sarpasirsha,Sarpasirsha_516.jpg,thumb,0.14278268292925167,0.33135,close
 Sarpasirsha,Sarpasirsha_516.jpg,index,0.12614098066578852,0.354026,close
 Sarpasirsha,Sarpasirsha_516.jpg,middle,0.10484438625732531,0.33317,close
@@ -3559,11 +3559,11 @@ Mushti,Mushti_63.jpg,index,0.13845172545233203,1.206814,close
 Mushti,Mushti_63.jpg,middle,0.1346758985713049,1.198727,close
 Mushti,Mushti_63.jpg,ring,0.10398149874192068,1.100523,close
 Mushti,Mushti_63.jpg,little,0.08134284780422868,1.033434,close
-Shanka,Shanka _632.jpg,thumb,0.06721175671341131,0.490226,close
-Shanka,Shanka _632.jpg,index,0.06440447098623471,0.773722,close
-Shanka,Shanka _632.jpg,middle,0.09234835643174742,0.87716,close
-Shanka,Shanka _632.jpg,ring,0.13093824911830748,0.943626,close
-Shanka,Shanka _632.jpg,little,0.15216004603823569,0.941407,close
+Samdamsha,Shanka _632.jpg,thumb,0.06721175671341131,0.490226,close
+Samdamsha,Shanka _632.jpg,index,0.06440447098623471,0.773722,close
+Samdamsha,Shanka _632.jpg,middle,0.09234835643174742,0.87716,close
+Samdamsha,Shanka _632.jpg,ring,0.13093824911830748,0.943626,close
+Samdamsha,Shanka _632.jpg,little,0.15216004603823569,0.941407,close
 Ardhachandran,Ardhachandran_200.jpg,thumb,0.407001498727225,0.478216,close
 Ardhachandran,Ardhachandran_200.jpg,index,1.2420826120334778,1.390364,close
 Ardhachandran,Ardhachandran_200.jpg,middle,1.2921568681544315,1.476903,close
@@ -3624,11 +3624,11 @@ Padmakosha,Padmakosha_445.jpg,index,1.1549176617731285,1.053794,needs_adjustment
 Padmakosha,Padmakosha_445.jpg,middle,1.2262570042478815,1.088893,needs_adjustment
 Padmakosha,Padmakosha_445.jpg,ring,1.0797758853881283,1.046095,needs_adjustment
 Padmakosha,Padmakosha_445.jpg,little,0.7376742268403111,0.861909,close
-Shanka,Shanka _156.jpg,thumb,0.2803447183554627,0.490226,close
-Shanka,Shanka _156.jpg,index,0.12973837355057677,0.773722,close
-Shanka,Shanka _156.jpg,middle,0.10183895129218848,0.87716,close
-Shanka,Shanka _156.jpg,ring,0.1392450310383382,0.943626,close
-Shanka,Shanka _156.jpg,little,0.1907911649427341,0.941407,close
+Samdamsha,Shanka _156.jpg,thumb,0.2803447183554627,0.490226,close
+Samdamsha,Shanka _156.jpg,index,0.12973837355057677,0.773722,close
+Samdamsha,Shanka _156.jpg,middle,0.10183895129218848,0.87716,close
+Samdamsha,Shanka _156.jpg,ring,0.1392450310383382,0.943626,close
+Samdamsha,Shanka _156.jpg,little,0.1907911649427341,0.941407,close
 Tripathaka,Tripathaka_357.jpg,thumb,0.2899660793998209,0.386022,close
 Tripathaka,Tripathaka_357.jpg,index,0.38407132959378015,0.387306,close
 Tripathaka,Tripathaka_357.jpg,middle,0.2957934492593467,0.315569,close
@@ -3884,11 +3884,11 @@ Sikharam,Sikharam_494.jpg,index,0.140361378372347,0.936918,close
 Sikharam,Sikharam_494.jpg,middle,0.14214091597241316,0.92246,close
 Sikharam,Sikharam_494.jpg,ring,0.14723370102528655,0.846318,close
 Sikharam,Sikharam_494.jpg,little,0.15397156579670485,0.775294,close
-Shanka,Shanka _277.jpg,thumb,0.08697437559249102,0.490226,close
-Shanka,Shanka _277.jpg,index,0.15586403193736548,0.773722,close
-Shanka,Shanka _277.jpg,middle,0.13990845243065184,0.87716,close
-Shanka,Shanka _277.jpg,ring,0.12436245942659105,0.943626,close
-Shanka,Shanka _277.jpg,little,0.11358049235978285,0.941407,close
+Samdamsha,Shanka _277.jpg,thumb,0.08697437559249102,0.490226,close
+Samdamsha,Shanka _277.jpg,index,0.15586403193736548,0.773722,close
+Samdamsha,Shanka _277.jpg,middle,0.13990845243065184,0.87716,close
+Samdamsha,Shanka _277.jpg,ring,0.12436245942659105,0.943626,close
+Samdamsha,Shanka _277.jpg,little,0.11358049235978285,0.941407,close
 Ardhachandran,Ardhachandran_183.jpg,thumb,0.0890105208694125,0.478216,close
 Ardhachandran,Ardhachandran_183.jpg,index,0.17323542612141263,1.390364,close
 Ardhachandran,Ardhachandran_183.jpg,middle,0.20236171189802987,1.476903,close
@@ -3924,11 +3924,11 @@ Mushti,Mushti_144.jpg,index,0.20470672937946438,1.206814,close
 Mushti,Mushti_144.jpg,middle,0.2021567394428009,1.198727,close
 Mushti,Mushti_144.jpg,ring,0.18843659543332847,1.100523,close
 Mushti,Mushti_144.jpg,little,0.16836308493427882,1.033434,close
-Shanka,Shanka _8.jpg,thumb,0.4590371300693544,0.490226,close
-Shanka,Shanka _8.jpg,index,0.6476121219612595,0.773722,close
-Shanka,Shanka _8.jpg,middle,0.7795821689954151,0.87716,close
-Shanka,Shanka _8.jpg,ring,0.854898573625168,0.943626,close
-Shanka,Shanka _8.jpg,little,0.8641672111023955,0.941407,close
+Samdamsha,Shanka _8.jpg,thumb,0.4590371300693544,0.490226,close
+Samdamsha,Shanka _8.jpg,index,0.6476121219612595,0.773722,close
+Samdamsha,Shanka _8.jpg,middle,0.7795821689954151,0.87716,close
+Samdamsha,Shanka _8.jpg,ring,0.854898573625168,0.943626,close
+Samdamsha,Shanka _8.jpg,little,0.8641672111023955,0.941407,close
 Katakamukha,Katakamukha 2_386.jpg,thumb,0.2851757336655957,0.527608,close
 Katakamukha,Katakamukha 2_386.jpg,index,0.24144821739321765,0.727806,close
 Katakamukha,Katakamukha 2_386.jpg,middle,0.30642311948447887,0.649841,close
@@ -3999,11 +3999,11 @@ Pathaka,Pathaka_104.jpg,index,0.14294628204948442,0.305995,close
 Pathaka,Pathaka_104.jpg,middle,0.16913209552962896,0.247841,close
 Pathaka,Pathaka_104.jpg,ring,0.25755759271921985,0.275526,close
 Pathaka,Pathaka_104.jpg,little,0.3811314096842656,0.370192,needs_adjustment
-Shanka,Shanka _472.jpg,thumb,0.4505618780923367,0.490226,close
-Shanka,Shanka _472.jpg,index,0.8068083156227581,0.773722,needs_adjustment
-Shanka,Shanka _472.jpg,middle,0.9538490484051518,0.87716,needs_adjustment
-Shanka,Shanka _472.jpg,ring,1.019507022197451,0.943626,needs_adjustment
-Shanka,Shanka _472.jpg,little,0.9788903683083312,0.941407,needs_adjustment
+Samdamsha,Shanka _472.jpg,thumb,0.4505618780923367,0.490226,close
+Samdamsha,Shanka _472.jpg,index,0.8068083156227581,0.773722,needs_adjustment
+Samdamsha,Shanka _472.jpg,middle,0.9538490484051518,0.87716,needs_adjustment
+Samdamsha,Shanka _472.jpg,ring,1.019507022197451,0.943626,needs_adjustment
+Samdamsha,Shanka _472.jpg,little,0.9788903683083312,0.941407,needs_adjustment
 Sarpasirsha,Sarpasirsha_185.jpg,thumb,0.11200692615913863,0.33135,close
 Sarpasirsha,Sarpasirsha_185.jpg,index,0.1422754940849243,0.354026,close
 Sarpasirsha,Sarpasirsha_185.jpg,middle,0.1411963865616831,0.33317,close
@@ -4049,21 +4049,21 @@ Katrimukha,Katrimukha_441.jpg,index,0.04234438740290535,0.601758,close
 Katrimukha,Katrimukha_441.jpg,middle,0.06142851153839329,0.488312,close
 Katrimukha,Katrimukha_441.jpg,ring,0.09595443236579171,0.409162,close
 Katrimukha,Katrimukha_441.jpg,little,0.1169033990507804,0.525923,close
-Shanka,Shanka _281.jpg,thumb,0.053356426445628394,0.490226,close
-Shanka,Shanka _281.jpg,index,0.16621029273475393,0.773722,close
-Shanka,Shanka _281.jpg,middle,0.19162789027246113,0.87716,close
-Shanka,Shanka _281.jpg,ring,0.21913732706564348,0.943626,close
-Shanka,Shanka _281.jpg,little,0.23817858482741616,0.941407,close
+Samdamsha,Shanka _281.jpg,thumb,0.053356426445628394,0.490226,close
+Samdamsha,Shanka _281.jpg,index,0.16621029273475393,0.773722,close
+Samdamsha,Shanka _281.jpg,middle,0.19162789027246113,0.87716,close
+Samdamsha,Shanka _281.jpg,ring,0.21913732706564348,0.943626,close
+Samdamsha,Shanka _281.jpg,little,0.23817858482741616,0.941407,close
 Sarpasirsha,Sarpasirsha_97.jpg,thumb,0.19363506374555903,0.33135,close
 Sarpasirsha,Sarpasirsha_97.jpg,index,0.18691382866247613,0.354026,close
 Sarpasirsha,Sarpasirsha_97.jpg,middle,0.16241071060977483,0.33317,close
 Sarpasirsha,Sarpasirsha_97.jpg,ring,0.13848250645539462,0.353366,close
 Sarpasirsha,Sarpasirsha_97.jpg,little,0.11973709236562645,0.43788,close
-Shanka,Shanka _296.jpg,thumb,0.500424161727737,0.490226,needs_adjustment
-Shanka,Shanka _296.jpg,index,0.7849323468873319,0.773722,needs_adjustment
-Shanka,Shanka _296.jpg,middle,0.8522732546482218,0.87716,close
-Shanka,Shanka _296.jpg,ring,0.8849482607094968,0.943626,close
-Shanka,Shanka _296.jpg,little,0.8546206753406443,0.941407,close
+Samdamsha,Shanka _296.jpg,thumb,0.500424161727737,0.490226,needs_adjustment
+Samdamsha,Shanka _296.jpg,index,0.7849323468873319,0.773722,needs_adjustment
+Samdamsha,Shanka _296.jpg,middle,0.8522732546482218,0.87716,close
+Samdamsha,Shanka _296.jpg,ring,0.8849482607094968,0.943626,close
+Samdamsha,Shanka _296.jpg,little,0.8546206753406443,0.941407,close
 Hamsasyam,Hamsasyam_472.jpg,thumb,0.3843828277075917,0.458776,close
 Hamsasyam,Hamsasyam_472.jpg,index,0.48763508484660273,0.537487,close
 Hamsasyam,Hamsasyam_472.jpg,middle,0.37950068284464034,0.550244,close
@@ -4074,11 +4074,11 @@ Aralam,Aralam_101.jpg,index,0.32539829588120595,0.376781,close
 Aralam,Aralam_101.jpg,middle,0.2589126213105672,0.338393,close
 Aralam,Aralam_101.jpg,ring,0.27695145205609106,0.381203,close
 Aralam,Aralam_101.jpg,little,0.2370666440547879,0.470206,close
-Shanka,Shanka _705.jpg,thumb,0.13784347447918618,0.490226,close
-Shanka,Shanka _705.jpg,index,0.04416919267847144,0.773722,close
-Shanka,Shanka _705.jpg,middle,0.061224276210873924,0.87716,close
-Shanka,Shanka _705.jpg,ring,0.09140563853359274,0.943626,close
-Shanka,Shanka _705.jpg,little,0.11600355978918168,0.941407,close
+Samdamsha,Shanka _705.jpg,thumb,0.13784347447918618,0.490226,close
+Samdamsha,Shanka _705.jpg,index,0.04416919267847144,0.773722,close
+Samdamsha,Shanka _705.jpg,middle,0.061224276210873924,0.87716,close
+Samdamsha,Shanka _705.jpg,ring,0.09140563853359274,0.943626,close
+Samdamsha,Shanka _705.jpg,little,0.11600355978918168,0.941407,close
 Kapith,Kapith_280.jpg,thumb,0.14221449960892105,0.376558,close
 Kapith,Kapith_280.jpg,index,0.11706212536363665,0.519106,close
 Kapith,Kapith_280.jpg,middle,0.21501478866116008,0.550719,close
@@ -4359,11 +4359,11 @@ Aralam,Aralam_550.jpg,index,0.649200674981031,0.376781,needs_adjustment
 Aralam,Aralam_550.jpg,middle,0.5678743372374848,0.338393,needs_adjustment
 Aralam,Aralam_550.jpg,ring,0.496858751237868,0.381203,needs_adjustment
 Aralam,Aralam_550.jpg,little,0.49088216082292724,0.470206,needs_adjustment
-Shanka,Shanka _294.jpg,thumb,0.479833794139307,0.490226,close
-Shanka,Shanka _294.jpg,index,0.737313293290308,0.773722,close
-Shanka,Shanka _294.jpg,middle,0.8329908832562836,0.87716,close
-Shanka,Shanka _294.jpg,ring,0.8986288281913737,0.943626,close
-Shanka,Shanka _294.jpg,little,0.891032639047046,0.941407,close
+Samdamsha,Shanka _294.jpg,thumb,0.479833794139307,0.490226,close
+Samdamsha,Shanka _294.jpg,index,0.737313293290308,0.773722,close
+Samdamsha,Shanka _294.jpg,middle,0.8329908832562836,0.87716,close
+Samdamsha,Shanka _294.jpg,ring,0.8986288281913737,0.943626,close
+Samdamsha,Shanka _294.jpg,little,0.891032639047046,0.941407,close
 Trishulam,Trishulam_517.jpg,thumb,0.05165841344028588,0.347144,close
 Trishulam,Trishulam_517.jpg,index,0.0541326413094413,0.470513,close
 Trishulam,Trishulam_517.jpg,middle,0.029596293412276112,0.365627,close
@@ -4574,11 +4574,11 @@ Hamsasyam,Hamsasyam_141.jpg,index,0.39075903093211517,0.537487,close
 Hamsasyam,Hamsasyam_141.jpg,middle,0.2666308704516073,0.550244,close
 Hamsasyam,Hamsasyam_141.jpg,ring,0.08618439767867699,0.562223,close
 Hamsasyam,Hamsasyam_141.jpg,little,0.21032840386523843,0.589893,close
-Shanka,Shanka _164.jpg,thumb,0.23314195196427917,0.490226,close
-Shanka,Shanka _164.jpg,index,0.12604930735776013,0.773722,close
-Shanka,Shanka _164.jpg,middle,0.10739326778607462,0.87716,close
-Shanka,Shanka _164.jpg,ring,0.13169183255468508,0.943626,close
-Shanka,Shanka _164.jpg,little,0.20017359185586545,0.941407,close
+Samdamsha,Shanka _164.jpg,thumb,0.23314195196427917,0.490226,close
+Samdamsha,Shanka _164.jpg,index,0.12604930735776013,0.773722,close
+Samdamsha,Shanka _164.jpg,middle,0.10739326778607462,0.87716,close
+Samdamsha,Shanka _164.jpg,ring,0.13169183255468508,0.943626,close
+Samdamsha,Shanka _164.jpg,little,0.20017359185586545,0.941407,close
 Kangulam,Kangulam_331.jpg,thumb,0.23142293306781497,0.470297,close
 Kangulam,Kangulam_331.jpg,index,0.32785983721876505,0.582136,close
 Kangulam,Kangulam_331.jpg,middle,0.38739084638148075,0.744235,close
@@ -4724,11 +4724,11 @@ Katakamukha,Katakamukha 2_138.jpg,index,0.1252988585551748,0.727806,close
 Katakamukha,Katakamukha 2_138.jpg,middle,0.2730573483193332,0.649841,close
 Katakamukha,Katakamukha 2_138.jpg,ring,0.2209947191611722,0.662078,close
 Katakamukha,Katakamukha 2_138.jpg,little,0.10939620419712148,0.738168,close
-Shanka,Shanka _246.jpg,thumb,0.492696105696658,0.490226,needs_adjustment
-Shanka,Shanka _246.jpg,index,0.7780189642154257,0.773722,needs_adjustment
-Shanka,Shanka _246.jpg,middle,0.8494019762025429,0.87716,close
-Shanka,Shanka _246.jpg,ring,0.9031639255571992,0.943626,close
-Shanka,Shanka _246.jpg,little,0.8809377461221841,0.941407,close
+Samdamsha,Shanka _246.jpg,thumb,0.492696105696658,0.490226,needs_adjustment
+Samdamsha,Shanka _246.jpg,index,0.7780189642154257,0.773722,needs_adjustment
+Samdamsha,Shanka _246.jpg,middle,0.8494019762025429,0.87716,close
+Samdamsha,Shanka _246.jpg,ring,0.9031639255571992,0.943626,close
+Samdamsha,Shanka _246.jpg,little,0.8809377461221841,0.941407,close
 Katakamukha,Katakamukha 1_161.jpg,thumb,0.5827852710260049,0.527608,needs_adjustment
 Katakamukha,Katakamukha 1_161.jpg,index,0.7296582162536585,0.727806,needs_adjustment
 Katakamukha,Katakamukha 1_161.jpg,middle,0.6300890463488288,0.649841,close
@@ -4754,11 +4754,11 @@ Hamsasyam,Hamsasyam_488.jpg,index,0.11592676718537362,0.537487,close
 Hamsasyam,Hamsasyam_488.jpg,middle,0.07787145559216498,0.550244,close
 Hamsasyam,Hamsasyam_488.jpg,ring,0.12641617290301235,0.562223,close
 Hamsasyam,Hamsasyam_488.jpg,little,0.1401635272242976,0.589893,close
-Shanka,Shanka _67.jpg,thumb,0.08257486322617884,0.490226,close
-Shanka,Shanka _67.jpg,index,0.14740823890599336,0.773722,close
-Shanka,Shanka _67.jpg,middle,0.1360783694645109,0.87716,close
-Shanka,Shanka _67.jpg,ring,0.15804242917869105,0.943626,close
-Shanka,Shanka _67.jpg,little,0.1776020527889812,0.941407,close
+Samdamsha,Shanka _67.jpg,thumb,0.08257486322617884,0.490226,close
+Samdamsha,Shanka _67.jpg,index,0.14740823890599336,0.773722,close
+Samdamsha,Shanka _67.jpg,middle,0.1360783694645109,0.87716,close
+Samdamsha,Shanka _67.jpg,ring,0.15804242917869105,0.943626,close
+Samdamsha,Shanka _67.jpg,little,0.1776020527889812,0.941407,close
 Mushti,Mushti_81.jpg,thumb,0.12717125509171556,0.81514,close
 Mushti,Mushti_81.jpg,index,0.1554468171723002,1.206814,close
 Mushti,Mushti_81.jpg,middle,0.1430659761576509,1.198727,close
@@ -4779,11 +4779,11 @@ Kapith,Kapith_279.jpg,index,0.15859742186647685,0.519106,close
 Kapith,Kapith_279.jpg,middle,0.15104783699242352,0.550719,close
 Kapith,Kapith_279.jpg,ring,0.14694784262164204,0.612434,close
 Kapith,Kapith_279.jpg,little,0.18349243242703725,0.696208,close
-Shanka,Shanka _105.jpg,thumb,0.22300802846039486,0.490226,close
-Shanka,Shanka _105.jpg,index,0.13383863659608966,0.773722,close
-Shanka,Shanka _105.jpg,middle,0.09848632741045998,0.87716,close
-Shanka,Shanka _105.jpg,ring,0.12722610124218436,0.943626,close
-Shanka,Shanka _105.jpg,little,0.2045829713918467,0.941407,close
+Samdamsha,Shanka _105.jpg,thumb,0.22300802846039486,0.490226,close
+Samdamsha,Shanka _105.jpg,index,0.13383863659608966,0.773722,close
+Samdamsha,Shanka _105.jpg,middle,0.09848632741045998,0.87716,close
+Samdamsha,Shanka _105.jpg,ring,0.12722610124218436,0.943626,close
+Samdamsha,Shanka _105.jpg,little,0.2045829713918467,0.941407,close
 Shukatundam,Shukatundam_496.jpg,thumb,0.15712491050307548,0.436607,close
 Shukatundam,Shukatundam_496.jpg,index,0.06750741461073709,0.689251,close
 Shukatundam,Shukatundam_496.jpg,middle,0.09314326815569579,0.885051,close
@@ -4799,11 +4799,11 @@ Trishulam,Trishulam_122.jpg,index,0.08948697876169148,0.470513,close
 Trishulam,Trishulam_122.jpg,middle,0.1691329659315141,0.365627,close
 Trishulam,Trishulam_122.jpg,ring,0.4625777616089828,0.460721,needs_adjustment
 Trishulam,Trishulam_122.jpg,little,0.3925538790365605,0.509144,close
-Shanka,Shanka _469.jpg,thumb,0.455560175050612,0.490226,close
-Shanka,Shanka _469.jpg,index,0.6734562405542597,0.773722,close
-Shanka,Shanka _469.jpg,middle,0.8155317719590869,0.87716,close
-Shanka,Shanka _469.jpg,ring,0.8857293203684946,0.943626,close
-Shanka,Shanka _469.jpg,little,0.8863724109259457,0.941407,close
+Samdamsha,Shanka _469.jpg,thumb,0.455560175050612,0.490226,close
+Samdamsha,Shanka _469.jpg,index,0.6734562405542597,0.773722,close
+Samdamsha,Shanka _469.jpg,middle,0.8155317719590869,0.87716,close
+Samdamsha,Shanka _469.jpg,ring,0.8857293203684946,0.943626,close
+Samdamsha,Shanka _469.jpg,little,0.8863724109259457,0.941407,close
 Mushti,Mushti_0.jpg,thumb,0.48914824974490423,0.81514,close
 Mushti,Mushti_0.jpg,index,0.7812176793312612,1.206814,close
 Mushti,Mushti_0.jpg,middle,0.7888163808882114,1.198727,close
@@ -5009,11 +5009,11 @@ Tripathaka,Tripathaka_370.jpg,index,0.03917138448388614,0.387306,close
 Tripathaka,Tripathaka_370.jpg,middle,0.02729022484908661,0.315569,close
 Tripathaka,Tripathaka_370.jpg,ring,0.10477259907687278,0.29717,close
 Tripathaka,Tripathaka_370.jpg,little,0.04303104155290558,0.357594,close
-Shanka,Shanka _293.jpg,thumb,0.09428623128125217,0.490226,close
-Shanka,Shanka _293.jpg,index,0.11374470484099272,0.773722,close
-Shanka,Shanka _293.jpg,middle,0.10696474345105367,0.87716,close
-Shanka,Shanka _293.jpg,ring,0.13781584071094383,0.943626,close
-Shanka,Shanka _293.jpg,little,0.16890626180424823,0.941407,close
+Samdamsha,Shanka _293.jpg,thumb,0.09428623128125217,0.490226,close
+Samdamsha,Shanka _293.jpg,index,0.11374470484099272,0.773722,close
+Samdamsha,Shanka _293.jpg,middle,0.10696474345105367,0.87716,close
+Samdamsha,Shanka _293.jpg,ring,0.13781584071094383,0.943626,close
+Samdamsha,Shanka _293.jpg,little,0.16890626180424823,0.941407,close
 Sikharam,Sikharam_424.jpg,thumb,0.031292604518472725,0.478594,close
 Sikharam,Sikharam_424.jpg,index,0.14891498668106065,0.936918,close
 Sikharam,Sikharam_424.jpg,middle,0.15052901234710825,0.92246,close
@@ -5064,11 +5064,11 @@ Bramaram,Bramaram_434.jpg,index,0.21873272556364248,0.536419,close
 Bramaram,Bramaram_434.jpg,middle,0.20036497300045772,0.455256,close
 Bramaram,Bramaram_434.jpg,ring,0.35368222692142287,0.511156,close
 Bramaram,Bramaram_434.jpg,little,0.6708524968761965,0.490874,needs_adjustment
-Shanka,Shanka _478.jpg,thumb,0.08081899319508744,0.490226,close
-Shanka,Shanka _478.jpg,index,0.1292027952996724,0.773722,close
-Shanka,Shanka _478.jpg,middle,0.10497232845042263,0.87716,close
-Shanka,Shanka _478.jpg,ring,0.12412003385159931,0.943626,close
-Shanka,Shanka _478.jpg,little,0.1340494401542935,0.941407,close
+Samdamsha,Shanka _478.jpg,thumb,0.08081899319508744,0.490226,close
+Samdamsha,Shanka _478.jpg,index,0.1292027952996724,0.773722,close
+Samdamsha,Shanka _478.jpg,middle,0.10497232845042263,0.87716,close
+Samdamsha,Shanka _478.jpg,ring,0.12412003385159931,0.943626,close
+Samdamsha,Shanka _478.jpg,little,0.1340494401542935,0.941407,close
 Mrigasirsha,Mrigasirsha_74.jpg,thumb,0.10284293133377409,0.416242,close
 Mrigasirsha,Mrigasirsha_74.jpg,index,0.2512342288967712,0.607173,close
 Mrigasirsha,Mrigasirsha_74.jpg,middle,0.40678800559389106,0.579788,close
@@ -5084,11 +5084,11 @@ Simhamukham,Simhamukham_57.jpg,index,0.24594485005540917,0.703532,close
 Simhamukham,Simhamukham_57.jpg,middle,0.251662882971846,0.817839,close
 Simhamukham,Simhamukham_57.jpg,ring,0.49571119815065623,0.825536,close
 Simhamukham,Simhamukham_57.jpg,little,0.43863075462700996,0.8157,close
-Shanka,Shanka _61.jpg,thumb,0.43044486363271606,0.490226,close
-Shanka,Shanka _61.jpg,index,0.7652505700196774,0.773722,close
-Shanka,Shanka _61.jpg,middle,0.8870708024505116,0.87716,needs_adjustment
-Shanka,Shanka _61.jpg,ring,0.9560436032526762,0.943626,needs_adjustment
-Shanka,Shanka _61.jpg,little,0.9283627255078648,0.941407,close
+Samdamsha,Shanka _61.jpg,thumb,0.43044486363271606,0.490226,close
+Samdamsha,Shanka _61.jpg,index,0.7652505700196774,0.773722,close
+Samdamsha,Shanka _61.jpg,middle,0.8870708024505116,0.87716,needs_adjustment
+Samdamsha,Shanka _61.jpg,ring,0.9560436032526762,0.943626,needs_adjustment
+Samdamsha,Shanka _61.jpg,little,0.9283627255078648,0.941407,close
 Suchi,Suchi_213.jpg,thumb,0.3269832863457528,0.527268,close
 Suchi,Suchi_213.jpg,index,0.24747260722541953,0.820151,close
 Suchi,Suchi_213.jpg,middle,0.26506023554687475,0.626319,close
@@ -5109,16 +5109,16 @@ Pathaka,Pathaka_285.jpg,index,0.4147411639643751,0.305995,needs_adjustment
 Pathaka,Pathaka_285.jpg,middle,0.32107040325990727,0.247841,needs_adjustment
 Pathaka,Pathaka_285.jpg,ring,0.22129855082130373,0.275526,close
 Pathaka,Pathaka_285.jpg,little,0.12904242280263467,0.370192,close
-Shanka,Shanka _258.jpg,thumb,0.2856637294193537,0.490226,close
-Shanka,Shanka _258.jpg,index,0.1854870638301101,0.773722,close
-Shanka,Shanka _258.jpg,middle,0.13354771072447472,0.87716,close
-Shanka,Shanka _258.jpg,ring,0.13062209967441757,0.943626,close
-Shanka,Shanka _258.jpg,little,0.16445096091497705,0.941407,close
-Shanka,Shanka _581.jpg,thumb,0.06859337554376518,0.490226,close
-Shanka,Shanka _581.jpg,index,0.057586149945713164,0.773722,close
-Shanka,Shanka _581.jpg,middle,0.073103142557813,0.87716,close
-Shanka,Shanka _581.jpg,ring,0.10567827319988539,0.943626,close
-Shanka,Shanka _581.jpg,little,0.14926432143437096,0.941407,close
+Samdamsha,Shanka _258.jpg,thumb,0.2856637294193537,0.490226,close
+Samdamsha,Shanka _258.jpg,index,0.1854870638301101,0.773722,close
+Samdamsha,Shanka _258.jpg,middle,0.13354771072447472,0.87716,close
+Samdamsha,Shanka _258.jpg,ring,0.13062209967441757,0.943626,close
+Samdamsha,Shanka _258.jpg,little,0.16445096091497705,0.941407,close
+Samdamsha,Shanka _581.jpg,thumb,0.06859337554376518,0.490226,close
+Samdamsha,Shanka _581.jpg,index,0.057586149945713164,0.773722,close
+Samdamsha,Shanka _581.jpg,middle,0.073103142557813,0.87716,close
+Samdamsha,Shanka _581.jpg,ring,0.10567827319988539,0.943626,close
+Samdamsha,Shanka _581.jpg,little,0.14926432143437096,0.941407,close
 Tripathaka,Tripathaka_126.jpg,thumb,0.1727697449181059,0.386022,close
 Tripathaka,Tripathaka_126.jpg,index,0.1866405006517305,0.387306,close
 Tripathaka,Tripathaka_126.jpg,middle,0.22274243085267442,0.315569,close
@@ -5204,16 +5204,16 @@ Katrimukha,Katrimukha_276.jpg,index,0.2836244291038179,0.601758,close
 Katrimukha,Katrimukha_276.jpg,middle,0.3146571568258052,0.488312,close
 Katrimukha,Katrimukha_276.jpg,ring,0.27988871524128667,0.409162,close
 Katrimukha,Katrimukha_276.jpg,little,0.2620422659764147,0.525923,close
-Shanka,Shanka _406.jpg,thumb,0.21209218746510977,0.490226,close
-Shanka,Shanka _406.jpg,index,0.10552940960801896,0.773722,close
-Shanka,Shanka _406.jpg,middle,0.0916290858495194,0.87716,close
-Shanka,Shanka _406.jpg,ring,0.12215069659477062,0.943626,close
-Shanka,Shanka _406.jpg,little,0.1575765513688159,0.941407,close
-Shanka,Shanka _287.jpg,thumb,0.4530234451285968,0.490226,close
-Shanka,Shanka _287.jpg,index,0.6788214993899575,0.773722,close
-Shanka,Shanka _287.jpg,middle,0.784996789304214,0.87716,close
-Shanka,Shanka _287.jpg,ring,0.8660214948313961,0.943626,close
-Shanka,Shanka _287.jpg,little,0.9020941867431472,0.941407,close
+Samdamsha,Shanka _406.jpg,thumb,0.21209218746510977,0.490226,close
+Samdamsha,Shanka _406.jpg,index,0.10552940960801896,0.773722,close
+Samdamsha,Shanka _406.jpg,middle,0.0916290858495194,0.87716,close
+Samdamsha,Shanka _406.jpg,ring,0.12215069659477062,0.943626,close
+Samdamsha,Shanka _406.jpg,little,0.1575765513688159,0.941407,close
+Samdamsha,Shanka _287.jpg,thumb,0.4530234451285968,0.490226,close
+Samdamsha,Shanka _287.jpg,index,0.6788214993899575,0.773722,close
+Samdamsha,Shanka _287.jpg,middle,0.784996789304214,0.87716,close
+Samdamsha,Shanka _287.jpg,ring,0.8660214948313961,0.943626,close
+Samdamsha,Shanka _287.jpg,little,0.9020941867431472,0.941407,close
 Katrimukha,Katrimukha_19.jpg,thumb,0.3961495826261674,0.424605,close
 Katrimukha,Katrimukha_19.jpg,index,0.6022737312555162,0.601758,needs_adjustment
 Katrimukha,Katrimukha_19.jpg,middle,0.6458111862194813,0.488312,needs_adjustment
@@ -5284,16 +5284,16 @@ Ardhapathaka,Ardhapathaka_431.jpg,index,0.09694156809335856,0.436403,close
 Ardhapathaka,Ardhapathaka_431.jpg,middle,0.07961588191110347,0.333375,close
 Ardhapathaka,Ardhapathaka_431.jpg,ring,0.08437379673488626,0.35017,close
 Ardhapathaka,Ardhapathaka_431.jpg,little,0.0636391255613194,0.405728,close
-Shanka,Shanka _70.jpg,thumb,0.19601207071283852,0.490226,close
-Shanka,Shanka _70.jpg,index,0.10452584934946209,0.773722,close
-Shanka,Shanka _70.jpg,middle,0.08932943522652288,0.87716,close
-Shanka,Shanka _70.jpg,ring,0.08686861705166408,0.943626,close
-Shanka,Shanka _70.jpg,little,0.11224461908380151,0.941407,close
-Shanka,Shanka _439.jpg,thumb,0.10440986491157109,0.490226,close
-Shanka,Shanka _439.jpg,index,0.04734856987303708,0.773722,close
-Shanka,Shanka _439.jpg,middle,0.07942759238579056,0.87716,close
-Shanka,Shanka _439.jpg,ring,0.10180501535979464,0.943626,close
-Shanka,Shanka _439.jpg,little,0.1221617954442365,0.941407,close
+Samdamsha,Shanka _70.jpg,thumb,0.19601207071283852,0.490226,close
+Samdamsha,Shanka _70.jpg,index,0.10452584934946209,0.773722,close
+Samdamsha,Shanka _70.jpg,middle,0.08932943522652288,0.87716,close
+Samdamsha,Shanka _70.jpg,ring,0.08686861705166408,0.943626,close
+Samdamsha,Shanka _70.jpg,little,0.11224461908380151,0.941407,close
+Samdamsha,Shanka _439.jpg,thumb,0.10440986491157109,0.490226,close
+Samdamsha,Shanka _439.jpg,index,0.04734856987303708,0.773722,close
+Samdamsha,Shanka _439.jpg,middle,0.07942759238579056,0.87716,close
+Samdamsha,Shanka _439.jpg,ring,0.10180501535979464,0.943626,close
+Samdamsha,Shanka _439.jpg,little,0.1221617954442365,0.941407,close
 Pathaka,Pathaka_20.jpg,thumb,0.09440304519826043,0.364319,close
 Pathaka,Pathaka_20.jpg,index,0.03364513085561049,0.305995,close
 Pathaka,Pathaka_20.jpg,middle,0.0190119263862942,0.247841,close
@@ -5309,21 +5309,21 @@ Sarpasirsha,Sarpasirsha_111.jpg,index,0.08482645168537326,0.354026,close
 Sarpasirsha,Sarpasirsha_111.jpg,middle,0.05628967783529573,0.33317,close
 Sarpasirsha,Sarpasirsha_111.jpg,ring,0.07431716904267639,0.353366,close
 Sarpasirsha,Sarpasirsha_111.jpg,little,0.10091790674034493,0.43788,close
-Shanka,Shanka _63.jpg,thumb,0.48768589542779517,0.490226,close
-Shanka,Shanka _63.jpg,index,0.8176517660493484,0.773722,needs_adjustment
-Shanka,Shanka _63.jpg,middle,0.937207473157174,0.87716,needs_adjustment
-Shanka,Shanka _63.jpg,ring,0.9888624733067246,0.943626,needs_adjustment
-Shanka,Shanka _63.jpg,little,0.9614292628318992,0.941407,needs_adjustment
+Samdamsha,Shanka _63.jpg,thumb,0.48768589542779517,0.490226,close
+Samdamsha,Shanka _63.jpg,index,0.8176517660493484,0.773722,needs_adjustment
+Samdamsha,Shanka _63.jpg,middle,0.937207473157174,0.87716,needs_adjustment
+Samdamsha,Shanka _63.jpg,ring,0.9888624733067246,0.943626,needs_adjustment
+Samdamsha,Shanka _63.jpg,little,0.9614292628318992,0.941407,needs_adjustment
 Padmakosha,Padmakosha_475.jpg,thumb,0.18044615315296572,0.540985,close
 Padmakosha,Padmakosha_475.jpg,index,0.22104289593305398,1.053794,close
 Padmakosha,Padmakosha_475.jpg,middle,0.22631526048064637,1.088893,close
 Padmakosha,Padmakosha_475.jpg,ring,0.22869498672114358,1.046095,close
 Padmakosha,Padmakosha_475.jpg,little,0.27306776838337404,0.861909,close
-Shanka,Shanka _554.jpg,thumb,0.2504212847800424,0.490226,close
-Shanka,Shanka _554.jpg,index,0.0993233270084938,0.773722,close
-Shanka,Shanka _554.jpg,middle,0.08146333477337744,0.87716,close
-Shanka,Shanka _554.jpg,ring,0.11712766799524046,0.943626,close
-Shanka,Shanka _554.jpg,little,0.14923562590190928,0.941407,close
+Samdamsha,Shanka _554.jpg,thumb,0.2504212847800424,0.490226,close
+Samdamsha,Shanka _554.jpg,index,0.0993233270084938,0.773722,close
+Samdamsha,Shanka _554.jpg,middle,0.08146333477337744,0.87716,close
+Samdamsha,Shanka _554.jpg,ring,0.11712766799524046,0.943626,close
+Samdamsha,Shanka _554.jpg,little,0.14923562590190928,0.941407,close
 Mayura,Mayura_363.jpg,thumb,0.10280904241761091,0.337406,close
 Mayura,Mayura_363.jpg,index,0.09397387377796348,0.39396,close
 Mayura,Mayura_363.jpg,middle,0.14761912694521132,0.454632,close
@@ -5474,11 +5474,11 @@ Mrigasirsha,Mrigasirsha_554.jpg,index,0.33087522566801253,0.607173,close
 Mrigasirsha,Mrigasirsha_554.jpg,middle,0.21224314273535402,0.579788,close
 Mrigasirsha,Mrigasirsha_554.jpg,ring,0.2195384908393858,0.639158,close
 Mrigasirsha,Mrigasirsha_554.jpg,little,0.33158254410521903,0.593251,close
-Shanka,Shanka _68.jpg,thumb,0.053549074704235915,0.490226,close
-Shanka,Shanka _68.jpg,index,0.062337651774499604,0.773722,close
-Shanka,Shanka _68.jpg,middle,0.060223824443822044,0.87716,close
-Shanka,Shanka _68.jpg,ring,0.10392851524918695,0.943626,close
-Shanka,Shanka _68.jpg,little,0.137178385248422,0.941407,close
+Samdamsha,Shanka _68.jpg,thumb,0.053549074704235915,0.490226,close
+Samdamsha,Shanka _68.jpg,index,0.062337651774499604,0.773722,close
+Samdamsha,Shanka _68.jpg,middle,0.060223824443822044,0.87716,close
+Samdamsha,Shanka _68.jpg,ring,0.10392851524918695,0.943626,close
+Samdamsha,Shanka _68.jpg,little,0.137178385248422,0.941407,close
 Sarpasirsha,Sarpasirsha_555.jpg,thumb,0.11928554620607695,0.33135,close
 Sarpasirsha,Sarpasirsha_555.jpg,index,0.09899033785408182,0.354026,close
 Sarpasirsha,Sarpasirsha_555.jpg,middle,0.039645595766108314,0.33317,close
@@ -5489,11 +5489,11 @@ Trishulam,Trishulam_378.jpg,index,0.14222647703840474,0.470513,close
 Trishulam,Trishulam_378.jpg,middle,0.11365840871161038,0.365627,close
 Trishulam,Trishulam_378.jpg,ring,0.13725723195161812,0.460721,close
 Trishulam,Trishulam_378.jpg,little,0.1984825970923963,0.509144,close
-Shanka,Shanka _329.jpg,thumb,0.3963881723712044,0.490226,close
-Shanka,Shanka _329.jpg,index,0.5938079588692444,0.773722,close
-Shanka,Shanka _329.jpg,middle,0.7011283427255233,0.87716,close
-Shanka,Shanka _329.jpg,ring,0.7970240844325664,0.943626,close
-Shanka,Shanka _329.jpg,little,0.8350191194233023,0.941407,close
+Samdamsha,Shanka _329.jpg,thumb,0.3963881723712044,0.490226,close
+Samdamsha,Shanka _329.jpg,index,0.5938079588692444,0.773722,close
+Samdamsha,Shanka _329.jpg,middle,0.7011283427255233,0.87716,close
+Samdamsha,Shanka _329.jpg,ring,0.7970240844325664,0.943626,close
+Samdamsha,Shanka _329.jpg,little,0.8350191194233023,0.941407,close
 Mayura,Mayura_302.jpg,thumb,0.15530895687411356,0.337406,close
 Mayura,Mayura_302.jpg,index,0.22070351861764548,0.39396,close
 Mayura,Mayura_302.jpg,middle,0.20170261062618589,0.454632,close
@@ -5529,11 +5529,11 @@ Tripathaka,Tripathaka_334.jpg,index,0.2829785358507591,0.387306,close
 Tripathaka,Tripathaka_334.jpg,middle,0.22066063458079987,0.315569,close
 Tripathaka,Tripathaka_334.jpg,ring,0.153035153734124,0.29717,close
 Tripathaka,Tripathaka_334.jpg,little,0.07803209951272463,0.357594,close
-Shanka,Shanka _372.jpg,thumb,0.15398825211383954,0.490226,close
-Shanka,Shanka _372.jpg,index,0.043831612692120187,0.773722,close
-Shanka,Shanka _372.jpg,middle,0.06799587898247295,0.87716,close
-Shanka,Shanka _372.jpg,ring,0.09800998639125237,0.943626,close
-Shanka,Shanka _372.jpg,little,0.12656773128363633,0.941407,close
+Samdamsha,Shanka _372.jpg,thumb,0.15398825211383954,0.490226,close
+Samdamsha,Shanka _372.jpg,index,0.043831612692120187,0.773722,close
+Samdamsha,Shanka _372.jpg,middle,0.06799587898247295,0.87716,close
+Samdamsha,Shanka _372.jpg,ring,0.09800998639125237,0.943626,close
+Samdamsha,Shanka _372.jpg,little,0.12656773128363633,0.941407,close
 Mrigasirsha,Mrigasirsha_248.jpg,thumb,0.2560766818287915,0.416242,close
 Mrigasirsha,Mrigasirsha_248.jpg,index,0.5397095981406916,0.607173,close
 Mrigasirsha,Mrigasirsha_248.jpg,middle,0.4179232523490516,0.579788,close
@@ -5839,11 +5839,11 @@ Sikharam,Sikharam_307.jpg,index,0.09453730986488129,0.936918,close
 Sikharam,Sikharam_307.jpg,middle,0.08880703073364116,0.92246,close
 Sikharam,Sikharam_307.jpg,ring,0.06821550225933884,0.846318,close
 Sikharam,Sikharam_307.jpg,little,0.04924505076804816,0.775294,close
-Shanka,Shanka _42.jpg,thumb,0.2930002296086869,0.490226,close
-Shanka,Shanka _42.jpg,index,0.2217390975222325,0.773722,close
-Shanka,Shanka _42.jpg,middle,0.1742655881295641,0.87716,close
-Shanka,Shanka _42.jpg,ring,0.17179452706056908,0.943626,close
-Shanka,Shanka _42.jpg,little,0.25829452132318054,0.941407,close
+Samdamsha,Shanka _42.jpg,thumb,0.2930002296086869,0.490226,close
+Samdamsha,Shanka _42.jpg,index,0.2217390975222325,0.773722,close
+Samdamsha,Shanka _42.jpg,middle,0.1742655881295641,0.87716,close
+Samdamsha,Shanka _42.jpg,ring,0.17179452706056908,0.943626,close
+Samdamsha,Shanka _42.jpg,little,0.25829452132318054,0.941407,close
 Tripathaka,Tripathaka_209.jpg,thumb,0.3602720042020947,0.386022,close
 Tripathaka,Tripathaka_209.jpg,index,0.22006601440625415,0.387306,close
 Tripathaka,Tripathaka_209.jpg,middle,0.14348392091953935,0.315569,close
@@ -5869,11 +5869,11 @@ Mayura,Mayura_219.jpg,index,0.09487813553040593,0.39396,close
 Mayura,Mayura_219.jpg,middle,0.11203071744211457,0.454632,close
 Mayura,Mayura_219.jpg,ring,0.10360666086403769,0.46043,close
 Mayura,Mayura_219.jpg,little,0.11741255378755762,0.594614,close
-Shanka,Shanka _20.jpg,thumb,0.2029539785545233,0.490226,close
-Shanka,Shanka _20.jpg,index,0.1007127169202083,0.773722,close
-Shanka,Shanka _20.jpg,middle,0.08554250658268905,0.87716,close
-Shanka,Shanka _20.jpg,ring,0.10543694226542047,0.943626,close
-Shanka,Shanka _20.jpg,little,0.1719984261596256,0.941407,close
+Samdamsha,Shanka _20.jpg,thumb,0.2029539785545233,0.490226,close
+Samdamsha,Shanka _20.jpg,index,0.1007127169202083,0.773722,close
+Samdamsha,Shanka _20.jpg,middle,0.08554250658268905,0.87716,close
+Samdamsha,Shanka _20.jpg,ring,0.10543694226542047,0.943626,close
+Samdamsha,Shanka _20.jpg,little,0.1719984261596256,0.941407,close
 Ardhapathaka,Ardhapathaka_434.jpg,thumb,0.08721808462975475,0.415444,close
 Ardhapathaka,Ardhapathaka_434.jpg,index,0.03167881766071432,0.436403,close
 Ardhapathaka,Ardhapathaka_434.jpg,middle,0.017946983197781236,0.333375,close
@@ -6024,11 +6024,11 @@ Chandrakala,Chandrakala_461.jpg,index,0.21251914108518427,1.370715,close
 Chandrakala,Chandrakala_461.jpg,middle,0.2232700041953959,0.90653,close
 Chandrakala,Chandrakala_461.jpg,ring,0.1744156807451602,0.776358,close
 Chandrakala,Chandrakala_461.jpg,little,0.16875550888518545,0.728704,close
-Shanka,Shanka _32.jpg,thumb,0.2136718813709713,0.490226,close
-Shanka,Shanka _32.jpg,index,0.1022504000142927,0.773722,close
-Shanka,Shanka _32.jpg,middle,0.08923869721752323,0.87716,close
-Shanka,Shanka _32.jpg,ring,0.12514321883526855,0.943626,close
-Shanka,Shanka _32.jpg,little,0.20127567342504352,0.941407,close
+Samdamsha,Shanka _32.jpg,thumb,0.2136718813709713,0.490226,close
+Samdamsha,Shanka _32.jpg,index,0.1022504000142927,0.773722,close
+Samdamsha,Shanka _32.jpg,middle,0.08923869721752323,0.87716,close
+Samdamsha,Shanka _32.jpg,ring,0.12514321883526855,0.943626,close
+Samdamsha,Shanka _32.jpg,little,0.20127567342504352,0.941407,close
 Shukatundam,Shukatundam_367.jpg,thumb,0.15405189373816083,0.436607,close
 Shukatundam,Shukatundam_367.jpg,index,0.04577336662060149,0.689251,close
 Shukatundam,Shukatundam_367.jpg,middle,0.039124478556352184,0.885051,close
@@ -6039,11 +6039,11 @@ Aralam,Aralam_495.jpg,index,0.1166081413769068,0.376781,close
 Aralam,Aralam_495.jpg,middle,0.07174000519605528,0.338393,close
 Aralam,Aralam_495.jpg,ring,0.04016788697741043,0.381203,close
 Aralam,Aralam_495.jpg,little,0.026179323045359915,0.470206,close
-Shanka,Shanka _465.jpg,thumb,0.45359306038655567,0.490226,close
-Shanka,Shanka _465.jpg,index,0.7030481020599008,0.773722,close
-Shanka,Shanka _465.jpg,middle,0.8004577169322562,0.87716,close
-Shanka,Shanka _465.jpg,ring,0.8666671426880708,0.943626,close
-Shanka,Shanka _465.jpg,little,0.8790904314898995,0.941407,close
+Samdamsha,Shanka _465.jpg,thumb,0.45359306038655567,0.490226,close
+Samdamsha,Shanka _465.jpg,index,0.7030481020599008,0.773722,close
+Samdamsha,Shanka _465.jpg,middle,0.8004577169322562,0.87716,close
+Samdamsha,Shanka _465.jpg,ring,0.8666671426880708,0.943626,close
+Samdamsha,Shanka _465.jpg,little,0.8790904314898995,0.941407,close
 Tripathaka,Tripathaka_498.jpg,thumb,0.2248411902984177,0.386022,close
 Tripathaka,Tripathaka_498.jpg,index,0.29379046101991857,0.387306,close
 Tripathaka,Tripathaka_498.jpg,middle,0.24890379806240998,0.315569,close
@@ -6094,11 +6094,11 @@ Simhamukham,Simhamukham_168.jpg,index,0.2694780626063734,0.703532,close
 Simhamukham,Simhamukham_168.jpg,middle,0.3551684087014041,0.817839,close
 Simhamukham,Simhamukham_168.jpg,ring,0.4128925257026108,0.825536,close
 Simhamukham,Simhamukham_168.jpg,little,0.237457132254501,0.8157,close
-Shanka,Shanka _62.jpg,thumb,0.1786096179154937,0.490226,close
-Shanka,Shanka _62.jpg,index,0.10372009544190233,0.773722,close
-Shanka,Shanka _62.jpg,middle,0.08561258504148414,0.87716,close
-Shanka,Shanka _62.jpg,ring,0.12476710694307667,0.943626,close
-Shanka,Shanka _62.jpg,little,0.15476920650599996,0.941407,close
+Samdamsha,Shanka _62.jpg,thumb,0.1786096179154937,0.490226,close
+Samdamsha,Shanka _62.jpg,index,0.10372009544190233,0.773722,close
+Samdamsha,Shanka _62.jpg,middle,0.08561258504148414,0.87716,close
+Samdamsha,Shanka _62.jpg,ring,0.12476710694307667,0.943626,close
+Samdamsha,Shanka _62.jpg,little,0.15476920650599996,0.941407,close
 Mushti,Mushti_266.jpg,thumb,0.06265451317359896,0.81514,close
 Mushti,Mushti_266.jpg,index,0.022584597306688256,1.206814,close
 Mushti,Mushti_266.jpg,middle,0.015387991253644536,1.198727,close
@@ -6229,11 +6229,11 @@ Suchi,Suchi_280.jpg,index,0.131196444828044,0.820151,close
 Suchi,Suchi_280.jpg,middle,0.07412169343212364,0.626319,close
 Suchi,Suchi_280.jpg,ring,0.07786300406296379,0.640426,close
 Suchi,Suchi_280.jpg,little,0.09823973691740151,0.665658,close
-Shanka,Shanka _485.jpg,thumb,0.45569855733167974,0.490226,close
-Shanka,Shanka _485.jpg,index,0.726432304312829,0.773722,close
-Shanka,Shanka _485.jpg,middle,0.8327375057658912,0.87716,close
-Shanka,Shanka _485.jpg,ring,0.91566293074886,0.943626,close
-Shanka,Shanka _485.jpg,little,0.9312122667303557,0.941407,close
+Samdamsha,Shanka _485.jpg,thumb,0.45569855733167974,0.490226,close
+Samdamsha,Shanka _485.jpg,index,0.726432304312829,0.773722,close
+Samdamsha,Shanka _485.jpg,middle,0.8327375057658912,0.87716,close
+Samdamsha,Shanka _485.jpg,ring,0.91566293074886,0.943626,close
+Samdamsha,Shanka _485.jpg,little,0.9312122667303557,0.941407,close
 Chandrakala,Chandrakala_362.jpg,thumb,0.42623962899461837,0.409824,needs_adjustment
 Chandrakala,Chandrakala_362.jpg,index,1.1955807089135815,1.370715,close
 Chandrakala,Chandrakala_362.jpg,middle,0.9455076707337184,0.90653,needs_adjustment
@@ -6264,11 +6264,11 @@ Chaturam,Chaturam_304.jpg,index,1.2562152015611265,1.337445,close
 Chaturam,Chaturam_304.jpg,middle,1.3105039740219997,1.313401,close
 Chaturam,Chaturam_304.jpg,ring,1.3154640982187344,1.319845,close
 Chaturam,Chaturam_304.jpg,little,1.400962483061289,1.368564,needs_adjustment
-Shanka,Shanka _2.jpg,thumb,0.45804326167019915,0.490226,close
-Shanka,Shanka _2.jpg,index,0.6969448606467441,0.773722,close
-Shanka,Shanka _2.jpg,middle,0.8003274682469803,0.87716,close
-Shanka,Shanka _2.jpg,ring,0.8723856394765985,0.943626,close
-Shanka,Shanka _2.jpg,little,0.9000404521533134,0.941407,close
+Samdamsha,Shanka _2.jpg,thumb,0.45804326167019915,0.490226,close
+Samdamsha,Shanka _2.jpg,index,0.6969448606467441,0.773722,close
+Samdamsha,Shanka _2.jpg,middle,0.8003274682469803,0.87716,close
+Samdamsha,Shanka _2.jpg,ring,0.8723856394765985,0.943626,close
+Samdamsha,Shanka _2.jpg,little,0.9000404521533134,0.941407,close
 Katrimukha,Katrimukha_495.jpg,thumb,0.15778537271917728,0.424605,close
 Katrimukha,Katrimukha_495.jpg,index,0.13872585377489371,0.601758,close
 Katrimukha,Katrimukha_495.jpg,middle,0.11177214329341699,0.488312,close
@@ -6314,11 +6314,11 @@ Katakamukha,Katakamukha 2_253.jpg,index,0.1697990031822886,0.727806,close
 Katakamukha,Katakamukha 2_253.jpg,middle,0.2629474374905802,0.649841,close
 Katakamukha,Katakamukha 2_253.jpg,ring,0.33254183099764395,0.662078,close
 Katakamukha,Katakamukha 2_253.jpg,little,0.4800140526501091,0.738168,close
-Shanka,Shanka _319.jpg,thumb,0.06324215225672186,0.490226,close
-Shanka,Shanka _319.jpg,index,0.03871374575729311,0.773722,close
-Shanka,Shanka _319.jpg,middle,0.05315189211405347,0.87716,close
-Shanka,Shanka _319.jpg,ring,0.10366688998966811,0.943626,close
-Shanka,Shanka _319.jpg,little,0.15205027836060736,0.941407,close
+Samdamsha,Shanka _319.jpg,thumb,0.06324215225672186,0.490226,close
+Samdamsha,Shanka _319.jpg,index,0.03871374575729311,0.773722,close
+Samdamsha,Shanka _319.jpg,middle,0.05315189211405347,0.87716,close
+Samdamsha,Shanka _319.jpg,ring,0.10366688998966811,0.943626,close
+Samdamsha,Shanka _319.jpg,little,0.15205027836060736,0.941407,close
 Shukatundam,Shukatundam_50.jpg,thumb,0.1602835858874519,0.436607,close
 Shukatundam,Shukatundam_50.jpg,index,0.04810326700849437,0.689251,close
 Shukatundam,Shukatundam_50.jpg,middle,0.034424646632507536,0.885051,close
@@ -6399,11 +6399,11 @@ Padmakosha,Padmakosha_271.jpg,index,0.27378579039662876,1.053794,close
 Padmakosha,Padmakosha_271.jpg,middle,0.33970907618579166,1.088893,close
 Padmakosha,Padmakosha_271.jpg,ring,0.3116787006395793,1.046095,close
 Padmakosha,Padmakosha_271.jpg,little,0.2812674775548154,0.861909,close
-Shanka,Shanka _71.jpg,thumb,0.49398413123628393,0.490226,needs_adjustment
-Shanka,Shanka _71.jpg,index,0.775126071298764,0.773722,needs_adjustment
-Shanka,Shanka _71.jpg,middle,0.8597016488696578,0.87716,close
-Shanka,Shanka _71.jpg,ring,0.9079429133402177,0.943626,close
-Shanka,Shanka _71.jpg,little,0.8916431598135138,0.941407,close
+Samdamsha,Shanka _71.jpg,thumb,0.49398413123628393,0.490226,needs_adjustment
+Samdamsha,Shanka _71.jpg,index,0.775126071298764,0.773722,needs_adjustment
+Samdamsha,Shanka _71.jpg,middle,0.8597016488696578,0.87716,close
+Samdamsha,Shanka _71.jpg,ring,0.9079429133402177,0.943626,close
+Samdamsha,Shanka _71.jpg,little,0.8916431598135138,0.941407,close
 Simhamukham,Simhamukham_516.jpg,thumb,0.4482463133063997,0.595938,close
 Simhamukham,Simhamukham_516.jpg,index,0.3722756905987135,0.703532,close
 Simhamukham,Simhamukham_516.jpg,middle,0.3295217539927885,0.817839,close
@@ -6554,11 +6554,11 @@ Katakamukha,Katakamukha 2_162.jpg,index,0.17350817411527475,0.727806,close
 Katakamukha,Katakamukha 2_162.jpg,middle,0.1934825744798882,0.649841,close
 Katakamukha,Katakamukha 2_162.jpg,ring,0.15631968056031115,0.662078,close
 Katakamukha,Katakamukha 2_162.jpg,little,0.2889940113334202,0.738168,close
-Shanka,Shanka _621.jpg,thumb,0.44493585381133316,0.490226,close
-Shanka,Shanka _621.jpg,index,0.7002407254579904,0.773722,close
-Shanka,Shanka _621.jpg,middle,0.8110156417120252,0.87716,close
-Shanka,Shanka _621.jpg,ring,0.8800135456171487,0.943626,close
-Shanka,Shanka _621.jpg,little,0.8788774029325344,0.941407,close
+Samdamsha,Shanka _621.jpg,thumb,0.44493585381133316,0.490226,close
+Samdamsha,Shanka _621.jpg,index,0.7002407254579904,0.773722,close
+Samdamsha,Shanka _621.jpg,middle,0.8110156417120252,0.87716,close
+Samdamsha,Shanka _621.jpg,ring,0.8800135456171487,0.943626,close
+Samdamsha,Shanka _621.jpg,little,0.8788774029325344,0.941407,close
 Suchi,Suchi_21.jpg,thumb,0.32759395812046926,0.527268,close
 Suchi,Suchi_21.jpg,index,0.7157939028761039,0.820151,close
 Suchi,Suchi_21.jpg,middle,0.45278471383356034,0.626319,close
@@ -6639,11 +6639,11 @@ Trishulam,Trishulam_11.jpg,index,0.24208841876157522,0.470513,close
 Trishulam,Trishulam_11.jpg,middle,0.25893903041360083,0.365627,close
 Trishulam,Trishulam_11.jpg,ring,0.30993744332292017,0.460721,close
 Trishulam,Trishulam_11.jpg,little,0.32457427357501883,0.509144,close
-Shanka,Shanka _198.jpg,thumb,0.22289847993463524,0.490226,close
-Shanka,Shanka _198.jpg,index,0.05809097989541412,0.773722,close
-Shanka,Shanka _198.jpg,middle,0.05891570094602635,0.87716,close
-Shanka,Shanka _198.jpg,ring,0.09744590544586879,0.943626,close
-Shanka,Shanka _198.jpg,little,0.15943357637624403,0.941407,close
+Samdamsha,Shanka _198.jpg,thumb,0.22289847993463524,0.490226,close
+Samdamsha,Shanka _198.jpg,index,0.05809097989541412,0.773722,close
+Samdamsha,Shanka _198.jpg,middle,0.05891570094602635,0.87716,close
+Samdamsha,Shanka _198.jpg,ring,0.09744590544586879,0.943626,close
+Samdamsha,Shanka _198.jpg,little,0.15943357637624403,0.941407,close
 Mayura,Mayura_485.jpg,thumb,0.21296343009170612,0.337406,close
 Mayura,Mayura_485.jpg,index,0.25306780842411014,0.39396,close
 Mayura,Mayura_485.jpg,middle,0.20286807327527073,0.454632,close
@@ -6704,11 +6704,11 @@ Tamarachudam,Tamarachudam_484.jpg,index,0.5241002918626597,0.694169,close
 Tamarachudam,Tamarachudam_484.jpg,middle,0.5688701780967484,0.658217,close
 Tamarachudam,Tamarachudam_484.jpg,ring,0.6008779380421988,0.613451,close
 Tamarachudam,Tamarachudam_484.jpg,little,0.6780669156891613,0.701937,close
-Shanka,Shanka _364.jpg,thumb,0.4642456672406848,0.490226,close
-Shanka,Shanka _364.jpg,index,0.7263314596731811,0.773722,close
-Shanka,Shanka _364.jpg,middle,0.8750616097748869,0.87716,close
-Shanka,Shanka _364.jpg,ring,0.9471630852202864,0.943626,needs_adjustment
-Shanka,Shanka _364.jpg,little,0.9238090612061964,0.941407,close
+Samdamsha,Shanka _364.jpg,thumb,0.4642456672406848,0.490226,close
+Samdamsha,Shanka _364.jpg,index,0.7263314596731811,0.773722,close
+Samdamsha,Shanka _364.jpg,middle,0.8750616097748869,0.87716,close
+Samdamsha,Shanka _364.jpg,ring,0.9471630852202864,0.943626,needs_adjustment
+Samdamsha,Shanka _364.jpg,little,0.9238090612061964,0.941407,close
 Katakamukha,Katakamukha 3_173.jpg,thumb,0.1039154569971727,0.527608,close
 Katakamukha,Katakamukha 3_173.jpg,index,0.13933617482236405,0.727806,close
 Katakamukha,Katakamukha 3_173.jpg,middle,0.26635222622251764,0.649841,close
@@ -6924,11 +6924,11 @@ Kangulam,Kangulam_116.jpg,index,0.37980665853848966,0.582136,close
 Kangulam,Kangulam_116.jpg,middle,0.3540683298389621,0.744235,close
 Kangulam,Kangulam_116.jpg,ring,0.24507655721022206,0.593299,close
 Kangulam,Kangulam_116.jpg,little,0.24619724679740645,0.81682,close
-Shanka,Shanka _549.jpg,thumb,0.47322050299682594,0.490226,close
-Shanka,Shanka _549.jpg,index,0.699464703397905,0.773722,close
-Shanka,Shanka _549.jpg,middle,0.839189281128309,0.87716,close
-Shanka,Shanka _549.jpg,ring,0.9120974415295042,0.943626,close
-Shanka,Shanka _549.jpg,little,0.9215009683849382,0.941407,close
+Samdamsha,Shanka _549.jpg,thumb,0.47322050299682594,0.490226,close
+Samdamsha,Shanka _549.jpg,index,0.699464703397905,0.773722,close
+Samdamsha,Shanka _549.jpg,middle,0.839189281128309,0.87716,close
+Samdamsha,Shanka _549.jpg,ring,0.9120974415295042,0.943626,close
+Samdamsha,Shanka _549.jpg,little,0.9215009683849382,0.941407,close
 Trishulam,Trishulam_416.jpg,thumb,0.054244367534169634,0.347144,close
 Trishulam,Trishulam_416.jpg,index,0.13670337496567275,0.470513,close
 Trishulam,Trishulam_416.jpg,middle,0.058457989920827125,0.365627,close
@@ -7004,11 +7004,11 @@ Sikharam,Sikharam_451.jpg,index,0.18320742868673784,0.936918,close
 Sikharam,Sikharam_451.jpg,middle,0.17656254418862022,0.92246,close
 Sikharam,Sikharam_451.jpg,ring,0.18086567696562977,0.846318,close
 Sikharam,Sikharam_451.jpg,little,0.1932968707432201,0.775294,close
-Shanka,Shanka _113.jpg,thumb,0.2633834495560997,0.490226,close
-Shanka,Shanka _113.jpg,index,0.09837710976228024,0.773722,close
-Shanka,Shanka _113.jpg,middle,0.07973716553108381,0.87716,close
-Shanka,Shanka _113.jpg,ring,0.09288073000182644,0.943626,close
-Shanka,Shanka _113.jpg,little,0.15323445735158112,0.941407,close
+Samdamsha,Shanka _113.jpg,thumb,0.2633834495560997,0.490226,close
+Samdamsha,Shanka _113.jpg,index,0.09837710976228024,0.773722,close
+Samdamsha,Shanka _113.jpg,middle,0.07973716553108381,0.87716,close
+Samdamsha,Shanka _113.jpg,ring,0.09288073000182644,0.943626,close
+Samdamsha,Shanka _113.jpg,little,0.15323445735158112,0.941407,close
 Pathaka,Pathaka_430.jpg,thumb,0.15151568032914958,0.364319,close
 Pathaka,Pathaka_430.jpg,index,0.11237034009669436,0.305995,close
 Pathaka,Pathaka_430.jpg,middle,0.0654145226203025,0.247841,close
@@ -7024,11 +7024,11 @@ Chandrakala,Chandrakala_441.jpg,index,0.2178931850467648,1.370715,close
 Chandrakala,Chandrakala_441.jpg,middle,0.1538222853972379,0.90653,close
 Chandrakala,Chandrakala_441.jpg,ring,0.16071692540681154,0.776358,close
 Chandrakala,Chandrakala_441.jpg,little,0.17304237508568965,0.728704,close
-Shanka,Shanka _524.jpg,thumb,0.12274684890625656,0.490226,close
-Shanka,Shanka _524.jpg,index,0.07282301904120746,0.773722,close
-Shanka,Shanka _524.jpg,middle,0.07123844995331412,0.87716,close
-Shanka,Shanka _524.jpg,ring,0.10178636758034042,0.943626,close
-Shanka,Shanka _524.jpg,little,0.13254279473003996,0.941407,close
+Samdamsha,Shanka _524.jpg,thumb,0.12274684890625656,0.490226,close
+Samdamsha,Shanka _524.jpg,index,0.07282301904120746,0.773722,close
+Samdamsha,Shanka _524.jpg,middle,0.07123844995331412,0.87716,close
+Samdamsha,Shanka _524.jpg,ring,0.10178636758034042,0.943626,close
+Samdamsha,Shanka _524.jpg,little,0.13254279473003996,0.941407,close
 Trishulam,Trishulam_95.jpg,thumb,0.11377051966814945,0.347144,close
 Trishulam,Trishulam_95.jpg,index,0.027017113645316768,0.470513,close
 Trishulam,Trishulam_95.jpg,middle,0.04453269039244932,0.365627,close
@@ -7054,11 +7054,11 @@ Tamarachudam,Tamarachudam_187.jpg,index,0.16826093427404237,0.694169,close
 Tamarachudam,Tamarachudam_187.jpg,middle,0.2313893049256286,0.658217,close
 Tamarachudam,Tamarachudam_187.jpg,ring,0.15721717539424626,0.613451,close
 Tamarachudam,Tamarachudam_187.jpg,little,0.15299145726585822,0.701937,close
-Shanka,Shanka _151.jpg,thumb,0.2395326416630017,0.490226,close
-Shanka,Shanka _151.jpg,index,0.12103678979863128,0.773722,close
-Shanka,Shanka _151.jpg,middle,0.0990210565240563,0.87716,close
-Shanka,Shanka _151.jpg,ring,0.12935554735006086,0.943626,close
-Shanka,Shanka _151.jpg,little,0.16194638099431813,0.941407,close
+Samdamsha,Shanka _151.jpg,thumb,0.2395326416630017,0.490226,close
+Samdamsha,Shanka _151.jpg,index,0.12103678979863128,0.773722,close
+Samdamsha,Shanka _151.jpg,middle,0.0990210565240563,0.87716,close
+Samdamsha,Shanka _151.jpg,ring,0.12935554735006086,0.943626,close
+Samdamsha,Shanka _151.jpg,little,0.16194638099431813,0.941407,close
 Chaturam,Chaturam_150.jpg,thumb,0.32698990406657874,0.734783,close
 Chaturam,Chaturam_150.jpg,index,0.6234160031306049,1.337445,close
 Chaturam,Chaturam_150.jpg,middle,0.5913693402937997,1.313401,close
@@ -7204,11 +7204,11 @@ Katrimukha,Katrimukha_151.jpg,index,0.19408316563707365,0.601758,close
 Katrimukha,Katrimukha_151.jpg,middle,0.17538087881875236,0.488312,close
 Katrimukha,Katrimukha_151.jpg,ring,0.20633291157807243,0.409162,close
 Katrimukha,Katrimukha_151.jpg,little,0.2703627847136669,0.525923,close
-Shanka,Shanka _135.jpg,thumb,0.05436456822623345,0.490226,close
-Shanka,Shanka _135.jpg,index,0.11858182433675965,0.773722,close
-Shanka,Shanka _135.jpg,middle,0.11907491623501967,0.87716,close
-Shanka,Shanka _135.jpg,ring,0.1418392416425768,0.943626,close
-Shanka,Shanka _135.jpg,little,0.16867549307231408,0.941407,close
+Samdamsha,Shanka _135.jpg,thumb,0.05436456822623345,0.490226,close
+Samdamsha,Shanka _135.jpg,index,0.11858182433675965,0.773722,close
+Samdamsha,Shanka _135.jpg,middle,0.11907491623501967,0.87716,close
+Samdamsha,Shanka _135.jpg,ring,0.1418392416425768,0.943626,close
+Samdamsha,Shanka _135.jpg,little,0.16867549307231408,0.941407,close
 Chaturam,Chaturam_396.jpg,thumb,0.8755202228889313,0.734783,needs_adjustment
 Chaturam,Chaturam_396.jpg,index,1.4061949822761757,1.337445,needs_adjustment
 Chaturam,Chaturam_396.jpg,middle,1.048919235794823,1.313401,close
@@ -7344,11 +7344,11 @@ Tripathaka,Tripathaka_89.jpg,index,0.1607079169742705,0.387306,close
 Tripathaka,Tripathaka_89.jpg,middle,0.11849592042874381,0.315569,close
 Tripathaka,Tripathaka_89.jpg,ring,0.08090354904467736,0.29717,close
 Tripathaka,Tripathaka_89.jpg,little,0.057490608979728894,0.357594,close
-Shanka,Shanka _677.jpg,thumb,0.4783305632793065,0.490226,close
-Shanka,Shanka _677.jpg,index,0.6555486811425614,0.773722,close
-Shanka,Shanka _677.jpg,middle,0.7635865325377014,0.87716,close
-Shanka,Shanka _677.jpg,ring,0.8216259872041134,0.943626,close
-Shanka,Shanka _677.jpg,little,0.803162157591752,0.941407,close
+Samdamsha,Shanka _677.jpg,thumb,0.4783305632793065,0.490226,close
+Samdamsha,Shanka _677.jpg,index,0.6555486811425614,0.773722,close
+Samdamsha,Shanka _677.jpg,middle,0.7635865325377014,0.87716,close
+Samdamsha,Shanka _677.jpg,ring,0.8216259872041134,0.943626,close
+Samdamsha,Shanka _677.jpg,little,0.803162157591752,0.941407,close
 Alapadmam,Alapadmam_238.jpg,thumb,0.4824258402476087,0.474282,needs_adjustment
 Alapadmam,Alapadmam_238.jpg,index,0.8648560756049362,0.823982,needs_adjustment
 Alapadmam,Alapadmam_238.jpg,middle,0.7110993429548363,0.863779,close
@@ -7469,11 +7469,11 @@ Kapith,Kapith_250.jpg,index,0.11236445062399798,0.519106,close
 Kapith,Kapith_250.jpg,middle,0.0909264932511388,0.550719,close
 Kapith,Kapith_250.jpg,ring,0.06843173971619756,0.612434,close
 Kapith,Kapith_250.jpg,little,0.08403282848827053,0.696208,close
-Shanka,Shanka _583.jpg,thumb,0.4984197832542945,0.490226,needs_adjustment
-Shanka,Shanka _583.jpg,index,0.7405929594626856,0.773722,close
-Shanka,Shanka _583.jpg,middle,0.8265706125018701,0.87716,close
-Shanka,Shanka _583.jpg,ring,0.8573841277204224,0.943626,close
-Shanka,Shanka _583.jpg,little,0.8291530985119268,0.941407,close
+Samdamsha,Shanka _583.jpg,thumb,0.4984197832542945,0.490226,needs_adjustment
+Samdamsha,Shanka _583.jpg,index,0.7405929594626856,0.773722,close
+Samdamsha,Shanka _583.jpg,middle,0.8265706125018701,0.87716,close
+Samdamsha,Shanka _583.jpg,ring,0.8573841277204224,0.943626,close
+Samdamsha,Shanka _583.jpg,little,0.8291530985119268,0.941407,close
 Mukulam,Mukulam_488.jpg,thumb,0.25672881128737507,0.745171,close
 Mukulam,Mukulam_488.jpg,index,0.26257269852622367,1.06409,close
 Mukulam,Mukulam_488.jpg,middle,0.21776476030402608,1.083299,close
@@ -7504,11 +7504,11 @@ Chaturam,Chaturam_107.jpg,index,0.09254534612209359,1.337445,close
 Chaturam,Chaturam_107.jpg,middle,0.08947331569597212,1.313401,close
 Chaturam,Chaturam_107.jpg,ring,0.08390191217359455,1.319845,close
 Chaturam,Chaturam_107.jpg,little,0.07629511852656118,1.368564,close
-Shanka,Shanka _226.jpg,thumb,0.08568781981637036,0.490226,close
-Shanka,Shanka _226.jpg,index,0.04332933576699448,0.773722,close
-Shanka,Shanka _226.jpg,middle,0.04849472252077999,0.87716,close
-Shanka,Shanka _226.jpg,ring,0.10048289233774926,0.943626,close
-Shanka,Shanka _226.jpg,little,0.14502298393299953,0.941407,close
+Samdamsha,Shanka _226.jpg,thumb,0.08568781981637036,0.490226,close
+Samdamsha,Shanka _226.jpg,index,0.04332933576699448,0.773722,close
+Samdamsha,Shanka _226.jpg,middle,0.04849472252077999,0.87716,close
+Samdamsha,Shanka _226.jpg,ring,0.10048289233774926,0.943626,close
+Samdamsha,Shanka _226.jpg,little,0.14502298393299953,0.941407,close
 Mushti,Mushti_474.jpg,thumb,0.2516771893296077,0.81514,close
 Mushti,Mushti_474.jpg,index,0.2111463866126878,1.206814,close
 Mushti,Mushti_474.jpg,middle,0.15370043235185296,1.198727,close
@@ -7524,11 +7524,11 @@ Hamsapaksha,Hamsapaksha_241.jpg,index,0.36469431907448197,0.813365,close
 Hamsapaksha,Hamsapaksha_241.jpg,middle,0.2601782421682853,0.923383,close
 Hamsapaksha,Hamsapaksha_241.jpg,ring,0.3831073484383301,0.97481,close
 Hamsapaksha,Hamsapaksha_241.jpg,little,0.5527874387863004,0.987464,close
-Shanka,Shanka _443.jpg,thumb,0.5105006666785588,0.490226,needs_adjustment
-Shanka,Shanka _443.jpg,index,0.8660421032045491,0.773722,needs_adjustment
-Shanka,Shanka _443.jpg,middle,0.9795151229044795,0.87716,needs_adjustment
-Shanka,Shanka _443.jpg,ring,1.0301710061251204,0.943626,needs_adjustment
-Shanka,Shanka _443.jpg,little,0.9960822778084659,0.941407,needs_adjustment
+Samdamsha,Shanka _443.jpg,thumb,0.5105006666785588,0.490226,needs_adjustment
+Samdamsha,Shanka _443.jpg,index,0.8660421032045491,0.773722,needs_adjustment
+Samdamsha,Shanka _443.jpg,middle,0.9795151229044795,0.87716,needs_adjustment
+Samdamsha,Shanka _443.jpg,ring,1.0301710061251204,0.943626,needs_adjustment
+Samdamsha,Shanka _443.jpg,little,0.9960822778084659,0.941407,needs_adjustment
 Suchi,Suchi_255.jpg,thumb,0.21037813544708842,0.527268,close
 Suchi,Suchi_255.jpg,index,0.2507689334615584,0.820151,close
 Suchi,Suchi_255.jpg,middle,0.3115252022417804,0.626319,close
@@ -7674,11 +7674,11 @@ Mukulam,Mukulam_10.jpg,index,0.39098277112490293,1.06409,close
 Mukulam,Mukulam_10.jpg,middle,0.359938189292631,1.083299,close
 Mukulam,Mukulam_10.jpg,ring,0.26967571756238534,1.056322,close
 Mukulam,Mukulam_10.jpg,little,0.20224244775179215,0.938266,close
-Shanka,Shanka _161.jpg,thumb,0.09441032851939296,0.490226,close
-Shanka,Shanka _161.jpg,index,0.030220944294508507,0.773722,close
-Shanka,Shanka _161.jpg,middle,0.04966521563175329,0.87716,close
-Shanka,Shanka _161.jpg,ring,0.08265697695260378,0.943626,close
-Shanka,Shanka _161.jpg,little,0.11552887854567741,0.941407,close
+Samdamsha,Shanka _161.jpg,thumb,0.09441032851939296,0.490226,close
+Samdamsha,Shanka _161.jpg,index,0.030220944294508507,0.773722,close
+Samdamsha,Shanka _161.jpg,middle,0.04966521563175329,0.87716,close
+Samdamsha,Shanka _161.jpg,ring,0.08265697695260378,0.943626,close
+Samdamsha,Shanka _161.jpg,little,0.11552887854567741,0.941407,close
 Alapadmam,Alapadmam_168.jpg,thumb,0.40681266070230904,0.474282,close
 Alapadmam,Alapadmam_168.jpg,index,0.4547450059796806,0.823982,close
 Alapadmam,Alapadmam_168.jpg,middle,0.22285350404110651,0.863779,close
@@ -7734,11 +7734,11 @@ Katakamukha,Katakamukha 3_229.jpg,index,0.34767517861038155,0.727806,close
 Katakamukha,Katakamukha 3_229.jpg,middle,0.33118158328043723,0.649841,close
 Katakamukha,Katakamukha 3_229.jpg,ring,0.20536059440906426,0.662078,close
 Katakamukha,Katakamukha 3_229.jpg,little,0.25505152736094033,0.738168,close
-Shanka,Shanka _265.jpg,thumb,0.0572495812277767,0.490226,close
-Shanka,Shanka _265.jpg,index,0.1088769983092098,0.773722,close
-Shanka,Shanka _265.jpg,middle,0.1358088345186383,0.87716,close
-Shanka,Shanka _265.jpg,ring,0.1713705145297277,0.943626,close
-Shanka,Shanka _265.jpg,little,0.19670705597718194,0.941407,close
+Samdamsha,Shanka _265.jpg,thumb,0.0572495812277767,0.490226,close
+Samdamsha,Shanka _265.jpg,index,0.1088769983092098,0.773722,close
+Samdamsha,Shanka _265.jpg,middle,0.1358088345186383,0.87716,close
+Samdamsha,Shanka _265.jpg,ring,0.1713705145297277,0.943626,close
+Samdamsha,Shanka _265.jpg,little,0.19670705597718194,0.941407,close
 Shukatundam,Shukatundam_115.jpg,thumb,0.3412650254280726,0.436607,close
 Shukatundam,Shukatundam_115.jpg,index,0.680544583939918,0.689251,close
 Shukatundam,Shukatundam_115.jpg,middle,0.957993705907457,0.885051,needs_adjustment
@@ -7874,11 +7874,11 @@ Katakamukha,Katakamukha 2_98.jpg,index,0.2227852231536176,0.727806,close
 Katakamukha,Katakamukha 2_98.jpg,middle,0.3116387500340363,0.649841,close
 Katakamukha,Katakamukha 2_98.jpg,ring,0.2612119893747952,0.662078,close
 Katakamukha,Katakamukha 2_98.jpg,little,0.18975804118312228,0.738168,close
-Shanka,Shanka _393.jpg,thumb,0.20358815902681085,0.490226,close
-Shanka,Shanka _393.jpg,index,0.0997745597313563,0.773722,close
-Shanka,Shanka _393.jpg,middle,0.08730643802641985,0.87716,close
-Shanka,Shanka _393.jpg,ring,0.11403005151365923,0.943626,close
-Shanka,Shanka _393.jpg,little,0.17744238553376246,0.941407,close
+Samdamsha,Shanka _393.jpg,thumb,0.20358815902681085,0.490226,close
+Samdamsha,Shanka _393.jpg,index,0.0997745597313563,0.773722,close
+Samdamsha,Shanka _393.jpg,middle,0.08730643802641985,0.87716,close
+Samdamsha,Shanka _393.jpg,ring,0.11403005151365923,0.943626,close
+Samdamsha,Shanka _393.jpg,little,0.17744238553376246,0.941407,close
 Aralam,Aralam_3.jpg,thumb,0.2688809616929588,0.366929,close
 Aralam,Aralam_3.jpg,index,0.33588071183332435,0.376781,close
 Aralam,Aralam_3.jpg,middle,0.4278320246126494,0.338393,needs_adjustment
@@ -7914,11 +7914,11 @@ Mukulam,Mukulam_400.jpg,index,0.12774796791763396,1.06409,close
 Mukulam,Mukulam_400.jpg,middle,0.1738007058077744,1.083299,close
 Mukulam,Mukulam_400.jpg,ring,0.22507419299293446,1.056322,close
 Mukulam,Mukulam_400.jpg,little,0.2696595643586566,0.938266,close
-Shanka,Shanka _555.jpg,thumb,0.43054219919860304,0.490226,close
-Shanka,Shanka _555.jpg,index,0.6458621317387813,0.773722,close
-Shanka,Shanka _555.jpg,middle,0.7744523818368325,0.87716,close
-Shanka,Shanka _555.jpg,ring,0.845505195240176,0.943626,close
-Shanka,Shanka _555.jpg,little,0.8425442036681214,0.941407,close
+Samdamsha,Shanka _555.jpg,thumb,0.43054219919860304,0.490226,close
+Samdamsha,Shanka _555.jpg,index,0.6458621317387813,0.773722,close
+Samdamsha,Shanka _555.jpg,middle,0.7744523818368325,0.87716,close
+Samdamsha,Shanka _555.jpg,ring,0.845505195240176,0.943626,close
+Samdamsha,Shanka _555.jpg,little,0.8425442036681214,0.941407,close
 Tripathaka,Tripathaka_244.jpg,thumb,0.11631100016304882,0.386022,close
 Tripathaka,Tripathaka_244.jpg,index,0.18023060401061244,0.387306,close
 Tripathaka,Tripathaka_244.jpg,middle,0.10714669047831171,0.315569,close
@@ -7999,11 +7999,11 @@ Katakamukha,Katakamukha 1_3.jpg,index,0.6163920025300416,0.727806,close
 Katakamukha,Katakamukha 1_3.jpg,middle,0.50758384264238,0.649841,close
 Katakamukha,Katakamukha 1_3.jpg,ring,0.3255586182820137,0.662078,close
 Katakamukha,Katakamukha 1_3.jpg,little,0.11803570249498994,0.738168,close
-Shanka,Shanka _73.jpg,thumb,0.4546301423430856,0.490226,close
-Shanka,Shanka _73.jpg,index,0.7292311969777486,0.773722,close
-Shanka,Shanka _73.jpg,middle,0.8368200191163225,0.87716,close
-Shanka,Shanka _73.jpg,ring,0.894426936409563,0.943626,close
-Shanka,Shanka _73.jpg,little,0.8934196395125208,0.941407,close
+Samdamsha,Shanka _73.jpg,thumb,0.4546301423430856,0.490226,close
+Samdamsha,Shanka _73.jpg,index,0.7292311969777486,0.773722,close
+Samdamsha,Shanka _73.jpg,middle,0.8368200191163225,0.87716,close
+Samdamsha,Shanka _73.jpg,ring,0.894426936409563,0.943626,close
+Samdamsha,Shanka _73.jpg,little,0.8934196395125208,0.941407,close
 Mukulam,Mukulam_195.jpg,thumb,1.1715187828995899,0.745171,needs_adjustment
 Mukulam,Mukulam_195.jpg,index,1.3361807182049001,1.06409,needs_adjustment
 Mukulam,Mukulam_195.jpg,middle,1.2091603396907233,1.083299,needs_adjustment
@@ -8109,11 +8109,11 @@ Shukatundam,Shukatundam_197.jpg,index,0.7322896881776375,0.689251,needs_adjustme
 Shukatundam,Shukatundam_197.jpg,middle,0.8487389208283384,0.885051,close
 Shukatundam,Shukatundam_197.jpg,ring,0.7115467524294871,0.725757,close
 Shukatundam,Shukatundam_197.jpg,little,0.7064544513756051,0.757154,close
-Shanka,Shanka _201.jpg,thumb,0.450263257318536,0.490226,close
-Shanka,Shanka _201.jpg,index,0.6057780395548337,0.773722,close
-Shanka,Shanka _201.jpg,middle,0.7513834465581835,0.87716,close
-Shanka,Shanka _201.jpg,ring,0.8262008938181533,0.943626,close
-Shanka,Shanka _201.jpg,little,0.8355572569301414,0.941407,close
+Samdamsha,Shanka _201.jpg,thumb,0.450263257318536,0.490226,close
+Samdamsha,Shanka _201.jpg,index,0.6057780395548337,0.773722,close
+Samdamsha,Shanka _201.jpg,middle,0.7513834465581835,0.87716,close
+Samdamsha,Shanka _201.jpg,ring,0.8262008938181533,0.943626,close
+Samdamsha,Shanka _201.jpg,little,0.8355572569301414,0.941407,close
 Tripathaka,Tripathaka_302.jpg,thumb,0.12718629346712348,0.386022,close
 Tripathaka,Tripathaka_302.jpg,index,0.15160717210531555,0.387306,close
 Tripathaka,Tripathaka_302.jpg,middle,0.11742826320454314,0.315569,close
@@ -8134,11 +8134,11 @@ Kapith,Kapith_401.jpg,index,0.10561459580125133,0.519106,close
 Kapith,Kapith_401.jpg,middle,0.0934828778384854,0.550719,close
 Kapith,Kapith_401.jpg,ring,0.07327054456186075,0.612434,close
 Kapith,Kapith_401.jpg,little,0.088217791149734,0.696208,close
-Shanka,Shanka _85.jpg,thumb,0.05161910725946914,0.490226,close
-Shanka,Shanka _85.jpg,index,0.11360937811045208,0.773722,close
-Shanka,Shanka _85.jpg,middle,0.13619890237090743,0.87716,close
-Shanka,Shanka _85.jpg,ring,0.14818319076913433,0.943626,close
-Shanka,Shanka _85.jpg,little,0.16198791761482065,0.941407,close
+Samdamsha,Shanka _85.jpg,thumb,0.05161910725946914,0.490226,close
+Samdamsha,Shanka _85.jpg,index,0.11360937811045208,0.773722,close
+Samdamsha,Shanka _85.jpg,middle,0.13619890237090743,0.87716,close
+Samdamsha,Shanka _85.jpg,ring,0.14818319076913433,0.943626,close
+Samdamsha,Shanka _85.jpg,little,0.16198791761482065,0.941407,close
 Simhamukham,Simhamukham_515.jpg,thumb,0.3276422975229777,0.595938,close
 Simhamukham,Simhamukham_515.jpg,index,0.5767439684895576,0.703532,close
 Simhamukham,Simhamukham_515.jpg,middle,0.4936979414207236,0.817839,close
@@ -8179,16 +8179,16 @@ Chaturam,Chaturam_339.jpg,index,0.20615558426299951,1.337445,close
 Chaturam,Chaturam_339.jpg,middle,0.2675877691423003,1.313401,close
 Chaturam,Chaturam_339.jpg,ring,0.30655135074166334,1.319845,close
 Chaturam,Chaturam_339.jpg,little,0.3161013382514978,1.368564,close
-Shanka,Shanka _684.jpg,thumb,0.17085517448329507,0.490226,close
-Shanka,Shanka _684.jpg,index,0.056060473966446006,0.773722,close
-Shanka,Shanka _684.jpg,middle,0.07298503976700846,0.87716,close
-Shanka,Shanka _684.jpg,ring,0.10893279513395374,0.943626,close
-Shanka,Shanka _684.jpg,little,0.14133813393875935,0.941407,close
-Shanka,Shanka _716.jpg,thumb,0.42046970683515916,0.490226,close
-Shanka,Shanka _716.jpg,index,0.7017302759578383,0.773722,close
-Shanka,Shanka _716.jpg,middle,0.7750832463272147,0.87716,close
-Shanka,Shanka _716.jpg,ring,0.8510954961706674,0.943626,close
-Shanka,Shanka _716.jpg,little,0.8671547348615518,0.941407,close
+Samdamsha,Shanka _684.jpg,thumb,0.17085517448329507,0.490226,close
+Samdamsha,Shanka _684.jpg,index,0.056060473966446006,0.773722,close
+Samdamsha,Shanka _684.jpg,middle,0.07298503976700846,0.87716,close
+Samdamsha,Shanka _684.jpg,ring,0.10893279513395374,0.943626,close
+Samdamsha,Shanka _684.jpg,little,0.14133813393875935,0.941407,close
+Samdamsha,Shanka _716.jpg,thumb,0.42046970683515916,0.490226,close
+Samdamsha,Shanka _716.jpg,index,0.7017302759578383,0.773722,close
+Samdamsha,Shanka _716.jpg,middle,0.7750832463272147,0.87716,close
+Samdamsha,Shanka _716.jpg,ring,0.8510954961706674,0.943626,close
+Samdamsha,Shanka _716.jpg,little,0.8671547348615518,0.941407,close
 Mayura,Mayura_5.jpg,thumb,0.12402302174264959,0.337406,close
 Mayura,Mayura_5.jpg,index,0.0641121834419202,0.39396,close
 Mayura,Mayura_5.jpg,middle,0.17637306139374745,0.454632,close
@@ -8204,11 +8204,11 @@ Alapadmam,Alapadmam_82.jpg,index,0.6243362631976281,0.823982,close
 Alapadmam,Alapadmam_82.jpg,middle,0.5048141313440528,0.863779,close
 Alapadmam,Alapadmam_82.jpg,ring,0.46408941333632425,0.700056,close
 Alapadmam,Alapadmam_82.jpg,little,0.28049678115262844,0.590076,close
-Shanka,Shanka _309.jpg,thumb,0.23878990958460244,0.490226,close
-Shanka,Shanka _309.jpg,index,0.13565956914463775,0.773722,close
-Shanka,Shanka _309.jpg,middle,0.11757167185105111,0.87716,close
-Shanka,Shanka _309.jpg,ring,0.12943846608587797,0.943626,close
-Shanka,Shanka _309.jpg,little,0.1894394772263888,0.941407,close
+Samdamsha,Shanka _309.jpg,thumb,0.23878990958460244,0.490226,close
+Samdamsha,Shanka _309.jpg,index,0.13565956914463775,0.773722,close
+Samdamsha,Shanka _309.jpg,middle,0.11757167185105111,0.87716,close
+Samdamsha,Shanka _309.jpg,ring,0.12943846608587797,0.943626,close
+Samdamsha,Shanka _309.jpg,little,0.1894394772263888,0.941407,close
 Mayura,Mayura_89.jpg,thumb,0.25172195316258367,0.337406,close
 Mayura,Mayura_89.jpg,index,0.2557750465066098,0.39396,close
 Mayura,Mayura_89.jpg,middle,0.4303109602632817,0.454632,close
@@ -8274,11 +8274,11 @@ Ardhapathaka,Ardhapathaka_287.jpg,index,0.07782234216287934,0.436403,close
 Ardhapathaka,Ardhapathaka_287.jpg,middle,0.022633059243740906,0.333375,close
 Ardhapathaka,Ardhapathaka_287.jpg,ring,0.108347819989014,0.35017,close
 Ardhapathaka,Ardhapathaka_287.jpg,little,0.1108838504171153,0.405728,close
-Shanka,Shanka _114.jpg,thumb,0.4394918867348687,0.490226,close
-Shanka,Shanka _114.jpg,index,0.6123701713821783,0.773722,close
-Shanka,Shanka _114.jpg,middle,0.6695624736219411,0.87716,close
-Shanka,Shanka _114.jpg,ring,0.7333177103659478,0.943626,close
-Shanka,Shanka _114.jpg,little,0.7460354924876129,0.941407,close
+Samdamsha,Shanka _114.jpg,thumb,0.4394918867348687,0.490226,close
+Samdamsha,Shanka _114.jpg,index,0.6123701713821783,0.773722,close
+Samdamsha,Shanka _114.jpg,middle,0.6695624736219411,0.87716,close
+Samdamsha,Shanka _114.jpg,ring,0.7333177103659478,0.943626,close
+Samdamsha,Shanka _114.jpg,little,0.7460354924876129,0.941407,close
 Kapith,Kapith_456.jpg,thumb,0.054969530259363845,0.376558,close
 Kapith,Kapith_456.jpg,index,0.082042338183441,0.519106,close
 Kapith,Kapith_456.jpg,middle,0.09058310596702818,0.550719,close
@@ -8289,11 +8289,11 @@ Aralam,Aralam_353.jpg,index,0.220341812522022,0.376781,close
 Aralam,Aralam_353.jpg,middle,0.08147493896432931,0.338393,close
 Aralam,Aralam_353.jpg,ring,0.12753262258679884,0.381203,close
 Aralam,Aralam_353.jpg,little,0.24402124315726192,0.470206,close
-Shanka,Shanka _513.jpg,thumb,0.18499648517723583,0.490226,close
-Shanka,Shanka _513.jpg,index,0.04975564648101698,0.773722,close
-Shanka,Shanka _513.jpg,middle,0.06452160130580706,0.87716,close
-Shanka,Shanka _513.jpg,ring,0.11264608617915087,0.943626,close
-Shanka,Shanka _513.jpg,little,0.16198490390506384,0.941407,close
+Samdamsha,Shanka _513.jpg,thumb,0.18499648517723583,0.490226,close
+Samdamsha,Shanka _513.jpg,index,0.04975564648101698,0.773722,close
+Samdamsha,Shanka _513.jpg,middle,0.06452160130580706,0.87716,close
+Samdamsha,Shanka _513.jpg,ring,0.11264608617915087,0.943626,close
+Samdamsha,Shanka _513.jpg,little,0.16198490390506384,0.941407,close
 Shukatundam,Shukatundam_502.jpg,thumb,0.18344913029637022,0.436607,close
 Shukatundam,Shukatundam_502.jpg,index,0.19357523053953957,0.689251,close
 Shukatundam,Shukatundam_502.jpg,middle,0.07313246114085972,0.885051,close
@@ -8344,11 +8344,11 @@ Suchi,Suchi_217.jpg,index,0.24775208227313003,0.820151,close
 Suchi,Suchi_217.jpg,middle,0.27527030401764807,0.626319,close
 Suchi,Suchi_217.jpg,ring,0.27064905744670564,0.640426,close
 Suchi,Suchi_217.jpg,little,0.3390913413019269,0.665658,close
-Shanka,Shanka _255.jpg,thumb,0.16691501935849745,0.490226,close
-Shanka,Shanka _255.jpg,index,0.11838322918656569,0.773722,close
-Shanka,Shanka _255.jpg,middle,0.09743610869380644,0.87716,close
-Shanka,Shanka _255.jpg,ring,0.10300264808438556,0.943626,close
-Shanka,Shanka _255.jpg,little,0.172777876016295,0.941407,close
+Samdamsha,Shanka _255.jpg,thumb,0.16691501935849745,0.490226,close
+Samdamsha,Shanka _255.jpg,index,0.11838322918656569,0.773722,close
+Samdamsha,Shanka _255.jpg,middle,0.09743610869380644,0.87716,close
+Samdamsha,Shanka _255.jpg,ring,0.10300264808438556,0.943626,close
+Samdamsha,Shanka _255.jpg,little,0.172777876016295,0.941407,close
 Hamsapaksha,Hamsapaksha_149.jpg,thumb,0.3143446023124122,0.486459,close
 Hamsapaksha,Hamsapaksha_149.jpg,index,0.45909394159145617,0.813365,close
 Hamsapaksha,Hamsapaksha_149.jpg,middle,0.3731872746662057,0.923383,close
@@ -8609,11 +8609,11 @@ Mukulam,Mukulam_0.jpg,index,0.22859181636907105,1.06409,close
 Mukulam,Mukulam_0.jpg,middle,0.21129639076706555,1.083299,close
 Mukulam,Mukulam_0.jpg,ring,0.19052701485858178,1.056322,close
 Mukulam,Mukulam_0.jpg,little,0.1852908648454532,0.938266,close
-Shanka,Shanka _708.jpg,thumb,0.4854010895501221,0.490226,close
-Shanka,Shanka _708.jpg,index,0.6959965407529058,0.773722,close
-Shanka,Shanka _708.jpg,middle,0.8149654602337622,0.87716,close
-Shanka,Shanka _708.jpg,ring,0.8845188602499066,0.943626,close
-Shanka,Shanka _708.jpg,little,0.8693365705382826,0.941407,close
+Samdamsha,Shanka _708.jpg,thumb,0.4854010895501221,0.490226,close
+Samdamsha,Shanka _708.jpg,index,0.6959965407529058,0.773722,close
+Samdamsha,Shanka _708.jpg,middle,0.8149654602337622,0.87716,close
+Samdamsha,Shanka _708.jpg,ring,0.8845188602499066,0.943626,close
+Samdamsha,Shanka _708.jpg,little,0.8693365705382826,0.941407,close
 Pathaka,Pathaka_336.jpg,thumb,0.08495547747761563,0.364319,close
 Pathaka,Pathaka_336.jpg,index,0.061523646690655326,0.305995,close
 Pathaka,Pathaka_336.jpg,middle,0.08831098075647156,0.247841,close
@@ -8699,11 +8699,11 @@ Katakamukha,Katakamukha 1_274.jpg,index,0.17583054707899645,0.727806,close
 Katakamukha,Katakamukha 1_274.jpg,middle,0.19521862306639803,0.649841,close
 Katakamukha,Katakamukha 1_274.jpg,ring,0.17253125599991406,0.662078,close
 Katakamukha,Katakamukha 1_274.jpg,little,0.23543710186977895,0.738168,close
-Shanka,Shanka _503.jpg,thumb,0.2400265903853837,0.490226,close
-Shanka,Shanka _503.jpg,index,0.13864183699603982,0.773722,close
-Shanka,Shanka _503.jpg,middle,0.11578348167593733,0.87716,close
-Shanka,Shanka _503.jpg,ring,0.12998911638572191,0.943626,close
-Shanka,Shanka _503.jpg,little,0.18483964244071388,0.941407,close
+Samdamsha,Shanka _503.jpg,thumb,0.2400265903853837,0.490226,close
+Samdamsha,Shanka _503.jpg,index,0.13864183699603982,0.773722,close
+Samdamsha,Shanka _503.jpg,middle,0.11578348167593733,0.87716,close
+Samdamsha,Shanka _503.jpg,ring,0.12998911638572191,0.943626,close
+Samdamsha,Shanka _503.jpg,little,0.18483964244071388,0.941407,close
 Sarpasirsha,Sarpasirsha_500.jpg,thumb,0.12262481097600417,0.33135,close
 Sarpasirsha,Sarpasirsha_500.jpg,index,0.18589660180586035,0.354026,close
 Sarpasirsha,Sarpasirsha_500.jpg,middle,0.19852800246200153,0.33317,close
@@ -8714,11 +8714,11 @@ Ardhapathaka,Ardhapathaka_395.jpg,index,0.12490597580449427,0.436403,close
 Ardhapathaka,Ardhapathaka_395.jpg,middle,0.05958966126502353,0.333375,close
 Ardhapathaka,Ardhapathaka_395.jpg,ring,0.09818757952521077,0.35017,close
 Ardhapathaka,Ardhapathaka_395.jpg,little,0.09740281447127161,0.405728,close
-Shanka,Shanka _307.jpg,thumb,0.5019331448502536,0.490226,needs_adjustment
-Shanka,Shanka _307.jpg,index,0.7894294517872853,0.773722,needs_adjustment
-Shanka,Shanka _307.jpg,middle,0.8692529613703318,0.87716,close
-Shanka,Shanka _307.jpg,ring,0.9158211803627988,0.943626,close
-Shanka,Shanka _307.jpg,little,0.8705419453822244,0.941407,close
+Samdamsha,Shanka _307.jpg,thumb,0.5019331448502536,0.490226,needs_adjustment
+Samdamsha,Shanka _307.jpg,index,0.7894294517872853,0.773722,needs_adjustment
+Samdamsha,Shanka _307.jpg,middle,0.8692529613703318,0.87716,close
+Samdamsha,Shanka _307.jpg,ring,0.9158211803627988,0.943626,close
+Samdamsha,Shanka _307.jpg,little,0.8705419453822244,0.941407,close
 Katrimukha,Katrimukha_44.jpg,thumb,0.09031260167117072,0.424605,close
 Katrimukha,Katrimukha_44.jpg,index,0.1425483728834559,0.601758,close
 Katrimukha,Katrimukha_44.jpg,middle,0.174209881907115,0.488312,close
@@ -8819,11 +8819,11 @@ Chandrakala,Chandrakala_164.jpg,index,1.2776331190382968,1.370715,close
 Chandrakala,Chandrakala_164.jpg,middle,0.7593385122795792,0.90653,close
 Chandrakala,Chandrakala_164.jpg,ring,0.669794841541807,0.776358,close
 Chandrakala,Chandrakala_164.jpg,little,0.637824251335908,0.728704,close
-Shanka,Shanka _77.jpg,thumb,0.20328154394172895,0.490226,close
-Shanka,Shanka _77.jpg,index,0.1197347680560173,0.773722,close
-Shanka,Shanka _77.jpg,middle,0.10669356135136102,0.87716,close
-Shanka,Shanka _77.jpg,ring,0.13876698299432394,0.943626,close
-Shanka,Shanka _77.jpg,little,0.2040124577207551,0.941407,close
+Samdamsha,Shanka _77.jpg,thumb,0.20328154394172895,0.490226,close
+Samdamsha,Shanka _77.jpg,index,0.1197347680560173,0.773722,close
+Samdamsha,Shanka _77.jpg,middle,0.10669356135136102,0.87716,close
+Samdamsha,Shanka _77.jpg,ring,0.13876698299432394,0.943626,close
+Samdamsha,Shanka _77.jpg,little,0.2040124577207551,0.941407,close
 Ardhachandran,Ardhachandran_43.jpg,thumb,0.14185685149751914,0.478216,close
 Ardhachandran,Ardhachandran_43.jpg,index,0.2383531425956978,1.390364,close
 Ardhachandran,Ardhachandran_43.jpg,middle,0.2509448758752356,1.476903,close
@@ -8834,11 +8834,11 @@ Chaturam,Chaturam_216.jpg,index,0.47501515024370505,1.337445,close
 Chaturam,Chaturam_216.jpg,middle,0.481272266250697,1.313401,close
 Chaturam,Chaturam_216.jpg,ring,0.47486233592180194,1.319845,close
 Chaturam,Chaturam_216.jpg,little,0.5114066115780627,1.368564,close
-Shanka,Shanka _397.jpg,thumb,0.49796881383891545,0.490226,needs_adjustment
-Shanka,Shanka _397.jpg,index,0.8280497877039572,0.773722,needs_adjustment
-Shanka,Shanka _397.jpg,middle,0.9793967716722034,0.87716,needs_adjustment
-Shanka,Shanka _397.jpg,ring,1.0516370343300225,0.943626,needs_adjustment
-Shanka,Shanka _397.jpg,little,1.029486005208606,0.941407,needs_adjustment
+Samdamsha,Shanka _397.jpg,thumb,0.49796881383891545,0.490226,needs_adjustment
+Samdamsha,Shanka _397.jpg,index,0.8280497877039572,0.773722,needs_adjustment
+Samdamsha,Shanka _397.jpg,middle,0.9793967716722034,0.87716,needs_adjustment
+Samdamsha,Shanka _397.jpg,ring,1.0516370343300225,0.943626,needs_adjustment
+Samdamsha,Shanka _397.jpg,little,1.029486005208606,0.941407,needs_adjustment
 Aralam,Aralam_497.jpg,thumb,0.21850432687081423,0.366929,close
 Aralam,Aralam_497.jpg,index,0.2503580922604654,0.376781,close
 Aralam,Aralam_497.jpg,middle,0.17949600312069983,0.338393,close
@@ -8944,11 +8944,11 @@ Kangulam,Kangulam_514.jpg,index,0.25115478533209556,0.582136,close
 Kangulam,Kangulam_514.jpg,middle,0.569962130475336,0.744235,close
 Kangulam,Kangulam_514.jpg,ring,0.31549526882624956,0.593299,close
 Kangulam,Kangulam_514.jpg,little,0.5257619268907682,0.81682,close
-Shanka,Shanka _536.jpg,thumb,0.44619978818552675,0.490226,close
-Shanka,Shanka _536.jpg,index,0.6246601062937006,0.773722,close
-Shanka,Shanka _536.jpg,middle,0.6858573135008744,0.87716,close
-Shanka,Shanka _536.jpg,ring,0.7532336065977504,0.943626,close
-Shanka,Shanka _536.jpg,little,0.7728517031926967,0.941407,close
+Samdamsha,Shanka _536.jpg,thumb,0.44619978818552675,0.490226,close
+Samdamsha,Shanka _536.jpg,index,0.6246601062937006,0.773722,close
+Samdamsha,Shanka _536.jpg,middle,0.6858573135008744,0.87716,close
+Samdamsha,Shanka _536.jpg,ring,0.7532336065977504,0.943626,close
+Samdamsha,Shanka _536.jpg,little,0.7728517031926967,0.941407,close
 Katakamukha,Katakamukha 2_484.jpg,thumb,0.18562401024477468,0.527608,close
 Katakamukha,Katakamukha 2_484.jpg,index,0.13316426237362924,0.727806,close
 Katakamukha,Katakamukha 2_484.jpg,middle,0.15611207475613695,0.649841,close

@@ -1,18 +1,19 @@
-from app.database.db_connection import get_connection
+﻿from app.database.db_connection import get_connection
 
 conn = get_connection()
-cur = conn.cursor()
 
-cur.execute("""
-    SELECT id, name, slug
-    FROM public.mudras
-    ORDER BY name;
-""")
+try:
+    with conn.cursor() as cur:
+        cur.execute("""
+            SELECT id, name
+            FROM mudras
+            ORDER BY id
+            LIMIT 10;
+        """)
 
-print("SUPABASE MUDRA RECORDS:")
+        print("Available mudras:")
+        for row in cur.fetchall():
+            print(row)
 
-for row in cur.fetchall():
-    print(row)
-
-cur.close()
-conn.close()
+finally:
+    conn.close()

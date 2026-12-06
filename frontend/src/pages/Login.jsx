@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate, useLocation } from 'react-router-dom';
+import { useAuth } from '../hooks/useAuth';
 import './Login.css';
 import dancerImage from '../assets/register_images/dancer.png';
 import templeImage from '../assets/register_images/temple.png';
@@ -7,16 +8,28 @@ import logo from '../assets/images/logo.png';
 
 // Login page for returning users; form state is local until backend authentication is completed.
 export default function Login() {
+  const navigate = useNavigate();
+  const location = useLocation();
+  const { login: setAuthenticatedSession } = useAuth();
   // Track whether the password is visible and hold the submitted credentials.
   const [showPassword, setShowPassword] = useState(false);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [error, setError] = useState('');
+  const [loading, setLoading] = useState(false);
 
-  const handleSubmit = (event) => {
+  const handleSubmit = async (event) => {
     event.preventDefault();
-
-    // Authentication will be connected to your backend here.
-    console.log('Login form submitted:', { email });
+    setError('');
+    setLoading(true);
+    try {
+      await setAuthenticatedSession(email.trim(), password);
+      navigate(location.state?.from || '/dashboard', { replace: true });
+    } catch (requestError) {
+      setError(requestError.message || 'Login failed. Please try again.');
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
@@ -112,6 +125,7 @@ export default function Login() {
 
           {/* FORM */}
           <form className="lg-form" onSubmit={handleSubmit}>
+            {error && <p className="lg-intro" role="alert">{error}</p>}
 
             {/* EMAIL */}
             <div className="lg-field">
@@ -191,8 +205,8 @@ export default function Login() {
               <Link to="/forgot-password">Forgot Password?</Link>
             </div>
 
-            <button type="submit" className="lg-submit">
-              Login
+            <button type="submit" className="lg-submit" disabled={loading}>
+              {loading ? 'Signing in...' : 'Login'}
             </button>
           </form>
 

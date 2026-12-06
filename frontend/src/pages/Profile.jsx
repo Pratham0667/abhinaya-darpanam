@@ -1,739 +1,277 @@
-import logo from '../assets/images/Transparent_logo.png';
-import React, { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import logo from '../assets/images/Transparent_logo.png';
+import authService from '../services/authService';
+import { useAuth } from '../hooks/useAuth';
+import {
+  getProfile,
+  removeProfilePhoto,
+  updatePassword,
+  updateProfile,
+  uploadProfilePhoto,
+} from '../services/profileService';
 import './Profile.css';
 
-// Profile page combines account details with editable profile preferences.
-function Profile() {
+export default function Profile() {
   const navigate = useNavigate();
+  const { logout } = useAuth();
+  const fileRef = useRef(null);
+  const [profile, setProfile] = useState(null);
+  const [fullName, setFullName] = useState('');
+  const [newPassword, setNewPassword] = useState('');
+  const [confirmPassword, setConfirmPassword] = useState('');
+  const [photoPreview, setPhotoPreview] = useState('');
+  const [photoFile, setPhotoFile] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const [saving, setSaving] = useState(false);
+  const [message, setMessage] = useState('');
+  const [error, setError] = useState('');
 
-  const [activeSection, setActiveSection] = useState('overview');
-  const [isEditing, setIsEditing] = useState(false);
+  useEffect(() => {
+    let active = true;
+    getProfile()
+      .then((data) => {
+        if (!active) return;
+        setProfile(data.profile);
+        setFullName(data.profile.full_name || '');
+        setPhotoPreview(data.profile.avatar_url || '');
+      })
+      .catch((requestError) => {
+        if (active) setError(requestError.message || 'Unable to load profile.');
+      })
+      .finally(() => {
+        if (active) setLoading(false);
+      });
+    return () => { active = false; };
+  }, []);
 
-  // Profile information
-  const [profile, setProfile] = useState({
-    fullName: '',
-    email: '',
-    danceForm: '',
-    experienceLevel: '',
-    yearsOfPractice: '',
-  });
+  useEffect(() => {
+    return () => {
+      if (photoPreview?.startsWith('blob:')) URL.revokeObjectURL(photoPreview);
+    };
+  }, [photoPreview]);
 
-  const [savedProfile, setSavedProfile] = useState({ ...profile });
+  function handleLogout() {
+    logout();
+    navigate('/login', { replace: true });
+  }
 
-  // Profile image
-  const [profileImage, setProfileImage] = useState('');
-  const [savedProfileImage, setSavedProfileImage] = useState('');
-
-  const [savedMessage, setSavedMessage] = useState('');
-
-  // Password state
-  const [passwords, setPasswords] = useState({
-    currentPassword: '',
-    newPassword: '',
-    confirmPassword: '',
-  });
-
-  const [showPasswords, setShowPasswords] = useState({
-    current: false,
-    new: false,
-    confirm: false,
-  });
-
-  const [passwordMessage, setPasswordMessage] = useState('');
-  const [passwordError, setPasswordError] = useState('');
-
-  // Privacy preferences
-  const [privacy, setPrivacy] = useState({
-    profileVisibility: false,
-    practiceHistory: false,
-    emailNotifications: true,
-  });
-
-  // Profile form
-  const handleChange = (event) => {
-    const { name, value } = event.target;
-
-    // Update the in-progress profile copy without changing the saved copy.
-    setProfile((previous) => ({
-      ...previous,
-      [name]: value,
-    }));
-  };
-
-  // Profile image upload
-  const handleImageUpload = (event) => {
+  function handlePhotoSelection(event) {
     const file = event.target.files?.[0];
-
     if (!file) return;
-
-    if (!file.type.startsWith('image/')) {
-      alert('Please select a valid image.');
+    if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type)) {
+      setError('Only JPEG, PNG and WebP photos are allowed.');
       event.target.value = '';
       return;
     }
-
     if (file.size > 5 * 1024 * 1024) {
-      alert('Image size must be less than 5 MB.');
+      setError('Profile photo must be 5 MB or smaller.');
       event.target.value = '';
       return;
     }
+    setError('');
+    setPhotoFile(file);
+    setPhotoPreview(URL.createObjectURL(file));
+  }
 
-    const reader = new FileReader();
-
-    reader.onload = () => {
-      setProfileImage(reader.result);
-    };
-
-    reader.onerror = () => {
-      alert('Unable to read the selected image.');
-    };
-
-    reader.readAsDataURL(file);
-    event.target.value = '';
-  };
-
-  // Save profile
-  const handleSave = (event) => {
+  async function saveProfile(event) {
     event.preventDefault();
+    setSaving(true);
+    setError('');
+    setMessage('');
+    try {
+      const response = await updateProfile(fullName);
+      authService.updateCachedUser(response.profile);
+      setProfile(response.profile);
 
-    // Copy the edit form into saved state so cancel can restore the last saved values.
-    setSavedProfile({ ...profile });
-    setSavedProfileImage(profileImage);
-
-    setIsEditing(false);
-    setSavedMessage('Changes saved in this session.');
-
-  };
-
-  // Cancel profile editing
-  const handleCancel = () => {
-    // Revert unsaved edits and return the profile to read-only mode.
-    setProfile({ ...savedProfile });
-    setProfileImage(savedProfileImage);
-
-    setIsEditing(false);
-    setSavedMessage('');
-  };
-
-  // Password fields
-  const handlePasswordChange = (event) => {
-    const { name, value } = event.target;
-
-    setPasswords((previous) => ({
-      ...previous,
-      [name]: value,
-    }));
-
-    setPasswordError('');
-    setPasswordMessage('');
-  };
-
-  // Show or hide password
-  const togglePasswordVisibility = (field) => {
-    setShowPasswords((previous) => ({
-      ...previous,
-      [field]: !previous[field],
-    }));
-  };
-
-  // Password validation
-  const handlePasswordSubmit = (event) => {
-    event.preventDefault();
-
-    // Validate required fields before checking password length and matches.
-    const {
-      currentPassword,
-      newPassword,
-      confirmPassword,
-    } = passwords;
-
-    if (!currentPassword || !newPassword || !confirmPassword) {
-      setPasswordError('Please fill in all password fields.');
-      return;
+      if (photoFile) {
+        const photoResponse = await uploadProfilePhoto(photoFile);
+        const updatedProfile = {
+          ...response.profile,
+          avatar_url: photoResponse.avatar_url,
+        };
+        authService.updateCachedUser(updatedProfile);
+        setProfile(updatedProfile);
+        setPhotoPreview(photoResponse.avatar_url);
+        setPhotoFile(null);
+      }
+      setMessage('Profile updated successfully.');
+    } catch (requestError) {
+      setError(requestError.message || 'Unable to update profile.');
+    } finally {
+      setSaving(false);
     }
+  }
 
+  async function removePhoto() {
+    setSaving(true);
+    setError('');
+    setMessage('');
+    try {
+      const response = await removeProfilePhoto();
+      const updatedProfile = { ...profile, avatar_url: response.avatar_url };
+      authService.updateCachedUser(updatedProfile);
+      setProfile(updatedProfile);
+      setPhotoPreview('');
+      setPhotoFile(null);
+      setMessage('Profile photo removed.');
+    } catch (requestError) {
+      setError(requestError.message || 'Unable to remove profile photo.');
+    } finally {
+      setSaving(false);
+    }
+  }
+
+  async function savePassword(event) {
+    event.preventDefault();
+    setError('');
+    setMessage('');
     if (newPassword.length < 8) {
-      setPasswordError(
-        'New password must contain at least 8 characters.'
-      );
+      setError('Password must contain at least 8 characters.');
       return;
     }
-
-    if (newPassword === currentPassword) {
-      setPasswordError(
-        'New password must be different from your current password.'
-      );
-      return;
-    }
-
     if (newPassword !== confirmPassword) {
-      setPasswordError('New passwords do not match.');
+      setError('Passwords do not match.');
       return;
     }
-
-    // Backend password endpoint has not yet been connected.
-    setPasswordError(
-      'Password validation passed. Connect the backend to update your password.'
-    );
-  };
-
-  // Privacy preferences
-  const handlePrivacyChange = (event) => {
-    const { name, checked } = event.target;
-
-    // Update one privacy option while preserving every other preference.
-    setPrivacy((previous) => ({
-      ...previous,
-      [name]: checked,
-    }));
-  };
-
-  // Navigation
-  const handleMenuClick = (section) => {
-    // Feedback is routed to a separate page; other menu items switch local sections.
-    if (section === 'feedback') {
-      navigate('/feedback');
-      return;
+    setSaving(true);
+    try {
+      const response = await updatePassword(newPassword);
+      setNewPassword('');
+      setConfirmPassword('');
+      setMessage(response.message || 'Password updated successfully.');
+    } catch (requestError) {
+      setError(requestError.message || 'Unable to update password.');
+    } finally {
+      setSaving(false);
     }
-
-    setActiveSection(section);
-    setIsEditing(false);
-    setSavedMessage('');
-  };
-
-  // Logout
-  const handleLogout = () => {
-    const confirmed = window.confirm(
-      'Are you sure you want to logout?'
-    );
-
-    if (confirmed) {
-      // Replace with your existing authentication logout logic
-      // when backend integration is completed.
-      navigate('/login');
-    }
-  };
-
-  const menuItems = [
-    { id: 'overview', label: 'Profile Page', icon: '♙' },
-    { id: 'personal', label: 'Personal Information', icon: '♙' },
-    { id: 'settings', label: 'Account Settings', icon: '⚙' },
-    { id: 'feedback', label: 'Feedback & Suggestions', icon: '◯' },
-  ];
-
-  const passwordFields = [
-    {
-      name: 'currentPassword',
-      label: 'Current Password',
-      visibility: 'current',
-    },
-    {
-      name: 'newPassword',
-      label: 'New Password',
-      visibility: 'new',
-    },
-    {
-      name: 'confirmPassword',
-      label: 'Confirm New Password',
-      visibility: 'confirm',
-    },
-  ];
+  }
 
   return (
     <div className="profile-page">
-
-      {/* HEADER */}
       <header className="profile-header">
-
         <div className="profile-brand">
-          <img
-            src={logo}
-            alt="Abhinaya Darpanam"
-            className="profile-logo"
-          />
-
+          <img src={logo} alt="Abhinaya Darpanam" className="profile-logo" />
           <div className="profile-brand-text">
             <h2>Abhinaya Darpanam</h2>
             <span>PROFILE DASHBOARD</span>
           </div>
         </div>
-
-        <button
-          className="profile-dashboard-btn"
-          onClick={() => navigate('/dashboard')}
-        >
+        <button className="profile-dashboard-btn" type="button" onClick={() => navigate('/dashboard')}>
           Overview
         </button>
-
       </header>
 
-      {/* MAIN */}
       <main className="profile-main">
-
         <div className="profile-title-area">
-          <span className="profile-eyebrow">
-            YOUR ACCOUNT
-          </span>
-
-          <h1 className="profile-heading">
-            My <span>Profile</span>
-          </h1>
-
-          <p>Manage your personal information and account settings.</p>
+          <span className="profile-eyebrow">YOUR ACCOUNT</span>
+          <h1 className="profile-heading">My <span>Profile</span></h1>
         </div>
 
-        <div className="profile-layout">
+        {loading ? (
+          <p role="status">Loading profile...</p>
+        ) : (
+          <div className="profile-layout">
+            <aside className="profile-sidebar">
+              <button className="profile-menu-item active" type="button">Profile Page</button>
+              <button className="profile-menu-item" type="button" onClick={() => navigate('/progress')}>Practice Progress</button>
+              <button className="profile-menu-item" type="button" onClick={() => navigate('/feedback')}>Feedback</button>
+              <button className="profile-menu-item logout-item" type="button" onClick={handleLogout}>Logout</button>
+            </aside>
 
-          {/* SIDEBAR */}
-          <aside className="profile-sidebar">
+            <section className="profile-content">
+              {message && <p className="profile-success" role="status">{message}</p>}
+              {error && <p className="profile-error" role="alert">{error}</p>}
 
-            {menuItems.map((item) => (
-              <button
-                key={item.id}
-                className={`profile-menu-item ${
-                  activeSection === item.id ? 'active' : ''
-                }`}
-                onClick={() => handleMenuClick(item.id)}
-              >
-                <span className="profile-menu-icon">
-                  {item.icon}
-                </span>
-
-                {item.label}
-              </button>
-            ))}
-
-            <button
-              className="profile-menu-item logout-item"
-              onClick={handleLogout}
-            >
-              <span className="profile-menu-icon">⇥</span>
-              Logout
-            </button>
-
-          </aside>
-
-          {/* CONTENT */}
-          <section className="profile-content">
-
-            {/* USER HEADER */}
-            <div className="profile-user-card">
-
-              <div className="profile-avatar-wrapper">
-
-                <label
-                  className="profile-avatar-upload"
-                  title="Upload profile picture"
-                >
+              <div className="profile-user-card">
+                <div className="profile-avatar-wrapper">
                   <div className="profile-avatar">
-
-                    {profileImage ? (
-                      <img
-                        src={profileImage}
-                        alt="User profile"
-                        className="profile-avatar-image"
-                      />
+                    {photoPreview ? (
+                      <img src={photoPreview} alt="Profile" className="profile-avatar-image" />
                     ) : (
                       <span className="profile-avatar-placeholder">
-                        <span>+</span>
-                        Add Photo
+                        {(fullName || 'A').slice(0, 1).toUpperCase()}
                       </span>
                     )}
-
                   </div>
-
                   <input
+                    ref={fileRef}
                     type="file"
-                    accept="image/*"
-                    onChange={handleImageUpload}
+                    accept="image/jpeg,image/png,image/webp"
+                    onChange={handlePhotoSelection}
                     hidden
                   />
-                </label>
-
-                <label className="profile-upload-btn">
-                  Change Photo
-
-                  <input
-                    type="file"
-                    accept="image/*"
-                    onChange={handleImageUpload}
-                    hidden
-                  />
-                </label>
-
-              </div>
-
-              <div className="profile-user-details">
-                <h2>{profile.fullName || 'Your Profile'}</h2>
-                <p>{profile.email || 'Add your email address'}</p>
-              </div>
-
-              {activeSection !== 'settings' && (
-                <button
-                  className="profile-edit-btn"
-                  onClick={() => {
-                    setActiveSection('personal');
-                    setIsEditing(true);
-                  }}
-                >
-                  ✎ Edit Profile
-                </button>
-              )}
-
-            </div>
-
-            {/* OVERVIEW */}
-            {activeSection === 'overview' && (
-              <div className="profile-section">
-
-                <h2>Profile Overview</h2>
-
-                <p className="profile-description">
-                  Your personal and dance practice information.
-                </p>
-
-                <div className="profile-overview-grid">
-
-                  <div className="profile-info-card">
-                    <span>Dance Form</span>
-                    <strong>{profile.danceForm || 'Not added yet'}</strong>
-                  </div>
-
-                  <div className="profile-info-card">
-                    <span>Experience Level</span>
-                    <strong>
-                      {profile.experienceLevel || 'Not added yet'}
-                    </strong>
-                  </div>
-
-                  <div className="profile-info-card">
-                    <span>Years of Practice</span>
-                    <strong>
-                      {profile.yearsOfPractice || 'Not added yet'}
-                    </strong>
-                  </div>
-
-                </div>
-
-                <button
-                  className="profile-primary-btn"
-                  onClick={() => {
-                    setActiveSection('personal');
-                    setIsEditing(true);
-                  }}
-                >
-                  Complete Your Profile
-                </button>
-
-              </div>
-            )}
-
-            {/* PERSONAL INFORMATION */}
-            {activeSection === 'personal' && (
-              <div className="profile-section">
-
-                <h2>Personal Information</h2>
-
-                <p className="profile-description">
-                  Update your personal and dance-related details.
-                </p>
-
-                <form onSubmit={handleSave}>
-
-                  <div className="profile-form-grid">
-
-                    <div className="profile-form-group">
-                      <label htmlFor="fullName">Full Name</label>
-
-                      <input
-                        id="fullName"
-                        name="fullName"
-                        type="text"
-                        value={profile.fullName}
-                        onChange={handleChange}
-                        placeholder="Enter your full name"
-                        disabled={!isEditing}
-                        required
-                      />
-                    </div>
-
-                    <div className="profile-form-group">
-                      <label htmlFor="email">Email Address</label>
-
-                      <input
-                        id="email"
-                        name="email"
-                        type="email"
-                        value={profile.email}
-                        onChange={handleChange}
-                        placeholder="Enter your email address"
-                        disabled={!isEditing}
-                        required
-                      />
-                    </div>
-
-                    <div className="profile-form-group">
-                      <label htmlFor="danceForm">Dance Form</label>
-
-                      <input
-                        id="danceForm"
-                        name="danceForm"
-                        type="text"
-                        value={profile.danceForm}
-                        onChange={handleChange}
-                        placeholder="Enter your dance form"
-                        disabled={!isEditing}
-                      />
-                    </div>
-
-                    <div className="profile-form-group">
-                      <label htmlFor="experienceLevel">
-                        Experience Level
-                      </label>
-
-                      <select
-                        id="experienceLevel"
-                        name="experienceLevel"
-                        value={profile.experienceLevel}
-                        onChange={handleChange}
-                        disabled={!isEditing}
-                      >
-                        <option value="">Select experience level</option>
-                        <option value="Beginner">Beginner</option>
-                        <option value="Intermediate">Intermediate</option>
-                        <option value="Advanced">Advanced</option>
-                      </select>
-                    </div>
-
-                    <div className="profile-form-group">
-                      <label htmlFor="yearsOfPractice">
-                        Years of Practice
-                      </label>
-
-                      <select
-                        id="yearsOfPractice"
-                        name="yearsOfPractice"
-                        value={profile.yearsOfPractice}
-                        onChange={handleChange}
-                        disabled={!isEditing}
-                      >
-                        <option value="">Select years of practice</option>
-                        <option value="Less than 1 year">Less than 1 year</option>
-                        <option value="1 - 2 years">1 - 2 years</option>
-                        <option value="3 - 5 years">3 - 5 years</option>
-                        <option value="5 - 10 years">5 - 10 years</option>
-                        <option value="More than 10 years">
-                          More than 10 years
-                        </option>
-                      </select>
-                    </div>
-
-                  </div>
-
-                  {savedMessage && (
-                    <p className="profile-success-message">
-                      {savedMessage}
-                    </p>
-                  )}
-
-                  {isEditing && (
-                    <div className="profile-form-actions">
-
-                      <button
-                        type="button"
-                        className="profile-cancel-btn"
-                        onClick={handleCancel}
-                      >
-                        Cancel
-                      </button>
-
-                      <button
-                        type="submit"
-                        className="profile-save-btn"
-                      >
-                        Save Changes
-                      </button>
-
-                    </div>
-                  )}
-
-                </form>
-
-              </div>
-            )}
-
-            {/* ACCOUNT SETTINGS */}
-            {activeSection === 'settings' && (
-              <div className="profile-section">
-
-                <h2>Account Settings</h2>
-
-                <p className="profile-description">
-                  Manage your password and privacy preferences.
-                </p>
-
-                {/* PASSWORD */}
-                <div className="profile-settings-block">
-
-                  <div className="profile-settings-heading">
-                    <span className="profile-settings-icon">♧</span>
-
-                    <div>
-                      <h3>Password & Security</h3>
-                      <p>Update your account password.</p>
-                    </div>
-                  </div>
-
-                  <form
-                    className="profile-password-form"
-                    onSubmit={handlePasswordSubmit}
-                  >
-
-                    {passwordFields.map((field) => (
-                      <div
-                        className="profile-form-group"
-                        key={field.name}
-                      >
-                        <label htmlFor={field.name}>
-                          {field.label}
-                        </label>
-
-                        <div className="profile-password-input">
-                          <input
-                            id={field.name}
-                            type={
-                              showPasswords[field.visibility]
-                                ? 'text'
-                                : 'password'
-                            }
-                            name={field.name}
-                            value={passwords[field.name]}
-                            onChange={handlePasswordChange}
-                            placeholder={`Enter ${field.label.toLowerCase()}`}
-                            autoComplete="off"
-                            required
-                          />
-
-                          <button
-                            type="button"
-                            className="password-toggle"
-                            onClick={() =>
-                              togglePasswordVisibility(field.visibility)
-                            }
-                            aria-label={
-                              showPasswords[field.visibility]
-                                ? 'Hide password'
-                                : 'Show password'
-                            }
-                          >
-                            {showPasswords[field.visibility] ? 'Hide' : 'Show'}
-                          </button>
-                        </div>
-                      </div>
-                    ))}
-
-                    <p className="profile-password-hint">
-                      Use at least 8 characters for your new password.
-                    </p>
-
-                    {passwordError && (
-                      <p className="profile-error-message">
-                        {passwordError}
-                      </p>
-                    )}
-
-                    {passwordMessage && (
-                      <p className="profile-success-message">
-                        {passwordMessage}
-                      </p>
-                    )}
-
-                    <button
-                      type="submit"
-                      className="profile-save-btn"
-                    >
-                      Update Password
+                  <button type="button" className="profile-upload-btn" onClick={() => fileRef.current?.click()}>
+                    Change Photo
+                  </button>
+                  {photoPreview && (
+                    <button type="button" className="profile-remove-btn" onClick={removePhoto} disabled={saving}>
+                      Remove Photo
                     </button>
-
-                  </form>
-
+                  )}
                 </div>
-
-                {/* PRIVACY */}
-                <div className="profile-settings-block">
-
-                  <div className="profile-settings-heading">
-                    <span className="profile-settings-icon">◉</span>
-
-                    <div>
-                      <h3>Privacy Settings</h3>
-                      <p>Manage your account preferences.</p>
-                    </div>
-                  </div>
-
-                  <div className="profile-privacy-list">
-
-                    <label className="profile-privacy-item">
-                      <div>
-                        <strong>Profile Visibility</strong>
-                        <p>Allow your profile to be visible to others.</p>
-                      </div>
-
-                      <input
-                        type="checkbox"
-                        name="profileVisibility"
-                        checked={privacy.profileVisibility}
-                        onChange={handlePrivacyChange}
-                      />
-
-                    </label>
-
-                    <label className="profile-privacy-item">
-                      <div>
-                        <strong>Practice History</strong>
-                        <p>Allow your practice activity to be visible.</p>
-                      </div>
-
-                      <input
-                        type="checkbox"
-                        name="practiceHistory"
-                        checked={privacy.practiceHistory}
-                        onChange={handlePrivacyChange}
-                      />
-
-                    </label>
-
-                    <label className="profile-privacy-item">
-                      <div>
-                        <strong>Email Notifications</strong>
-                        <p>Receive account-related email notifications.</p>
-                      </div>
-
-                      <input
-                        type="checkbox"
-                        name="emailNotifications"
-                        checked={privacy.emailNotifications}
-                        onChange={handlePrivacyChange}
-                      />
-
-                    </label>
-
-                  </div>
-
+                <div className="profile-user-details">
+                  <h2>{profile?.full_name || 'Authenticated user'}</h2>
+                  <p>{profile?.email || 'No email available'}</p>
+                  {profile?.email_verified && <span className="profile-verified">Email verified</span>}
                 </div>
-
               </div>
-            )}
 
-          </section>
+              <form className="profile-section" onSubmit={saveProfile}>
+                <h2>Personal Information</h2>
+                <label htmlFor="profile-full-name">Full name</label>
+                <input
+                  id="profile-full-name"
+                  value={fullName}
+                  onChange={(event) => setFullName(event.target.value)}
+                  minLength={1}
+                  maxLength={100}
+                  autoComplete="name"
+                />
+                <label htmlFor="profile-email">Email</label>
+                <input id="profile-email" value={profile?.email || ''} readOnly />
+                <div className="profile-form-actions">
+                  <button type="button" className="profile-secondary-btn" onClick={() => {
+                    setFullName(profile.full_name || '');
+                    setPhotoPreview(profile.avatar_url || '');
+                    setPhotoFile(null);
+                  }}>
+                    Cancel
+                  </button>
+                  <button type="submit" className="profile-primary-btn" disabled={saving}>
+                    {saving ? 'Saving...' : 'Save Changes'}
+                  </button>
+                </div>
+              </form>
 
-        </div>
-
+              <form className="profile-section" onSubmit={savePassword}>
+                <h2>Password</h2>
+                <label htmlFor="profile-new-password">New password</label>
+                <input
+                  id="profile-new-password"
+                  type="password"
+                  value={newPassword}
+                  onChange={(event) => setNewPassword(event.target.value)}
+                  autoComplete="new-password"
+                  minLength={8}
+                />
+                <label htmlFor="profile-confirm-password">Confirm new password</label>
+                <input
+                  id="profile-confirm-password"
+                  type="password"
+                  value={confirmPassword}
+                  onChange={(event) => setConfirmPassword(event.target.value)}
+                  autoComplete="new-password"
+                  minLength={8}
+                />
+                <button type="submit" className="profile-primary-btn" disabled={saving}>
+                  Update Password
+                </button>
+              </form>
+            </section>
+          </div>
+        )}
       </main>
-
     </div>
   );
 }
-
-export default Profile;

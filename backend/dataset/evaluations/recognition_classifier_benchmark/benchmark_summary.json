@@ -1,0 +1,1804 @@
+{
+  "created_by": "benchmark_recognition_models.py",
+  "python_version": "3.11.5",
+  "scikit_learn_version": "1.9.1",
+  "numpy_version": "1.26.4",
+  "random_state": 2026,
+  "validation_role_seed": 2027,
+  "validation_precision_target": 0.95,
+  "minimum_validation_accepted": 20,
+  "confidence_calibration": "sigmoid fitted on validation calibration fold only",
+  "split_counts": {
+    "train": 5115,
+    "validation": 1098,
+    "test": 1099
+  },
+  "class_labels": [
+    "Alapadmam",
+    "Aralam",
+    "Ardhachandran",
+    "Ardhapathaka",
+    "Bramaram",
+    "Chandrakala",
+    "Chaturam",
+    "Hamsapaksha",
+    "Hamsasyam",
+    "Kangulam",
+    "Kapith",
+    "Katakamukha",
+    "Katrimukha",
+    "Mayura",
+    "Mrigasirsha",
+    "Mukulam",
+    "Mushti",
+    "Padmakosha",
+    "Pathaka",
+    "Samdamsha",
+    "Sarpasirsha",
+    "Shukatundam",
+    "Sikharam",
+    "Simhamukham",
+    "Suchi",
+    "Tamarachudam",
+    "Tripathaka",
+    "Trishulam"
+  ],
+  "source_image_audit": {
+    "source_images": 16120,
+    "source_folders": 30,
+    "catalogue_classes": 28,
+    "unreadable_images": 0,
+    "image_dimensions": {
+      "666x500": 16120
+    },
+    "processed_feature_rows": 11944,
+    "processed_unique_content_groups": 8941,
+    "processed_duplicate_groups": 1079,
+    "processed_duplicate_extra_rows": 3003,
+    "exact_duplicate_content_groups": 1309,
+    "exact_duplicate_extra_files": 3535,
+    "exact_duplicate_groups_crossing_existing_splits": 680,
+    "conflicting_label_content_groups": 1,
+    "near_duplicate_edges_phash_hamming_at_most_4_ssim_at_least_0_985": 2909,
+    "near_duplicate_components": 766,
+    "near_duplicate_components_crossing_existing_splits": 972,
+    "near_duplicate_components_with_conflicting_labels": 1,
+    "unprocessed_source_images": 4176,
+    "source_folder_counts": {
+      "Alapadmam(1)": 537,
+      "Aralam(1)": 615,
+      "Ardhachandran(1)": 463,
+      "Ardhapathaka(1)": 577,
+      "Bramaram(1)": 455,
+      "Chandrakala(1)": 466,
+      "Chaturam(1)": 466,
+      "Hamsapaksha(1)": 569,
+      "Hamsasyam(1)": 565,
+      "Kangulam(1)": 527,
+      "Kapith(1)": 558,
+      "Katakamukha_1": 492,
+      "Katakamukha_2": 488,
+      "Katrimukha(1)": 564,
+      "Mayura(1)": 534,
+      "Mrigasirsha(1)": 559,
+      "Mukulam(1)": 571,
+      "Mushti(1)": 490,
+      "Padmakosha(1)": 495,
+      "Pathaka(1)": 568,
+      "Sarpasirsha(1)": 563,
+      "Shanka(1)": 724,
+      "Shukatundam(1)": 559,
+      "Sikharam(1)": 530,
+      "Simhamukham(1)": 523,
+      "Suchi(1)": 485,
+      "Tamarachudam(1)": 559,
+      "Tripathaka(1)": 551,
+      "Trishulam(1)": 560,
+      "kapitha_2": 507
+    }
+  },
+  "conflicting_label_groups_excluded": 1,
+  "processed_landmarks_sha256": "32dcd24f2b553c97b606ca456dde68ef3074bbee7137648cf40b5c7153ea9b92",
+  "grouped_split_manifest": "grouped_split_manifest.csv",
+  "summary": {
+    "nearest_reference_baseline": {
+      "parameters": {
+        "method": "maximum cosine similarity per class"
+      },
+      "training_seconds": 0.0,
+      "inference": {
+        "median_batch_seconds": 0.11925789999077097,
+        "median_milliseconds_per_sample": 0.1085149226485632,
+        "repeats": 7
+      },
+      "test_metrics": {
+        "accuracy": 0.9153776160145587,
+        "macro_precision": 0.910400901353088,
+        "macro_recall": 0.9059982841014999,
+        "macro_f1": 0.9074173373287575,
+        "top3_accuracy": 0.9608735213830755
+      },
+      "threshold_metrics": {
+        "threshold": 0.99,
+        "validation_accepted_precision": null,
+        "validation_coverage": null,
+        "test_accepted_precision": 0.972885032537961,
+        "test_coverage": 0.8389444949954504,
+        "test_rejection_rate": 0.1610555050045496
+      },
+      "calibration_metrics": null,
+      "confidence_source": "raw cosine similarity (not calibrated)",
+      "pathaka_aralam": {
+        "Pathaka": {
+          "recall": 0.9047619047619048,
+          "support": 42
+        },
+        "Aralam": {
+          "recall": 0.8636363636363636,
+          "support": 44
+        },
+        "Pathaka_to_Aralam": 0,
+        "Aralam_to_Pathaka": 0
+      },
+      "lowest_recall_classes": [
+        [
+          "Ardhapathaka",
+          0.5925925925925926
+        ],
+        [
+          "Hamsapaksha",
+          0.7647058823529411
+        ],
+        [
+          "Tripathaka",
+          0.8378378378378378
+        ],
+        [
+          "Mrigasirsha",
+          0.8461538461538461
+        ],
+        [
+          "Mayura",
+          0.85
+        ]
+      ],
+      "frequent_confusions": [
+        {
+          "model": "nearest_reference_baseline",
+          "actual": "Ardhapathaka",
+          "predicted": "Tripathaka",
+          "count": 8
+        },
+        {
+          "model": "nearest_reference_baseline",
+          "actual": "Katakamukha",
+          "predicted": "Bramaram",
+          "count": 3
+        },
+        {
+          "model": "nearest_reference_baseline",
+          "actual": "Katrimukha",
+          "predicted": "Trishulam",
+          "count": 3
+        },
+        {
+          "model": "nearest_reference_baseline",
+          "actual": "Mrigasirsha",
+          "predicted": "Hamsapaksha",
+          "count": 3
+        },
+        {
+          "model": "nearest_reference_baseline",
+          "actual": "Tripathaka",
+          "predicted": "Ardhapathaka",
+          "count": 3
+        },
+        {
+          "model": "nearest_reference_baseline",
+          "actual": "Aralam",
+          "predicted": "Hamsasyam",
+          "count": 2
+        },
+        {
+          "model": "nearest_reference_baseline",
+          "actual": "Hamsasyam",
+          "predicted": "Katakamukha",
+          "count": 2
+        },
+        {
+          "model": "nearest_reference_baseline",
+          "actual": "Kapith",
+          "predicted": "Katakamukha",
+          "count": 2
+        },
+        {
+          "model": "nearest_reference_baseline",
+          "actual": "Mayura",
+          "predicted": "Kangulam",
+          "count": 2
+        },
+        {
+          "model": "nearest_reference_baseline",
+          "actual": "Mayura",
+          "predicted": "Katrimukha",
+          "count": 2
+        }
+      ]
+    },
+    "random_forest": {
+      "parameters": {
+        "n_estimators": 300,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1
+      },
+      "training_seconds": 2.3247445999877527,
+      "calibration_seconds": 0.5468510999926366,
+      "inference": {
+        "median_batch_seconds": 0.1665244000032544,
+        "median_milliseconds_per_sample": 0.15152356688194213,
+        "repeats": 7
+      },
+      "test_metrics": {
+        "accuracy": 0.910828025477707,
+        "macro_precision": 0.9138831842286417,
+        "macro_recall": 0.9000584755713293,
+        "macro_f1": 0.9045786906554973,
+        "top3_accuracy": 0.9645131938125568
+      },
+      "threshold_metrics": {
+        "threshold": 0.5441203715307943,
+        "accepted_precision": 0.9522388059701492,
+        "coverage": 0.9153005464480874,
+        "rejection_rate": 0.08469945355191255,
+        "accepted_count": 335,
+        "validation_accepted_precision": 0.9522388059701492,
+        "validation_coverage": 0.9153005464480874,
+        "test_accepted_precision": 0.9600409836065574,
+        "test_coverage": 0.8880800727934486,
+        "test_rejection_rate": 0.11191992720655142
+      },
+      "calibration_metrics": {
+        "multiclass_brier": 0.15058020932989072,
+        "log_loss": 0.46200293347345,
+        "top_label_ece_10_bins": 0.11939250516034006,
+        "top_label_accuracy": 0.9062784349408554
+      },
+      "raw_probability_metrics": {
+        "multiclass_brier": 0.1801515923566879,
+        "log_loss": 0.5286182231869813,
+        "top_label_ece_10_bins": 0.1686654534425235,
+        "top_label_accuracy": 0.910828025477707
+      },
+      "confidence_source": "validation-fitted sigmoid-calibrated class probabilities",
+      "validation_selection_metrics": {
+        "accuracy": 0.8961748633879781,
+        "macro_precision": 0.9049174798124378,
+        "macro_recall": 0.8789668153147415,
+        "macro_f1": 0.8841342390775812,
+        "top3_accuracy": 0.9672131147540983
+      },
+      "frequent_confusions": [
+        {
+          "model": "random_forest",
+          "actual": "Ardhapathaka",
+          "predicted": "Tripathaka",
+          "count": 5
+        },
+        {
+          "model": "random_forest",
+          "actual": "Aralam",
+          "predicted": "Hamsasyam",
+          "count": 4
+        },
+        {
+          "model": "random_forest",
+          "actual": "Shukatundam",
+          "predicted": "Aralam",
+          "count": 4
+        },
+        {
+          "model": "random_forest",
+          "actual": "Tripathaka",
+          "predicted": "Pathaka",
+          "count": 3
+        },
+        {
+          "model": "random_forest",
+          "actual": "Trishulam",
+          "predicted": "Hamsasyam",
+          "count": 3
+        },
+        {
+          "model": "random_forest",
+          "actual": "Bramaram",
+          "predicted": "Katakamukha",
+          "count": 2
+        },
+        {
+          "model": "random_forest",
+          "actual": "Bramaram",
+          "predicted": "Simhamukham",
+          "count": 2
+        },
+        {
+          "model": "random_forest",
+          "actual": "Kapith",
+          "predicted": "Katakamukha",
+          "count": 2
+        },
+        {
+          "model": "random_forest",
+          "actual": "Katakamukha",
+          "predicted": "Kangulam",
+          "count": 2
+        },
+        {
+          "model": "random_forest",
+          "actual": "Katrimukha",
+          "predicted": "Ardhapathaka",
+          "count": 2
+        }
+      ],
+      "lowest_recall_classes": [
+        [
+          "Ardhapathaka",
+          0.7037037037037037
+        ],
+        [
+          "Hamsapaksha",
+          0.7058823529411765
+        ],
+        [
+          "Shukatundam",
+          0.7777777777777778
+        ],
+        [
+          "Bramaram",
+          0.8148148148148148
+        ],
+        [
+          "Mukulam",
+          0.8214285714285714
+        ]
+      ],
+      "pathaka_aralam": {
+        "Pathaka": {
+          "recall": 0.9523809523809523,
+          "support": 42
+        },
+        "Aralam": {
+          "recall": 0.8409090909090909,
+          "support": 44
+        },
+        "Pathaka_to_Aralam": 0,
+        "Aralam_to_Pathaka": 0
+      }
+    },
+    "rbf_svm": {
+      "parameters": {
+        "C": 100.0,
+        "gamma": "scale"
+      },
+      "training_seconds": 0.8352743000141345,
+      "calibration_seconds": 0.4033470000140369,
+      "inference": {
+        "median_batch_seconds": 0.5089501999900676,
+        "median_milliseconds_per_sample": 0.4631030027207167,
+        "repeats": 7
+      },
+      "test_metrics": {
+        "accuracy": 0.9408553230209281,
+        "macro_precision": 0.9375554908977214,
+        "macro_recall": 0.9342009320598426,
+        "macro_f1": 0.9349078997275794,
+        "top3_accuracy": 0.9708826205641492
+      },
+      "threshold_metrics": {
+        "threshold": 0.39873462459872766,
+        "accepted_precision": 0.9523809523809523,
+        "coverage": 0.8032786885245902,
+        "rejection_rate": 0.19672131147540983,
+        "accepted_count": 294,
+        "validation_accepted_precision": 0.9523809523809523,
+        "validation_coverage": 0.8032786885245902,
+        "test_accepted_precision": 0.9321663019693655,
+        "test_coverage": 0.8316651501364877,
+        "test_rejection_rate": 0.16833484986351227
+      },
+      "calibration_metrics": {
+        "multiclass_brier": 0.3997058392014924,
+        "log_loss": 0.9622170293148468,
+        "top_label_ece_10_bins": 0.40565250215465143,
+        "top_label_accuracy": 0.902638762511374
+      },
+      "raw_probability_metrics": null,
+      "confidence_source": "validation-fitted sigmoid-calibrated class probabilities",
+      "validation_selection_metrics": {
+        "accuracy": 0.9398907103825137,
+        "macro_precision": 0.9379600411420899,
+        "macro_recall": 0.9388623729061517,
+        "macro_f1": 0.9348472746647902,
+        "top3_accuracy": 0.9836065573770492
+      },
+      "frequent_confusions": [
+        {
+          "model": "rbf_svm",
+          "actual": "Ardhapathaka",
+          "predicted": "Tripathaka",
+          "count": 4
+        },
+        {
+          "model": "rbf_svm",
+          "actual": "Kapith",
+          "predicted": "Katakamukha",
+          "count": 3
+        },
+        {
+          "model": "rbf_svm",
+          "actual": "Mayura",
+          "predicted": "Ardhapathaka",
+          "count": 3
+        },
+        {
+          "model": "rbf_svm",
+          "actual": "Padmakosha",
+          "predicted": "Alapadmam",
+          "count": 3
+        },
+        {
+          "model": "rbf_svm",
+          "actual": "Shukatundam",
+          "predicted": "Aralam",
+          "count": 2
+        },
+        {
+          "model": "rbf_svm",
+          "actual": "Alapadmam",
+          "predicted": "Padmakosha",
+          "count": 1
+        },
+        {
+          "model": "rbf_svm",
+          "actual": "Aralam",
+          "predicted": "Hamsasyam",
+          "count": 1
+        },
+        {
+          "model": "rbf_svm",
+          "actual": "Aralam",
+          "predicted": "Katakamukha",
+          "count": 1
+        },
+        {
+          "model": "rbf_svm",
+          "actual": "Aralam",
+          "predicted": "Shukatundam",
+          "count": 1
+        },
+        {
+          "model": "rbf_svm",
+          "actual": "Aralam",
+          "predicted": "Trishulam",
+          "count": 1
+        }
+      ],
+      "lowest_recall_classes": [
+        [
+          "Hamsapaksha",
+          0.7647058823529411
+        ],
+        [
+          "Ardhapathaka",
+          0.7777777777777778
+        ],
+        [
+          "Mukulam",
+          0.8571428571428571
+        ],
+        [
+          "Shukatundam",
+          0.8611111111111112
+        ],
+        [
+          "Padmakosha",
+          0.8709677419354839
+        ]
+      ],
+      "pathaka_aralam": {
+        "Pathaka": {
+          "recall": 0.9047619047619048,
+          "support": 42
+        },
+        "Aralam": {
+          "recall": 0.9090909090909091,
+          "support": 44
+        },
+        "Pathaka_to_Aralam": 0,
+        "Aralam_to_Pathaka": 0
+      }
+    },
+    "mlp": {
+      "parameters": {
+        "hidden_layer_sizes": [
+          128,
+          64,
+          32
+        ],
+        "alpha": 0.001
+      },
+      "training_seconds": 28.82486540003447,
+      "calibration_seconds": 0.126744500012137,
+      "inference": {
+        "median_batch_seconds": 0.01430339994840324,
+        "median_milliseconds_per_sample": 0.013014922610012046,
+        "repeats": 7
+      },
+      "test_metrics": {
+        "accuracy": 0.9226569608735213,
+        "macro_precision": 0.9168629066298768,
+        "macro_recall": 0.9169317496416564,
+        "macro_f1": 0.9160631146752138,
+        "top3_accuracy": 0.9708826205641492
+      },
+      "threshold_metrics": {
+        "threshold": 0.7939462388213111,
+        "accepted_precision": 0.9512893982808023,
+        "coverage": 0.953551912568306,
+        "rejection_rate": 0.04644808743169404,
+        "accepted_count": 349,
+        "validation_accepted_precision": 0.9512893982808023,
+        "validation_coverage": 0.953551912568306,
+        "test_accepted_precision": 0.9494163424124513,
+        "test_coverage": 0.935395814376706,
+        "test_rejection_rate": 0.0646041856232939
+      },
+      "calibration_metrics": {
+        "multiclass_brier": 0.14198838136838549,
+        "log_loss": 0.466224566410256,
+        "top_label_ece_10_bins": 0.08219966507117041,
+        "top_label_accuracy": 0.9171974522292994
+      },
+      "raw_probability_metrics": {
+        "multiclass_brier": 0.12671319345786367,
+        "log_loss": 0.481903287673315,
+        "top_label_ece_10_bins": 0.03253413082811696,
+        "top_label_accuracy": 0.9226569608735213
+      },
+      "confidence_source": "validation-fitted sigmoid-calibrated class probabilities",
+      "validation_selection_metrics": {
+        "accuracy": 0.9316939890710383,
+        "macro_precision": 0.9294673580387868,
+        "macro_recall": 0.92841285059027,
+        "macro_f1": 0.9258078127402178,
+        "top3_accuracy": 0.9754098360655737
+      },
+      "frequent_confusions": [
+        {
+          "model": "mlp",
+          "actual": "Hamsasyam",
+          "predicted": "Trishulam",
+          "count": 4
+        },
+        {
+          "model": "mlp",
+          "actual": "Ardhapathaka",
+          "predicted": "Tripathaka",
+          "count": 3
+        },
+        {
+          "model": "mlp",
+          "actual": "Padmakosha",
+          "predicted": "Alapadmam",
+          "count": 3
+        },
+        {
+          "model": "mlp",
+          "actual": "Kapith",
+          "predicted": "Katakamukha",
+          "count": 2
+        },
+        {
+          "model": "mlp",
+          "actual": "Kapith",
+          "predicted": "Tamarachudam",
+          "count": 2
+        },
+        {
+          "model": "mlp",
+          "actual": "Katakamukha",
+          "predicted": "Bramaram",
+          "count": 2
+        },
+        {
+          "model": "mlp",
+          "actual": "Katakamukha",
+          "predicted": "Hamsasyam",
+          "count": 2
+        },
+        {
+          "model": "mlp",
+          "actual": "Katakamukha",
+          "predicted": "Kapith",
+          "count": 2
+        },
+        {
+          "model": "mlp",
+          "actual": "Pathaka",
+          "predicted": "Sarpasirsha",
+          "count": 2
+        },
+        {
+          "model": "mlp",
+          "actual": "Shukatundam",
+          "predicted": "Ardhachandran",
+          "count": 2
+        }
+      ],
+      "lowest_recall_classes": [
+        [
+          "Hamsapaksha",
+          0.7647058823529411
+        ],
+        [
+          "Shukatundam",
+          0.7777777777777778
+        ],
+        [
+          "Simhamukham",
+          0.813953488372093
+        ],
+        [
+          "Ardhapathaka",
+          0.8148148148148148
+        ],
+        [
+          "Hamsasyam",
+          0.8478260869565217
+        ]
+      ],
+      "pathaka_aralam": {
+        "Pathaka": {
+          "recall": 0.8809523809523809,
+          "support": 42
+        },
+        "Aralam": {
+          "recall": 0.9090909090909091,
+          "support": 44
+        },
+        "Pathaka_to_Aralam": 1,
+        "Aralam_to_Pathaka": 0
+      }
+    }
+  },
+  "per_class": {
+    "nearest_reference_baseline": {
+      "Alapadmam": {
+        "precision": 0.9583333333333334,
+        "recall": 0.92,
+        "f1": 0.9387755102040817,
+        "support": 25,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.72,
+        "accepted_f1": 0.8372093023255814,
+        "rejection_rate": 0.0002547770700636943
+      },
+      "Aralam": {
+        "precision": 0.8837209302325582,
+        "recall": 0.8636363636363636,
+        "f1": 0.8735632183908046,
+        "support": 44,
+        "accepted_precision": 0.9473684210526315,
+        "accepted_recall": 0.8181818181818182,
+        "accepted_f1": 0.8780487804878049,
+        "rejection_rate": 0.0001447596988998263
+      },
+      "Ardhachandran": {
+        "precision": 0.9487179487179487,
+        "recall": 1.0,
+        "f1": 0.9736842105263158,
+        "support": 37,
+        "accepted_precision": 1.0,
+        "accepted_recall": 1.0,
+        "accepted_f1": 1.0,
+        "rejection_rate": 0.0
+      },
+      "Ardhapathaka": {
+        "precision": 0.6666666666666666,
+        "recall": 0.5925925925925926,
+        "f1": 0.6274509803921569,
+        "support": 27,
+        "accepted_precision": 0.7272727272727273,
+        "accepted_recall": 0.5925925925925926,
+        "accepted_f1": 0.6530612244897959,
+        "rejection_rate": 0.00010110201193003741
+      },
+      "Bramaram": {
+        "precision": 0.8387096774193549,
+        "recall": 0.9629629629629629,
+        "f1": 0.896551724137931,
+        "support": 27,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.7037037037037037,
+        "accepted_f1": 0.8260869565217391,
+        "rejection_rate": 0.0002696053651467664
+      },
+      "Chandrakala": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 39,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.9230769230769231,
+        "accepted_f1": 0.96,
+        "rejection_rate": 6.999370056694898e-05
+      },
+      "Chaturam": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 30,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.8666666666666667,
+        "accepted_f1": 0.9285714285714286,
+        "rejection_rate": 0.0001213224143160449
+      },
+      "Hamsapaksha": {
+        "precision": 0.7647058823529411,
+        "recall": 0.7647058823529411,
+        "f1": 0.7647058823529411,
+        "support": 17,
+        "accepted_precision": 0.8333333333333334,
+        "accepted_recall": 0.5882352941176471,
+        "accepted_f1": 0.6896551724137931,
+        "rejection_rate": 0.0003746721618583739
+      },
+      "Hamsasyam": {
+        "precision": 0.9318181818181818,
+        "recall": 0.8913043478260869,
+        "f1": 0.9111111111111111,
+        "support": 46,
+        "accepted_precision": 0.9714285714285714,
+        "accepted_recall": 0.7391304347826086,
+        "accepted_f1": 0.8395061728395061,
+        "rejection_rate": 0.00023736994105313133
+      },
+      "Kangulam": {
+        "precision": 0.8947368421052632,
+        "recall": 0.9444444444444444,
+        "f1": 0.918918918918919,
+        "support": 36,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.8888888888888888,
+        "accepted_f1": 0.9411764705882353,
+        "rejection_rate": 0.00010110201193003741
+      },
+      "Kapith": {
+        "precision": 0.95,
+        "recall": 0.926829268292683,
+        "f1": 0.9382716049382716,
+        "support": 41,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.7804878048780488,
+        "accepted_f1": 0.8767123287671232,
+        "rejection_rate": 0.0001553518719900575
+      },
+      "Katakamukha": {
+        "precision": 0.8865979381443299,
+        "recall": 0.9247311827956989,
+        "f1": 0.9052631578947369,
+        "support": 93,
+        "accepted_precision": 0.972972972972973,
+        "accepted_recall": 0.7741935483870968,
+        "accepted_f1": 0.8622754491017964,
+        "rejection_rate": 0.0002054653790836244
+      },
+      "Katrimukha": {
+        "precision": 0.8809523809523809,
+        "recall": 0.8809523809523809,
+        "f1": 0.8809523809523809,
+        "support": 42,
+        "accepted_precision": 0.9629629629629629,
+        "accepted_recall": 0.6190476190476191,
+        "accepted_f1": 0.7536231884057971,
+        "rejection_rate": 0.0003249707526322631
+      },
+      "Mayura": {
+        "precision": 0.918918918918919,
+        "recall": 0.85,
+        "f1": 0.8831168831168831,
+        "support": 40,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.825,
+        "accepted_f1": 0.9041095890410958,
+        "rejection_rate": 0.00015923566878980894
+      },
+      "Mrigasirsha": {
+        "precision": 0.9166666666666666,
+        "recall": 0.8461538461538461,
+        "f1": 0.88,
+        "support": 26,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.6923076923076923,
+        "accepted_f1": 0.8181818181818182,
+        "rejection_rate": 0.00020998110170084694
+      },
+      "Mukulam": {
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1": 0.9230769230769231,
+        "support": 28,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.7857142857142857,
+        "accepted_f1": 0.88,
+        "rejection_rate": 0.00019498245157935788
+      },
+      "Mushti": {
+        "precision": 1.0,
+        "recall": 0.96875,
+        "f1": 0.9841269841269841,
+        "support": 32,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.78125,
+        "accepted_f1": 0.8771929824561403,
+        "rejection_rate": 0.00019904458598726116
+      },
+      "Padmakosha": {
+        "precision": 0.875,
+        "recall": 0.9032258064516129,
+        "f1": 0.8888888888888888,
+        "support": 31,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.7419354838709677,
+        "accepted_f1": 0.8518518518518519,
+        "rejection_rate": 0.00023481757609557076
+      },
+      "Pathaka": {
+        "precision": 0.95,
+        "recall": 0.9047619047619048,
+        "f1": 0.926829268292683,
+        "support": 42,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.8809523809523809,
+        "accepted_f1": 0.9367088607594937,
+        "rejection_rate": 6.499415052645263e-05
+      },
+      "Samdamsha": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 87,
+        "accepted_precision": 1.0,
+        "accepted_recall": 1.0,
+        "accepted_f1": 1.0,
+        "rejection_rate": 0.0
+      },
+      "Sarpasirsha": {
+        "precision": 0.9428571428571428,
+        "recall": 0.9705882352941176,
+        "f1": 0.9565217391304348,
+        "support": 34,
+        "accepted_precision": 0.9393939393939394,
+        "accepted_recall": 0.9117647058823529,
+        "accepted_f1": 0.9253731343283582,
+        "rejection_rate": 5.352459455119628e-05
+      },
+      "Shukatundam": {
+        "precision": 0.8857142857142857,
+        "recall": 0.8611111111111112,
+        "f1": 0.8732394366197183,
+        "support": 36,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.8611111111111112,
+        "accepted_f1": 0.9253731343283582,
+        "rejection_rate": 0.00010110201193003741
+      },
+      "Sikharam": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 39,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.9487179487179487,
+        "accepted_f1": 0.9736842105263158,
+        "rejection_rate": 4.666246704463265e-05
+      },
+      "Simhamukham": {
+        "precision": 0.8636363636363636,
+        "recall": 0.8837209302325582,
+        "f1": 0.8735632183908046,
+        "support": 43,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.7441860465116279,
+        "accepted_f1": 0.8533333333333334,
+        "rejection_rate": 0.00021160886217914805
+      },
+      "Suchi": {
+        "precision": 0.9459459459459459,
+        "recall": 0.9722222222222222,
+        "f1": 0.958904109589041,
+        "support": 36,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.8611111111111112,
+        "accepted_f1": 0.9253731343283582,
+        "rejection_rate": 0.00010110201193003741
+      },
+      "Tamarachudam": {
+        "precision": 0.9714285714285714,
+        "recall": 0.9444444444444444,
+        "f1": 0.9577464788732394,
+        "support": 36,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.7777777777777778,
+        "accepted_f1": 0.875,
+        "rejection_rate": 0.00020220402386007482
+      },
+      "Tripathaka": {
+        "precision": 0.7560975609756098,
+        "recall": 0.8378378378378378,
+        "f1": 0.7948717948717948,
+        "support": 37,
+        "accepted_precision": 0.775,
+        "accepted_recall": 0.8378378378378378,
+        "accepted_f1": 0.8051948051948052,
+        "rejection_rate": 4.918476256055874e-05
+      },
+      "Trishulam": {
+        "precision": 0.86,
+        "recall": 0.8958333333333334,
+        "f1": 0.8775510204081632,
+        "support": 48,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.7708333333333334,
+        "accepted_f1": 0.8705882352941177,
+        "rejection_rate": 0.00018956627236882013
+      }
+    },
+    "random_forest": {
+      "Alapadmam": {
+        "precision": 0.92,
+        "recall": 0.92,
+        "f1": 0.92,
+        "support": 25,
+        "accepted_precision": 0.9523809523809523,
+        "accepted_recall": 0.8,
+        "accepted_f1": 0.8695652173913043,
+        "rejection_rate": 0.16
+      },
+      "Aralam": {
+        "precision": 0.9024390243902439,
+        "recall": 0.8409090909090909,
+        "f1": 0.8705882352941177,
+        "support": 44,
+        "accepted_precision": 0.9210526315789473,
+        "accepted_recall": 0.7954545454545454,
+        "accepted_f1": 0.8536585365853658,
+        "rejection_rate": 0.13636363636363635
+      },
+      "Ardhachandran": {
+        "precision": 0.925,
+        "recall": 1.0,
+        "f1": 0.961038961038961,
+        "support": 37,
+        "accepted_precision": 1.0,
+        "accepted_recall": 1.0,
+        "accepted_f1": 1.0,
+        "rejection_rate": 0.0
+      },
+      "Ardhapathaka": {
+        "precision": 0.8636363636363636,
+        "recall": 0.7037037037037037,
+        "f1": 0.7755102040816326,
+        "support": 27,
+        "accepted_precision": 0.9333333333333333,
+        "accepted_recall": 0.5185185185185185,
+        "accepted_f1": 0.6666666666666666,
+        "rejection_rate": 0.2222222222222222
+      },
+      "Bramaram": {
+        "precision": 0.88,
+        "recall": 0.8148148148148148,
+        "f1": 0.8461538461538461,
+        "support": 27,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.5555555555555556,
+        "accepted_f1": 0.7142857142857143,
+        "rejection_rate": 0.3333333333333333
+      },
+      "Chandrakala": {
+        "precision": 0.9512195121951219,
+        "recall": 1.0,
+        "f1": 0.975,
+        "support": 39,
+        "accepted_precision": 1.0,
+        "accepted_recall": 1.0,
+        "accepted_f1": 1.0,
+        "rejection_rate": 0.0
+      },
+      "Chaturam": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 30,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.9666666666666667,
+        "accepted_f1": 0.9830508474576272,
+        "rejection_rate": 0.03333333333333333
+      },
+      "Hamsapaksha": {
+        "precision": 0.9230769230769231,
+        "recall": 0.7058823529411765,
+        "f1": 0.8,
+        "support": 17,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.5882352941176471,
+        "accepted_f1": 0.7407407407407407,
+        "rejection_rate": 0.4117647058823529
+      },
+      "Hamsasyam": {
+        "precision": 0.7843137254901961,
+        "recall": 0.8695652173913043,
+        "f1": 0.8247422680412371,
+        "support": 46,
+        "accepted_precision": 0.9230769230769231,
+        "accepted_recall": 0.782608695652174,
+        "accepted_f1": 0.8470588235294118,
+        "rejection_rate": 0.17391304347826086
+      },
+      "Kangulam": {
+        "precision": 0.813953488372093,
+        "recall": 0.9722222222222222,
+        "f1": 0.8860759493670886,
+        "support": 36,
+        "accepted_precision": 0.9166666666666666,
+        "accepted_recall": 0.9166666666666666,
+        "accepted_f1": 0.9166666666666666,
+        "rejection_rate": 0.08333333333333333
+      },
+      "Kapith": {
+        "precision": 0.9487179487179487,
+        "recall": 0.9024390243902439,
+        "f1": 0.925,
+        "support": 41,
+        "accepted_precision": 0.9714285714285714,
+        "accepted_recall": 0.8292682926829268,
+        "accepted_f1": 0.8947368421052632,
+        "rejection_rate": 0.0975609756097561
+      },
+      "Katakamukha": {
+        "precision": 0.8969072164948454,
+        "recall": 0.9354838709677419,
+        "f1": 0.9157894736842105,
+        "support": 93,
+        "accepted_precision": 0.9555555555555556,
+        "accepted_recall": 0.9247311827956989,
+        "accepted_f1": 0.9398907103825137,
+        "rejection_rate": 0.06451612903225806
+      },
+      "Katrimukha": {
+        "precision": 0.875,
+        "recall": 0.8333333333333334,
+        "f1": 0.8536585365853658,
+        "support": 42,
+        "accepted_precision": 0.9428571428571428,
+        "accepted_recall": 0.7857142857142857,
+        "accepted_f1": 0.8571428571428571,
+        "rejection_rate": 0.16666666666666666
+      },
+      "Mayura": {
+        "precision": 0.9230769230769231,
+        "recall": 0.9,
+        "f1": 0.9113924050632911,
+        "support": 40,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.775,
+        "accepted_f1": 0.8732394366197183,
+        "rejection_rate": 0.175
+      },
+      "Mrigasirsha": {
+        "precision": 0.9259259259259259,
+        "recall": 0.9615384615384616,
+        "f1": 0.9433962264150944,
+        "support": 26,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.8076923076923077,
+        "accepted_f1": 0.8936170212765957,
+        "rejection_rate": 0.15384615384615385
+      },
+      "Mukulam": {
+        "precision": 0.9583333333333334,
+        "recall": 0.8214285714285714,
+        "f1": 0.8846153846153846,
+        "support": 28,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.7857142857142857,
+        "accepted_f1": 0.88,
+        "rejection_rate": 0.21428571428571427
+      },
+      "Mushti": {
+        "precision": 0.9666666666666667,
+        "recall": 0.90625,
+        "f1": 0.9354838709677419,
+        "support": 32,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.90625,
+        "accepted_f1": 0.9508196721311475,
+        "rejection_rate": 0.09375
+      },
+      "Padmakosha": {
+        "precision": 0.9,
+        "recall": 0.8709677419354839,
+        "f1": 0.8852459016393442,
+        "support": 31,
+        "accepted_precision": 0.9565217391304348,
+        "accepted_recall": 0.7096774193548387,
+        "accepted_f1": 0.8148148148148148,
+        "rejection_rate": 0.22580645161290322
+      },
+      "Pathaka": {
+        "precision": 0.9090909090909091,
+        "recall": 0.9523809523809523,
+        "f1": 0.9302325581395349,
+        "support": 42,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.8333333333333334,
+        "accepted_f1": 0.9090909090909091,
+        "rejection_rate": 0.11904761904761904
+      },
+      "Samdamsha": {
+        "precision": 0.9775280898876404,
+        "recall": 1.0,
+        "f1": 0.9886363636363636,
+        "support": 87,
+        "accepted_precision": 1.0,
+        "accepted_recall": 1.0,
+        "accepted_f1": 1.0,
+        "rejection_rate": 0.0
+      },
+      "Sarpasirsha": {
+        "precision": 1.0,
+        "recall": 0.9705882352941176,
+        "f1": 0.9850746268656716,
+        "support": 34,
+        "accepted_precision": 0.9714285714285714,
+        "accepted_recall": 1.0,
+        "accepted_f1": 0.9855072463768116,
+        "rejection_rate": 0.0
+      },
+      "Shukatundam": {
+        "precision": 1.0,
+        "recall": 0.7777777777777778,
+        "f1": 0.875,
+        "support": 36,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.6944444444444444,
+        "accepted_f1": 0.819672131147541,
+        "rejection_rate": 0.16666666666666666
+      },
+      "Sikharam": {
+        "precision": 0.8863636363636364,
+        "recall": 1.0,
+        "f1": 0.9397590361445783,
+        "support": 39,
+        "accepted_precision": 0.9512195121951219,
+        "accepted_recall": 1.0,
+        "accepted_f1": 0.975,
+        "rejection_rate": 0.0
+      },
+      "Simhamukham": {
+        "precision": 0.8780487804878049,
+        "recall": 0.8372093023255814,
+        "f1": 0.8571428571428571,
+        "support": 43,
+        "accepted_precision": 0.85,
+        "accepted_recall": 0.7906976744186046,
+        "accepted_f1": 0.8192771084337349,
+        "rejection_rate": 0.16279069767441862
+      },
+      "Suchi": {
+        "precision": 0.9,
+        "recall": 1.0,
+        "f1": 0.9473684210526315,
+        "support": 36,
+        "accepted_precision": 0.9705882352941176,
+        "accepted_recall": 0.9166666666666666,
+        "accepted_f1": 0.9428571428571428,
+        "rejection_rate": 0.08333333333333333
+      },
+      "Tamarachudam": {
+        "precision": 0.9714285714285714,
+        "recall": 0.9444444444444444,
+        "f1": 0.9577464788732394,
+        "support": 36,
+        "accepted_precision": 0.96875,
+        "accepted_recall": 0.8611111111111112,
+        "accepted_f1": 0.9117647058823529,
+        "rejection_rate": 0.08333333333333333
+      },
+      "Tripathaka": {
+        "precision": 0.8648648648648649,
+        "recall": 0.8648648648648649,
+        "f1": 0.8648648648648649,
+        "support": 37,
+        "accepted_precision": 0.8378378378378378,
+        "accepted_recall": 0.8378378378378378,
+        "accepted_f1": 0.8378378378378378,
+        "rejection_rate": 0.13513513513513514
+      },
+      "Trishulam": {
+        "precision": 0.8431372549019608,
+        "recall": 0.8958333333333334,
+        "f1": 0.8686868686868687,
+        "support": 48,
+        "accepted_precision": 0.9333333333333333,
+        "accepted_recall": 0.875,
+        "accepted_f1": 0.9032258064516129,
+        "rejection_rate": 0.125
+      }
+    },
+    "rbf_svm": {
+      "Alapadmam": {
+        "precision": 0.8275862068965517,
+        "recall": 0.96,
+        "f1": 0.8888888888888888,
+        "support": 25,
+        "accepted_precision": 0.8,
+        "accepted_recall": 0.16,
+        "accepted_f1": 0.26666666666666666,
+        "rejection_rate": 0.6
+      },
+      "Aralam": {
+        "precision": 0.9302325581395349,
+        "recall": 0.9090909090909091,
+        "f1": 0.9195402298850575,
+        "support": 44,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.9090909090909091,
+        "accepted_f1": 0.9523809523809523,
+        "rejection_rate": 0.0
+      },
+      "Ardhachandran": {
+        "precision": 0.9487179487179487,
+        "recall": 1.0,
+        "f1": 0.9736842105263158,
+        "support": 37,
+        "accepted_precision": 0.9166666666666666,
+        "accepted_recall": 0.2972972972972973,
+        "accepted_f1": 0.4489795918367347,
+        "rejection_rate": 0.7027027027027027
+      },
+      "Ardhapathaka": {
+        "precision": 0.84,
+        "recall": 0.7777777777777778,
+        "f1": 0.8076923076923077,
+        "support": 27,
+        "accepted_precision": 0.9130434782608695,
+        "accepted_recall": 0.7777777777777778,
+        "accepted_f1": 0.84,
+        "rejection_rate": 0.037037037037037035
+      },
+      "Bramaram": {
+        "precision": 0.9642857142857143,
+        "recall": 1.0,
+        "f1": 0.9818181818181818,
+        "support": 27,
+        "accepted_precision": 0.75,
+        "accepted_recall": 0.1111111111111111,
+        "accepted_f1": 0.1935483870967742,
+        "rejection_rate": 0.7777777777777778
+      },
+      "Chandrakala": {
+        "precision": 0.975,
+        "recall": 1.0,
+        "f1": 0.9873417721518988,
+        "support": 39,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.5384615384615384,
+        "accepted_f1": 0.7,
+        "rejection_rate": 0.46153846153846156
+      },
+      "Chaturam": {
+        "precision": 0.967741935483871,
+        "recall": 1.0,
+        "f1": 0.9836065573770492,
+        "support": 30,
+        "accepted_precision": 0.9666666666666667,
+        "accepted_recall": 0.9666666666666667,
+        "accepted_f1": 0.9666666666666667,
+        "rejection_rate": 0.03333333333333333
+      },
+      "Hamsapaksha": {
+        "precision": 0.8125,
+        "recall": 0.7647058823529411,
+        "f1": 0.7878787878787878,
+        "support": 17,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.058823529411764705,
+        "accepted_f1": 0.1111111111111111,
+        "rejection_rate": 0.6470588235294118
+      },
+      "Hamsasyam": {
+        "precision": 0.8936170212765957,
+        "recall": 0.9130434782608695,
+        "f1": 0.9032258064516129,
+        "support": 46,
+        "accepted_precision": 0.851063829787234,
+        "accepted_recall": 0.8695652173913043,
+        "accepted_f1": 0.8602150537634409,
+        "rejection_rate": 0.06521739130434782
+      },
+      "Kangulam": {
+        "precision": 0.972972972972973,
+        "recall": 1.0,
+        "f1": 0.9863013698630136,
+        "support": 36,
+        "accepted_precision": 0.8181818181818182,
+        "accepted_recall": 1.0,
+        "accepted_f1": 0.9,
+        "rejection_rate": 0.0
+      },
+      "Kapith": {
+        "precision": 0.9487179487179487,
+        "recall": 0.9024390243902439,
+        "f1": 0.925,
+        "support": 41,
+        "accepted_precision": 0.9310344827586207,
+        "accepted_recall": 0.6585365853658537,
+        "accepted_f1": 0.7714285714285715,
+        "rejection_rate": 0.2682926829268293
+      },
+      "Katakamukha": {
+        "precision": 0.9166666666666666,
+        "recall": 0.946236559139785,
+        "f1": 0.9312169312169312,
+        "support": 93,
+        "accepted_precision": 0.9263157894736842,
+        "accepted_recall": 0.946236559139785,
+        "accepted_f1": 0.9361702127659575,
+        "rejection_rate": 0.010752688172043012
+      },
+      "Katrimukha": {
+        "precision": 0.9285714285714286,
+        "recall": 0.9285714285714286,
+        "f1": 0.9285714285714286,
+        "support": 42,
+        "accepted_precision": 0.9512195121951219,
+        "accepted_recall": 0.9285714285714286,
+        "accepted_f1": 0.9397590361445783,
+        "rejection_rate": 0.023809523809523808
+      },
+      "Mayura": {
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333333333333333,
+        "support": 40,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.875,
+        "accepted_f1": 0.9333333333333333,
+        "rejection_rate": 0.025
+      },
+      "Mrigasirsha": {
+        "precision": 0.9259259259259259,
+        "recall": 0.9615384615384616,
+        "f1": 0.9433962264150944,
+        "support": 26,
+        "accepted_precision": 0.8928571428571429,
+        "accepted_recall": 0.9615384615384616,
+        "accepted_f1": 0.9259259259259259,
+        "rejection_rate": 0.038461538461538464
+      },
+      "Mukulam": {
+        "precision": 0.96,
+        "recall": 0.8571428571428571,
+        "f1": 0.9056603773584906,
+        "support": 28,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.39285714285714285,
+        "accepted_f1": 0.5641025641025641,
+        "rejection_rate": 0.39285714285714285
+      },
+      "Mushti": {
+        "precision": 1.0,
+        "recall": 0.96875,
+        "f1": 0.9841269841269841,
+        "support": 32,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.84375,
+        "accepted_f1": 0.9152542372881356,
+        "rejection_rate": 0.15625
+      },
+      "Padmakosha": {
+        "precision": 0.9642857142857143,
+        "recall": 0.8709677419354839,
+        "f1": 0.9152542372881356,
+        "support": 31,
+        "accepted_precision": 0.9545454545454546,
+        "accepted_recall": 0.6774193548387096,
+        "accepted_f1": 0.7924528301886793,
+        "rejection_rate": 0.25806451612903225
+      },
+      "Pathaka": {
+        "precision": 0.9743589743589743,
+        "recall": 0.9047619047619048,
+        "f1": 0.9382716049382716,
+        "support": 42,
+        "accepted_precision": 0.9736842105263158,
+        "accepted_recall": 0.8809523809523809,
+        "accepted_f1": 0.925,
+        "rejection_rate": 0.0
+      },
+      "Samdamsha": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 87,
+        "accepted_precision": 0.9456521739130435,
+        "accepted_recall": 1.0,
+        "accepted_f1": 0.9720670391061452,
+        "rejection_rate": 0.0
+      },
+      "Sarpasirsha": {
+        "precision": 0.9705882352941176,
+        "recall": 0.9705882352941176,
+        "f1": 0.9705882352941176,
+        "support": 34,
+        "accepted_precision": 0.96875,
+        "accepted_recall": 0.9117647058823529,
+        "accepted_f1": 0.9393939393939394,
+        "rejection_rate": 0.058823529411764705
+      },
+      "Shukatundam": {
+        "precision": 0.96875,
+        "recall": 0.8611111111111112,
+        "f1": 0.9117647058823529,
+        "support": 36,
+        "accepted_precision": 0.96875,
+        "accepted_recall": 0.8611111111111112,
+        "accepted_f1": 0.9117647058823529,
+        "rejection_rate": 0.05555555555555555
+      },
+      "Sikharam": {
+        "precision": 0.975,
+        "recall": 1.0,
+        "f1": 0.9873417721518988,
+        "support": 39,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.1282051282051282,
+        "accepted_f1": 0.22727272727272727,
+        "rejection_rate": 0.8717948717948718
+      },
+      "Simhamukham": {
+        "precision": 0.9090909090909091,
+        "recall": 0.9302325581395349,
+        "f1": 0.9195402298850575,
+        "support": 43,
+        "accepted_precision": 0.9090909090909091,
+        "accepted_recall": 0.9302325581395349,
+        "accepted_f1": 0.9195402298850575,
+        "rejection_rate": 0.023255813953488372
+      },
+      "Suchi": {
+        "precision": 0.9473684210526315,
+        "recall": 1.0,
+        "f1": 0.972972972972973,
+        "support": 36,
+        "accepted_precision": 0.9354838709677419,
+        "accepted_recall": 0.8055555555555556,
+        "accepted_f1": 0.8656716417910447,
+        "rejection_rate": 0.19444444444444445
+      },
+      "Tamarachudam": {
+        "precision": 0.9722222222222222,
+        "recall": 0.9722222222222222,
+        "f1": 0.9722222222222222,
+        "support": 36,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.9444444444444444,
+        "accepted_f1": 0.9714285714285714,
+        "rejection_rate": 0.05555555555555555
+      },
+      "Tripathaka": {
+        "precision": 0.875,
+        "recall": 0.9459459459459459,
+        "f1": 0.9090909090909091,
+        "support": 37,
+        "accepted_precision": 0.8717948717948718,
+        "accepted_recall": 0.918918918918919,
+        "accepted_f1": 0.8947368421052632,
+        "rejection_rate": 0.0
+      },
+      "Trishulam": {
+        "precision": 0.8823529411764706,
+        "recall": 0.9375,
+        "f1": 0.9090909090909091,
+        "support": 48,
+        "accepted_precision": 0.8653846153846154,
+        "accepted_recall": 0.9375,
+        "accepted_f1": 0.9,
+        "rejection_rate": 0.041666666666666664
+      }
+    },
+    "mlp": {
+      "Alapadmam": {
+        "precision": 0.8148148148148148,
+        "recall": 0.88,
+        "f1": 0.8461538461538461,
+        "support": 25,
+        "accepted_precision": 0.9523809523809523,
+        "accepted_recall": 0.8,
+        "accepted_f1": 0.8695652173913043,
+        "rejection_rate": 0.08
+      },
+      "Aralam": {
+        "precision": 0.9090909090909091,
+        "recall": 0.9090909090909091,
+        "f1": 0.9090909090909091,
+        "support": 44,
+        "accepted_precision": 0.9024390243902439,
+        "accepted_recall": 0.8409090909090909,
+        "accepted_f1": 0.8705882352941177,
+        "rejection_rate": 0.09090909090909091
+      },
+      "Ardhachandran": {
+        "precision": 0.9024390243902439,
+        "recall": 1.0,
+        "f1": 0.9487179487179487,
+        "support": 37,
+        "accepted_precision": 0.9736842105263158,
+        "accepted_recall": 1.0,
+        "accepted_f1": 0.9866666666666667,
+        "rejection_rate": 0.0
+      },
+      "Ardhapathaka": {
+        "precision": 0.8148148148148148,
+        "recall": 0.8148148148148148,
+        "f1": 0.8148148148148148,
+        "support": 27,
+        "accepted_precision": 0.7916666666666666,
+        "accepted_recall": 0.7037037037037037,
+        "accepted_f1": 0.7450980392156863,
+        "rejection_rate": 0.14814814814814814
+      },
+      "Bramaram": {
+        "precision": 0.8275862068965517,
+        "recall": 0.8888888888888888,
+        "f1": 0.8571428571428571,
+        "support": 27,
+        "accepted_precision": 0.9565217391304348,
+        "accepted_recall": 0.8148148148148148,
+        "accepted_f1": 0.88,
+        "rejection_rate": 0.1111111111111111
+      },
+      "Chandrakala": {
+        "precision": 0.975,
+        "recall": 1.0,
+        "f1": 0.9873417721518988,
+        "support": 39,
+        "accepted_precision": 0.975,
+        "accepted_recall": 1.0,
+        "accepted_f1": 0.9873417721518988,
+        "rejection_rate": 0.0
+      },
+      "Chaturam": {
+        "precision": 1.0,
+        "recall": 0.9666666666666667,
+        "f1": 0.9830508474576272,
+        "support": 30,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.9666666666666667,
+        "accepted_f1": 0.9830508474576272,
+        "rejection_rate": 0.03333333333333333
+      },
+      "Hamsapaksha": {
+        "precision": 0.8125,
+        "recall": 0.7647058823529411,
+        "f1": 0.7878787878787878,
+        "support": 17,
+        "accepted_precision": 0.9090909090909091,
+        "accepted_recall": 0.5882352941176471,
+        "accepted_f1": 0.7142857142857143,
+        "rejection_rate": 0.29411764705882354
+      },
+      "Hamsasyam": {
+        "precision": 0.8666666666666667,
+        "recall": 0.8478260869565217,
+        "f1": 0.8571428571428571,
+        "support": 46,
+        "accepted_precision": 0.926829268292683,
+        "accepted_recall": 0.8260869565217391,
+        "accepted_f1": 0.8735632183908046,
+        "rejection_rate": 0.043478260869565216
+      },
+      "Kangulam": {
+        "precision": 0.9210526315789473,
+        "recall": 0.9722222222222222,
+        "f1": 0.9459459459459459,
+        "support": 36,
+        "accepted_precision": 0.9210526315789473,
+        "accepted_recall": 0.9722222222222222,
+        "accepted_f1": 0.9459459459459459,
+        "rejection_rate": 0.0
+      },
+      "Kapith": {
+        "precision": 0.925,
+        "recall": 0.9024390243902439,
+        "f1": 0.9135802469135802,
+        "support": 41,
+        "accepted_precision": 0.9714285714285714,
+        "accepted_recall": 0.8292682926829268,
+        "accepted_f1": 0.8947368421052632,
+        "rejection_rate": 0.0975609756097561
+      },
+      "Katakamukha": {
+        "precision": 0.9325842696629213,
+        "recall": 0.8924731182795699,
+        "f1": 0.9120879120879121,
+        "support": 93,
+        "accepted_precision": 0.9418604651162791,
+        "accepted_recall": 0.8709677419354839,
+        "accepted_f1": 0.9050279329608939,
+        "rejection_rate": 0.08602150537634409
+      },
+      "Katrimukha": {
+        "precision": 0.9302325581395349,
+        "recall": 0.9523809523809523,
+        "f1": 0.9411764705882353,
+        "support": 42,
+        "accepted_precision": 0.9487179487179487,
+        "accepted_recall": 0.8809523809523809,
+        "accepted_f1": 0.9135802469135802,
+        "rejection_rate": 0.07142857142857142
+      },
+      "Mayura": {
+        "precision": 0.9487179487179487,
+        "recall": 0.925,
+        "f1": 0.9367088607594937,
+        "support": 40,
+        "accepted_precision": 0.9714285714285714,
+        "accepted_recall": 0.85,
+        "accepted_f1": 0.9066666666666666,
+        "rejection_rate": 0.1
+      },
+      "Mrigasirsha": {
+        "precision": 0.9259259259259259,
+        "recall": 0.9615384615384616,
+        "f1": 0.9433962264150944,
+        "support": 26,
+        "accepted_precision": 0.92,
+        "accepted_recall": 0.8846153846153846,
+        "accepted_f1": 0.9019607843137255,
+        "rejection_rate": 0.11538461538461539
+      },
+      "Mukulam": {
+        "precision": 0.9615384615384616,
+        "recall": 0.8928571428571429,
+        "f1": 0.9259259259259259,
+        "support": 28,
+        "accepted_precision": 0.9615384615384616,
+        "accepted_recall": 0.8928571428571429,
+        "accepted_f1": 0.9259259259259259,
+        "rejection_rate": 0.07142857142857142
+      },
+      "Mushti": {
+        "precision": 1.0,
+        "recall": 0.96875,
+        "f1": 0.9841269841269841,
+        "support": 32,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.96875,
+        "accepted_f1": 0.9841269841269841,
+        "rejection_rate": 0.0
+      },
+      "Padmakosha": {
+        "precision": 0.9642857142857143,
+        "recall": 0.8709677419354839,
+        "f1": 0.9152542372881356,
+        "support": 31,
+        "accepted_precision": 0.9642857142857143,
+        "accepted_recall": 0.8709677419354839,
+        "accepted_f1": 0.9152542372881356,
+        "rejection_rate": 0.06451612903225806
+      },
+      "Pathaka": {
+        "precision": 0.9736842105263158,
+        "recall": 0.8809523809523809,
+        "f1": 0.925,
+        "support": 42,
+        "accepted_precision": 0.9705882352941176,
+        "accepted_recall": 0.7857142857142857,
+        "accepted_f1": 0.868421052631579,
+        "rejection_rate": 0.14285714285714285
+      },
+      "Samdamsha": {
+        "precision": 0.9775280898876404,
+        "recall": 1.0,
+        "f1": 0.9886363636363636,
+        "support": 87,
+        "accepted_precision": 0.9775280898876404,
+        "accepted_recall": 1.0,
+        "accepted_f1": 0.9886363636363636,
+        "rejection_rate": 0.0
+      },
+      "Sarpasirsha": {
+        "precision": 0.9428571428571428,
+        "recall": 0.9705882352941176,
+        "f1": 0.9565217391304348,
+        "support": 34,
+        "accepted_precision": 1.0,
+        "accepted_recall": 0.8823529411764706,
+        "accepted_f1": 0.9375,
+        "rejection_rate": 0.08823529411764706
+      },
+      "Shukatundam": {
+        "precision": 0.875,
+        "recall": 0.7777777777777778,
+        "f1": 0.8235294117647058,
+        "support": 36,
+        "accepted_precision": 0.9642857142857143,
+        "accepted_recall": 0.75,
+        "accepted_f1": 0.84375,
+        "rejection_rate": 0.1111111111111111
+      },
+      "Sikharam": {
+        "precision": 0.975,
+        "recall": 1.0,
+        "f1": 0.9873417721518988,
+        "support": 39,
+        "accepted_precision": 0.9743589743589743,
+        "accepted_recall": 0.9743589743589743,
+        "accepted_f1": 0.9743589743589743,
+        "rejection_rate": 0.02564102564102564
+      },
+      "Simhamukham": {
+        "precision": 0.8974358974358975,
+        "recall": 0.813953488372093,
+        "f1": 0.8536585365853658,
+        "support": 43,
+        "accepted_precision": 0.918918918918919,
+        "accepted_recall": 0.7906976744186046,
+        "accepted_f1": 0.85,
+        "rejection_rate": 0.11627906976744186
+      },
+      "Suchi": {
+        "precision": 0.8717948717948718,
+        "recall": 0.9444444444444444,
+        "f1": 0.9066666666666666,
+        "support": 36,
+        "accepted_precision": 0.918918918918919,
+        "accepted_recall": 0.9444444444444444,
+        "accepted_f1": 0.9315068493150684,
+        "rejection_rate": 0.027777777777777776
+      },
+      "Tamarachudam": {
+        "precision": 0.918918918918919,
+        "recall": 0.9444444444444444,
+        "f1": 0.9315068493150684,
+        "support": 36,
+        "accepted_precision": 0.9705882352941176,
+        "accepted_recall": 0.9166666666666666,
+        "accepted_f1": 0.9428571428571428,
+        "rejection_rate": 0.08333333333333333
+      },
+      "Tripathaka": {
+        "precision": 0.9230769230769231,
+        "recall": 0.972972972972973,
+        "f1": 0.9473684210526315,
+        "support": 37,
+        "accepted_precision": 0.9473684210526315,
+        "accepted_recall": 0.972972972972973,
+        "accepted_f1": 0.96,
+        "rejection_rate": 0.0
+      },
+      "Trishulam": {
+        "precision": 0.8846153846153846,
+        "recall": 0.9583333333333334,
+        "f1": 0.92,
+        "support": 48,
+        "accepted_precision": 0.9019607843137255,
+        "accepted_recall": 0.9583333333333334,
+        "accepted_f1": 0.9292929292929293,
+        "rejection_rate": 0.020833333333333332
+      }
+    }
+  },
+  "recommendation": "rbf_svm is the strongest candidate selected by validation macro-F1 and also exceeds the nearest-reference baseline on both test macro-F1 and accuracy. This supports a future shadow evaluation only; it is not production approval."
+}

@@ -1,7 +1,7 @@
-actual_mudra,predicted_mudra,similarity_score,correct,accepted
+﻿actual_mudra,predicted_mudra,similarity_score,correct,accepted
 Hamsapaksha,Ardhachandran,0.975067,False,False
 Mrigasirsha,Ardhachandran,0.974727,False,False
-Kapith,Shanka,0.974168,False,False
+Kapith,Samdamsha,0.974168,False,False
 Simhamukham,Simhamukham,0.989484,True,False
 Sikharam,Sikharam,0.983801,True,False
 Suchi,Alapadmam,0.986773,False,False

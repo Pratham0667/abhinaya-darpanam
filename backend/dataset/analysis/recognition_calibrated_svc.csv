@@ -1,0 +1,2 @@
+selected_model,model_selection_top1,model_selection_macro_f1,confidence_threshold,validation_precision,validation_coverage,test_precision,test_coverage,test_rejection_rate
+standardized_rbf_svc_angles_distances_C10,0.9364613880742912,0.9299512484304644,0.9997760488013471,1.0,0.02737226277372263,1.0,0.04549590536851683,0.9545040946314831

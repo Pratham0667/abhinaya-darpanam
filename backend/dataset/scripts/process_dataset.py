@@ -47,7 +47,7 @@ FOLDER_LABELS = {
     "Padmakosha(1)": "Padmakosha",
     "Pathaka(1)": "Pathaka",
     "Sarpasirsha(1)": "Sarpasirsha",
-    "Shanka(1)": "Shanka",
+    "Shanka(1)": "Samdamsha",
     "Shukatundam(1)": "Shukatundam",
     "Sikharam(1)": "Sikharam",
     "Simhamukham(1)": "Simhamukham",

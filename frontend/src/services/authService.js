@@ -1,26 +1,33 @@
 import api from './api';
 
-// Browser-storage keys used to keep the authenticated session between page reloads.
 const TOKEN_KEY = 'ad_token';
+const REFRESH_TOKEN_KEY = 'ad_refresh_token';
 const USER_KEY = 'ad_user';
 
+function persistSession(data) {
+  if (data.access_token) localStorage.setItem(TOKEN_KEY, data.access_token);
+  if (data.refresh_token) localStorage.setItem(REFRESH_TOKEN_KEY, data.refresh_token);
+  if (data.user) localStorage.setItem(USER_KEY, JSON.stringify(data.user));
+}
+
 export const authService = {
-  async register(name, email, password) {
-    // Send account fields to the backend and persist only credentials returned successfully.
-    const data = await api.post('/api/auth/register', { name, email, password });
+  async register(fullName, email, password) {
+    const data = await api.post('/api/auth/register', {
+      full_name: fullName,
+      email,
+      password,
+    });
+    persistSession(data);
+    return data;
+  },
 
-    if (data.token) {
-      localStorage.setItem(TOKEN_KEY, data.token);
-    }
-    if (data.user) {
-      localStorage.setItem(USER_KEY, JSON.stringify(data.user));
-    }
-
+  async login(email, password) {
+    const data = await api.post('/api/auth/login', { email, password });
+    persistSession(data);
     return data;
   },
 
   getUser() {
-    // Malformed or unavailable browser storage should return no user, not crash the app.
     try {
       const user = localStorage.getItem(USER_KEY);
       return user ? JSON.parse(user) : null;
@@ -29,9 +36,32 @@ export const authService = {
     }
   },
 
+  getToken() {
+    return localStorage.getItem(TOKEN_KEY);
+  },
+
+  updateCachedUser(profile) {
+    const current = this.getUser() || {};
+    const updated = {
+      ...current,
+      email: profile.email || current.email,
+      user_metadata: {
+        ...(current.user_metadata || {}),
+        full_name: profile.full_name,
+        avatar_url: profile.avatar_url,
+      },
+    };
+    localStorage.setItem(USER_KEY, JSON.stringify(updated));
+    return updated;
+  },
+
+  isAuthenticated() {
+    return Boolean(localStorage.getItem(TOKEN_KEY));
+  },
+
   logout() {
-    // Remove both the bearer token and cached user details to end the local session.
     localStorage.removeItem(TOKEN_KEY);
+    localStorage.removeItem(REFRESH_TOKEN_KEY);
     localStorage.removeItem(USER_KEY);
   },
 };

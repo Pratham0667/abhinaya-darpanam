@@ -4,6 +4,7 @@ from .mudra_routes import mudra_bp
 from .recognition_routes import recognition_bp
 from .feedback_routes import feedback_bp
 from .progress_routes import progress_bp
+from .practice_routes import practice_bp
 
 
 def register_blueprints(app):
@@ -13,3 +14,4 @@ def register_blueprints(app):
     app.register_blueprint(recognition_bp, url_prefix="/api")
     app.register_blueprint(feedback_bp, url_prefix="/api")
     app.register_blueprint(progress_bp, url_prefix="/api")
+    app.register_blueprint(practice_bp, url_prefix="/api")

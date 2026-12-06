@@ -1,4 +1,4 @@
-Actual / Predicted,Alapadmam,Aralam,Ardhachandran,Ardhapathaka,Bramaram,Chandrakala,Chaturam,Hamsapaksha,Hamsasyam,Kangulam,Kapith,Katakamukha,Katrimukha,Mayura,Mrigasirsha,Mukulam,Mushti,Padmakosha,Pathaka,Sarpasirsha,Shanka,Shukatundam,Sikharam,Simhamukham,Suchi,Tamarachudam,Tripathaka,Trishulam
+﻿Actual / Predicted,Alapadmam,Aralam,Ardhachandran,Ardhapathaka,Bramaram,Chandrakala,Chaturam,Hamsapaksha,Hamsasyam,Kangulam,Kapith,Katakamukha,Katrimukha,Mayura,Mrigasirsha,Mukulam,Mushti,Padmakosha,Pathaka,Sarpasirsha,Samdamsha,Shukatundam,Sikharam,Simhamukham,Suchi,Tamarachudam,Tripathaka,Trishulam
 Alapadmam,39,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0
 Aralam,0,72,0,0,0,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
 Ardhachandran,0,0,68,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -19,7 +19,7 @@ Mushti,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,59,0,0,0,0,0,0,0,0,0,0,0
 Padmakosha,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,0,0,0,0,0,0,0,0,0,0
 Pathaka,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,0,0,0,0,0,0,0,0,0
 Sarpasirsha,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,0,0,0,0,0,0,0,0
-Shanka,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,100,0,0,0,0,0,0,0
+Samdamsha,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,100,0,0,0,0,0,0,0
 Shukatundam,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,0,0,0,0,0,0
 Sikharam,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,69,0,0,0,0,0
 Simhamukham,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,55,0,0,0,0

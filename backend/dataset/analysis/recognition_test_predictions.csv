@@ -1,0 +1,1100 @@
+source_folder,filename,actual_mudra,predicted_mudra,similarity,second_mudra,second_similarity,third_mudra,third_similarity,outcome
+Chandrakala(1),Chandrakala_19.jpg,Chandrakala,Chandrakala,0.99937966,Sikharam,0.95582137,Samdamsha,0.94659359,Chandrakala
+Pathaka(1),Pathaka_311.jpg,Pathaka,Pathaka,0.99845035,Sarpasirsha,0.99691990,Tripathaka,0.99548867,Pathaka
+Tripathaka(1),Tripathaka_293.jpg,Tripathaka,Tripathaka,0.99991976,Pathaka,0.99511021,Sarpasirsha,0.99462405,Tripathaka
+Tamarachudam(1),Tamarachudam_233.jpg,Tamarachudam,Tamarachudam,0.99928533,Suchi,0.98409427,Kapith,0.98340429,Tamarachudam
+Shukatundam(1),Shukatundam_218.jpg,Shukatundam,Shukatundam,0.99216616,Aralam,0.99050001,Tripathaka,0.98562626,Shukatundam
+Trishulam(1),Trishulam_113.jpg,Trishulam,Trishulam,0.99979818,Katrimukha,0.99100082,Aralam,0.97751903,Trishulam
+Shanka(1),Shanka _107.jpg,Samdamsha,Samdamsha,0.99938912,Sarpasirsha,0.98325966,Pathaka,0.98232007,Samdamsha
+Suchi(1),Suchi_196.jpg,Suchi,Suchi,0.99951550,Mushti,0.96804293,Chandrakala,0.95032613,Suchi
+Chandrakala(1),Chandrakala_251.jpg,Chandrakala,Chandrakala,0.98981107,Ardhachandran,0.97649354,Sikharam,0.95811978,UNCERTAIN
+Mayura(1),Mayura_252.jpg,Mayura,Mayura,0.99987384,Tripathaka,0.98628040,Katrimukha,0.98153217,Mayura
+Hamsasyam(1),Hamsasyam_366.jpg,Hamsasyam,Hamsasyam,0.99492187,Aralam,0.96561871,Katakamukha,0.96340484,Hamsasyam
+Alapadmam(1),Alapadmam_184.jpg,Alapadmam,Alapadmam,0.99820877,Mukulam,0.94449191,Padmakosha,0.94252980,Alapadmam
+Shanka(1),Shanka _54.jpg,Samdamsha,Samdamsha,0.99673207,Pathaka,0.98433071,Sarpasirsha,0.97906722,Samdamsha
+Shukatundam(1),Shukatundam_284.jpg,Shukatundam,Shukatundam,0.99919259,Tripathaka,0.99012478,Ardhapathaka,0.98788107,Shukatundam
+Mayura(1),Mayura_190.jpg,Mayura,Mayura,0.99974238,Tripathaka,0.98888083,Katrimukha,0.97819509,Mayura
+Suchi(1),Suchi_345.jpg,Suchi,Suchi,0.98670769,Kapith,0.96983784,Mayura,0.96736026,UNCERTAIN
+Shanka(1),Shanka _103.jpg,Samdamsha,Samdamsha,0.99979260,Pathaka,0.97464659,Tripathaka,0.96921258,Samdamsha
+Suchi(1),Suchi_191.jpg,Suchi,Suchi,0.99693208,Simhamukham,0.95460004,Tamarachudam,0.94192338,Suchi
+Sarpasirsha(1),Sarpasirsha_356.jpg,Sarpasirsha,Sarpasirsha,0.99984250,Katakamukha,0.99096610,Pathaka,0.98615291,Sarpasirsha
+Shukatundam(1),Shukatundam_206.jpg,Shukatundam,Shukatundam,0.99654662,Ardhapathaka,0.98427847,Tripathaka,0.98399403,Shukatundam
+Katrimukha(1),Katrimukha_106.jpg,Katrimukha,Katrimukha,0.99946130,Mayura,0.99901120,Trishulam,0.98593453,Katrimukha
+Sikharam(1),Sikharam_156.jpg,Sikharam,Sikharam,0.99922097,Kapith,0.98473472,Samdamsha,0.98252148,Sikharam
+Ardhapathaka(1),Ardhapathaka_524.jpg,Ardhapathaka,Tripathaka,0.99772371,Ardhapathaka,0.99714618,Pathaka,0.98200513,Tripathaka
+Mushti(1),Mushti_466.jpg,Mushti,Mushti,0.98545612,Sikharam,0.93187851,Suchi,0.91048454,UNCERTAIN
+Mukulam(1),Mukulam_79.jpg,Mukulam,Mukulam,0.99847887,Katakamukha,0.97769807,Sarpasirsha,0.97162636,Mukulam
+Mrigasirsha(1),Mrigasirsha_226.jpg,Mrigasirsha,Mrigasirsha,0.99887617,Katakamukha,0.97633526,Shukatundam,0.97629144,Mrigasirsha
+Katakamukha_1,Katakamukha 1_486.jpg,Katakamukha,Katakamukha,0.99902814,Mukulam,0.98110841,Kangulam,0.97370345,Katakamukha
+Sikharam(1),Sikharam_258.jpg,Sikharam,Sikharam,0.99992440,Mushti,0.97251842,Chandrakala,0.95648304,Sikharam
+Pathaka(1),Pathaka_142.jpg,Pathaka,Pathaka,0.99885752,Sarpasirsha,0.99618114,Ardhapathaka,0.98754108,Pathaka
+Kangulam(1),Kangulam_71.jpg,Kangulam,Kangulam,0.99913719,Mukulam,0.98922115,Katakamukha,0.97866972,Kangulam
+Pathaka(1),Pathaka_44.jpg,Pathaka,Pathaka,0.99989643,Tripathaka,0.99829884,Sarpasirsha,0.99538187,Pathaka
+Sarpasirsha(1),Sarpasirsha_500.jpg,Sarpasirsha,Sarpasirsha,0.98604977,Pathaka,0.98362259,Tripathaka,0.98242750,UNCERTAIN
+Tripathaka(1),Tripathaka_375.jpg,Tripathaka,Trishulam,0.98658356,Ardhapathaka,0.98409531,Mayura,0.98341714,UNCERTAIN
+Katakamukha_2,Katakamukha 2_103.jpg,Katakamukha,Katakamukha,0.99990136,Ardhapathaka,0.97436094,Kapith,0.97148338,Katakamukha
+Aralam(1),Aralam_451.jpg,Aralam,Aralam,0.99746685,Sarpasirsha,0.98377728,Mukulam,0.98352659,Aralam
+Suchi(1),Suchi_7.jpg,Suchi,Suchi,0.98676396,Simhamukham,0.97982361,Mayura,0.97884957,UNCERTAIN
+Bramaram(1),Bramaram_13.jpg,Bramaram,Bramaram,0.97442951,Kangulam,0.96820987,Katakamukha,0.96008790,UNCERTAIN
+Mrigasirsha(1),Mrigasirsha_397.jpg,Mrigasirsha,Hamsapaksha,0.99387306,Mrigasirsha,0.99052838,Katakamukha,0.96681306,Hamsapaksha
+Chandrakala(1),Chandrakala_113.jpg,Chandrakala,Chandrakala,0.99977136,Suchi,0.94219394,Sikharam,0.91876514,Chandrakala
+Padmakosha(1),Padmakosha_364.jpg,Padmakosha,Padmakosha,0.99977519,Tripathaka,0.99074854,Ardhapathaka,0.99063679,Padmakosha
+Shukatundam(1),Shukatundam_85.jpg,Shukatundam,Aralam,0.98985255,Ardhapathaka,0.98852824,Tripathaka,0.98640579,UNCERTAIN
+Mukulam(1),Mukulam_115.jpg,Mukulam,Mukulam,0.99990917,Katakamukha,0.99465995,Sarpasirsha,0.98870719,Mukulam
+Mrigasirsha(1),Mrigasirsha_296.jpg,Mrigasirsha,Mrigasirsha,0.99950875,Katakamukha,0.96961431,Sarpasirsha,0.96815369,Mrigasirsha
+Shukatundam(1),Shukatundam_418.jpg,Shukatundam,Shukatundam,0.99957536,Ardhachandran,0.98574667,Chaturam,0.97340152,Shukatundam
+Shanka(1),Shanka _496.jpg,Samdamsha,Samdamsha,0.99888276,Kapith,0.97535071,Padmakosha,0.96383540,Samdamsha
+Katrimukha(1),Katrimukha_162.jpg,Katrimukha,Katrimukha,0.98954923,Ardhapathaka,0.98505087,Katakamukha,0.96831309,UNCERTAIN
+Chaturam(1),Chaturam_185.jpg,Chaturam,Chaturam,0.98222503,Mukulam,0.90131534,Ardhachandran,0.89289423,UNCERTAIN
+Katrimukha(1),Katrimukha_465.jpg,Katrimukha,Katrimukha,0.99580988,Mayura,0.98923086,Ardhapathaka,0.98338028,Katrimukha
+Katrimukha(1),Katrimukha_435.jpg,Katrimukha,Trishulam,0.94987321,Katrimukha,0.93976066,Chaturam,0.93098294,UNCERTAIN
+Sarpasirsha(1),Sarpasirsha_103.jpg,Sarpasirsha,Sarpasirsha,0.99975744,Pathaka,0.99896700,Tripathaka,0.99494059,Sarpasirsha
+Katrimukha(1),Katrimukha_431.jpg,Katrimukha,Katrimukha,0.98810232,Trishulam,0.97515668,Hamsasyam,0.97289612,UNCERTAIN
+Aralam(1),Aralam_150.jpg,Aralam,Aralam,0.99871317,Shukatundam,0.99023247,Pathaka,0.98661740,Aralam
+Kapith(1),Kapith_553.jpg,Kapith,Kapith,0.99945596,Tamarachudam,0.99145100,Mushti,0.97384646,Kapith
+Kapith(1),Kapith_1.jpg,Kapith,Katakamukha,0.99660697,Kapith,0.99174418,Sarpasirsha,0.97732616,Katakamukha
+Suchi(1),Suchi_147.jpg,Suchi,Suchi,0.99690300,Tamarachudam,0.96724728,Kangulam,0.96462511,Suchi
+Katakamukha_1,Katakamukha 1_14.jpg,Katakamukha,Katakamukha,0.97847279,Mukulam,0.96484166,Ardhachandran,0.96398118,UNCERTAIN
+Kapith(1),Kapith_138.jpg,Kapith,Kapith,0.99915698,Katakamukha,0.98218848,Tamarachudam,0.97917181,Kapith
+Suchi(1),Suchi_94.jpg,Suchi,Suchi,0.99933783,Chandrakala,0.93911609,Mushti,0.89658469,Suchi
+Ardhachandran(1),Ardhachandran_264.jpg,Ardhachandran,Ardhachandran,0.99961859,Shukatundam,0.97980116,Simhamukham,0.96864464,Ardhachandran
+kapitha_2,Katakamukha 3_10.jpg,Katakamukha,Katakamukha,0.98607793,Kapith,0.98111924,Padmakosha,0.97487716,UNCERTAIN
+Simhamukham(1),Simhamukham_330.jpg,Simhamukham,Simhamukham,0.99957432,Katakamukha,0.97650291,Bramaram,0.97487355,Simhamukham
+kapitha_2,Katakamukha 3_145.jpg,Katakamukha,Katakamukha,0.97002448,Bramaram,0.96845356,Kapith,0.95366349,UNCERTAIN
+Chaturam(1),Chaturam_203.jpg,Chaturam,Chaturam,0.99902099,Padmakosha,0.91790452,Alapadmam,0.91093081,Chaturam
+Shanka(1),Shanka _78.jpg,Samdamsha,Samdamsha,0.99851040,Ardhachandran,0.99224861,Shukatundam,0.98648819,Samdamsha
+Mayura(1),Mayura_281.jpg,Mayura,Mayura,0.99877641,Tripathaka,0.98775825,Ardhapathaka,0.98739443,Mayura
+Shanka(1),Shanka _502.jpg,Samdamsha,Samdamsha,0.99698496,Pathaka,0.97696566,Sarpasirsha,0.97556762,Samdamsha
+Mayura(1),Mayura_144.jpg,Mayura,Mayura,0.99973457,Tripathaka,0.98984534,Ardhapathaka,0.98695349,Mayura
+Trishulam(1),Trishulam_159.jpg,Trishulam,Trishulam,0.99974543,Mayura,0.97610199,Katrimukha,0.97338990,Trishulam
+Sikharam(1),Sikharam_203.jpg,Sikharam,Sikharam,0.99916239,Mushti,0.97803481,Chandrakala,0.96732407,Sikharam
+Kangulam(1),Kangulam_510.jpg,Kangulam,Kangulam,0.99924795,Mukulam,0.98117709,Bramaram,0.96617988,Kangulam
+Chaturam(1),Chaturam_202.jpg,Chaturam,Chaturam,0.99924777,Ardhachandran,0.88208166,Suchi,0.86734460,Chaturam
+Suchi(1),Suchi_195.jpg,Suchi,Suchi,0.99975335,Chandrakala,0.96284609,Mushti,0.95848092,Suchi
+Alapadmam(1),Alapadmam_21.jpg,Alapadmam,Alapadmam,0.99840968,Padmakosha,0.97226381,Samdamsha,0.95429409,Alapadmam
+Mushti(1),Mushti_270.jpg,Mushti,Mushti,0.99834848,Tamarachudam,0.94928505,Kangulam,0.92544723,Mushti
+Pathaka(1),Pathaka_49.jpg,Pathaka,Pathaka,0.99988420,Sarpasirsha,0.99798958,Tripathaka,0.99650619,Pathaka
+Alapadmam(1),Alapadmam_286.jpg,Alapadmam,Alapadmam,0.97828571,Padmakosha,0.93886780,Hamsasyam,0.93498070,UNCERTAIN
+Hamsasyam(1),Hamsasyam_23.jpg,Hamsasyam,Hamsasyam,0.99968414,Aralam,0.96100570,Alapadmam,0.95449451,Hamsasyam
+Aralam(1),Aralam_500.jpg,Aralam,Aralam,0.99292743,Hamsasyam,0.98802235,Padmakosha,0.97687748,Aralam
+Padmakosha(1),Padmakosha_119.jpg,Padmakosha,Padmakosha,0.99695904,Ardhachandran,0.96173591,Alapadmam,0.95240973,Padmakosha
+Alapadmam(1),Alapadmam_323.jpg,Alapadmam,Ardhachandran,0.98239480,Alapadmam,0.97524075,Padmakosha,0.96976840,UNCERTAIN
+Trishulam(1),Trishulam_460.jpg,Trishulam,Trishulam,0.99789866,Ardhapathaka,0.98393903,Mayura,0.98278873,Trishulam
+Shukatundam(1),Shukatundam_63.jpg,Shukatundam,Shukatundam,0.99917738,Tripathaka,0.99158006,Sarpasirsha,0.98829016,Shukatundam
+Tripathaka(1),Tripathaka_105.jpg,Tripathaka,Tripathaka,0.99883799,Ardhapathaka,0.99254999,Mayura,0.98515087,Tripathaka
+Trishulam(1),Trishulam_348.jpg,Trishulam,Pathaka,0.97754581,Tripathaka,0.97729937,Trishulam,0.97629854,UNCERTAIN
+Mrigasirsha(1),Mrigasirsha_402.jpg,Mrigasirsha,Mrigasirsha,0.99773478,Hamsapaksha,0.98352826,Shukatundam,0.97423438,Mrigasirsha
+Tripathaka(1),Tripathaka_471.jpg,Tripathaka,Tripathaka,0.99774380,Ardhapathaka,0.97894757,Trishulam,0.95431766,Tripathaka
+Hamsasyam(1),Hamsasyam_421.jpg,Hamsasyam,Katakamukha,0.97204925,Padmakosha,0.96480866,Simhamukham,0.96096886,UNCERTAIN
+Katakamukha_1,Katakamukha 1_145.jpg,Katakamukha,Aralam,0.97748891,Katakamukha,0.97017583,Sarpasirsha,0.96500150,UNCERTAIN
+Chandrakala(1),Chandrakala_443.jpg,Chandrakala,Chandrakala,0.99509577,Kapith,0.96970847,Samdamsha,0.96119057,Chandrakala
+Pathaka(1),Pathaka_438.jpg,Pathaka,Pathaka,0.99864310,Tripathaka,0.99834038,Sarpasirsha,0.99642923,Pathaka
+Shanka(1),Shanka _210.jpg,Samdamsha,Samdamsha,0.99953587,Sarpasirsha,0.98865005,Pathaka,0.97904580,Samdamsha
+Shukatundam(1),Shukatundam_447.jpg,Shukatundam,Shukatundam,0.99980537,Ardhachandran,0.98241923,Chaturam,0.97543312,Shukatundam
+Tamarachudam(1),Tamarachudam_252.jpg,Tamarachudam,Tamarachudam,0.99952385,Suchi,0.98392808,Kapith,0.97021321,Tamarachudam
+Katakamukha_1,Katakamukha 1_310.jpg,Katakamukha,Katakamukha,0.99447477,Hamsasyam,0.98195580,Aralam,0.96886634,Katakamukha
+Aralam(1),Aralam_42.jpg,Aralam,Aralam,0.99896404,Tripathaka,0.97546730,Sarpasirsha,0.96270086,Aralam
+Kapith(1),Kapith_36.jpg,Kapith,Kapith,0.99385504,Katakamukha,0.97699870,Tamarachudam,0.97426772,Kapith
+Sarpasirsha(1),Sarpasirsha_141.jpg,Sarpasirsha,Sarpasirsha,0.99964273,Pathaka,0.98612348,Tripathaka,0.98386801,Sarpasirsha
+Katakamukha_1,Katakamukha 1_210.jpg,Katakamukha,Katakamukha,0.99759786,Bramaram,0.98203316,Hamsasyam,0.96587186,Katakamukha
+Kangulam(1),Kangulam_186.jpg,Kangulam,Kangulam,0.99918659,Shukatundam,0.98051475,Simhamukham,0.97803146,Kangulam
+Chaturam(1),Chaturam_354.jpg,Chaturam,Chaturam,0.98115909,Mukulam,0.90256730,Ardhachandran,0.89048404,UNCERTAIN
+Katrimukha(1),Katrimukha_452.jpg,Katrimukha,Katrimukha,0.99639970,Ardhapathaka,0.94572978,Tripathaka,0.94170806,Katrimukha
+Shanka(1),Shanka _192.jpg,Samdamsha,Samdamsha,0.99971019,Sarpasirsha,0.98406038,Tripathaka,0.96861172,Samdamsha
+Kangulam(1),Kangulam_123.jpg,Kangulam,Kangulam,0.99529134,Alapadmam,0.94899325,Trishulam,0.93328825,Kangulam
+Ardhapathaka(1),Ardhapathaka_321.jpg,Ardhapathaka,Ardhapathaka,0.99365137,Tripathaka,0.99322344,Mayura,0.98911090,Ardhapathaka
+Mukulam(1),Mukulam_377.jpg,Mukulam,Mukulam,0.99953516,Kangulam,0.98489032,Katakamukha,0.97078050,Mukulam
+Kapith(1),Kapith_268.jpg,Kapith,Kapith,0.98096721,Sikharam,0.93663690,Mushti,0.93107060,UNCERTAIN
+Tamarachudam(1),Tamarachudam_17.jpg,Tamarachudam,Tamarachudam,0.99855782,Kapith,0.98878644,Katakamukha,0.98212951,Tamarachudam
+Bramaram(1),Bramaram_389.jpg,Bramaram,Bramaram,0.98165093,Katakamukha,0.97666049,Simhamukham,0.97282979,UNCERTAIN
+Hamsasyam(1),Hamsasyam_463.jpg,Hamsasyam,Hamsasyam,0.99979989,Aralam,0.96594884,Alapadmam,0.94878091,Hamsasyam
+Tripathaka(1),Tripathaka_226.jpg,Tripathaka,Tripathaka,0.99682387,Shukatundam,0.98840427,Sarpasirsha,0.97693283,Tripathaka
+Simhamukham(1),Simhamukham_83.jpg,Simhamukham,Simhamukham,0.99133925,Kangulam,0.96806529,Tamarachudam,0.96763801,Simhamukham
+Shanka(1),Shanka _140.jpg,Samdamsha,Samdamsha,0.99776074,Ardhachandran,0.97615008,Padmakosha,0.96727392,Samdamsha
+Katakamukha_1,Katakamukha 1_485.jpg,Katakamukha,Katakamukha,0.99479602,Aralam,0.97185501,Sarpasirsha,0.97136529,Katakamukha
+Tripathaka(1),Tripathaka_108.jpg,Tripathaka,Tripathaka,0.99990042,Pathaka,0.99537146,Sarpasirsha,0.99324121,Tripathaka
+Katakamukha_2,Katakamukha 2_101.jpg,Katakamukha,Katakamukha,0.99984951,Kapith,0.98830928,Sarpasirsha,0.98654807,Katakamukha
+Pathaka(1),Pathaka_169.jpg,Pathaka,Pathaka,0.99901948,Sarpasirsha,0.99483875,Tripathaka,0.99056339,Pathaka
+Mushti(1),Mushti_302.jpg,Mushti,Mushti,0.99945077,Kangulam,0.94181197,Samdamsha,0.93983075,Mushti
+Ardhapathaka(1),Ardhapathaka_196.jpg,Ardhapathaka,Ardhapathaka,0.99855041,Tripathaka,0.99388218,Pathaka,0.98416332,Ardhapathaka
+Trishulam(1),Trishulam_49.jpg,Trishulam,Trishulam,0.99924027,Mayura,0.99363443,Ardhapathaka,0.98681636,Trishulam
+Bramaram(1),Bramaram_437.jpg,Bramaram,Bramaram,0.99948943,Katakamukha,0.97492749,Katrimukha,0.95932199,Bramaram
+kapitha_2,Katakamukha 3_245.jpg,Katakamukha,Kapith,0.92950140,Katakamukha,0.92210739,Samdamsha,0.91890570,UNCERTAIN
+Tamarachudam(1),Tamarachudam_159.jpg,Tamarachudam,Tamarachudam,0.99003819,Suchi,0.98113097,Kapith,0.97793883,Tamarachudam
+Kangulam(1),Kangulam_467.jpg,Kangulam,Kangulam,0.99682227,Hamsasyam,0.98241533,Simhamukham,0.98063690,Kangulam
+Sikharam(1),Sikharam_511.jpg,Sikharam,Sikharam,0.99481711,Kapith,0.98304989,Samdamsha,0.97445232,Sikharam
+Chandrakala(1),Chandrakala_138.jpg,Chandrakala,Chandrakala,0.99349818,Sikharam,0.95950964,Samdamsha,0.95316396,Chandrakala
+Padmakosha(1),Padmakosha_147.jpg,Padmakosha,Padmakosha,0.98394469,Chaturam,0.96126693,Alapadmam,0.95289252,UNCERTAIN
+Kapith(1),Kapith_150.jpg,Kapith,Kapith,0.99501098,Katakamukha,0.99174681,Tamarachudam,0.96830831,Kapith
+Trishulam(1),Trishulam_405.jpg,Trishulam,Trishulam,0.99939632,Katrimukha,0.99293379,Hamsasyam,0.97455071,Trishulam
+Tamarachudam(1),Tamarachudam_131.jpg,Tamarachudam,Tamarachudam,0.99065065,Suchi,0.98609088,Simhamukham,0.96016515,Tamarachudam
+Suchi(1),Suchi_457.jpg,Suchi,Suchi,0.97163032,Chandrakala,0.92951421,Mushti,0.90968415,UNCERTAIN
+Aralam(1),Aralam_11.jpg,Aralam,Aralam,0.99184580,Sarpasirsha,0.97230635,Shukatundam,0.97168076,Aralam
+Hamsapaksha(1),Hamsapaksha_157.jpg,Hamsapaksha,Hamsapaksha,0.99519678,Ardhachandran,0.96199893,Shukatundam,0.95123474,Hamsapaksha
+Trishulam(1),Trishulam_404.jpg,Trishulam,Trishulam,0.93676520,Padmakosha,0.92130386,Chaturam,0.91158019,UNCERTAIN
+Shukatundam(1),Shukatundam_378.jpg,Shukatundam,Shukatundam,0.99708679,Tripathaka,0.99047169,Sarpasirsha,0.98953519,Shukatundam
+Katakamukha_1,Katakamukha 1_152.jpg,Katakamukha,Katakamukha,0.99309314,Bramaram,0.98251683,Kangulam,0.97773150,Katakamukha
+Simhamukham(1),Simhamukham_332.jpg,Simhamukham,Simhamukham,0.99610883,Shukatundam,0.98222815,Kangulam,0.98220441,Simhamukham
+Chandrakala(1),Chandrakala_335.jpg,Chandrakala,Chandrakala,0.99461346,Suchi,0.96628910,Sikharam,0.96504868,Chandrakala
+Mukulam(1),Mukulam_519.jpg,Mukulam,Mukulam,0.99948222,Katakamukha,0.98792230,Aralam,0.97537956,Mukulam
+Shanka(1),Shanka _21.jpg,Samdamsha,Samdamsha,0.99894519,Sarpasirsha,0.97977304,Tripathaka,0.97377011,Samdamsha
+Sarpasirsha(1),Sarpasirsha_39.jpg,Sarpasirsha,Sarpasirsha,0.99894209,Pathaka,0.99249464,Tripathaka,0.99247438,Sarpasirsha
+Aralam(1),Aralam_408.jpg,Aralam,Aralam,0.99894052,Shukatundam,0.98830632,Sarpasirsha,0.98793970,Aralam
+Shukatundam(1),Shukatundam_516.jpg,Shukatundam,Simhamukham,0.96356987,Suchi,0.96280267,Tamarachudam,0.94205005,UNCERTAIN
+Simhamukham(1),Simhamukham_216.jpg,Simhamukham,Katakamukha,0.98075871,Bramaram,0.97944495,Kangulam,0.97629273,UNCERTAIN
+kapitha_2,Katakamukha 3_283.jpg,Katakamukha,Katakamukha,0.99947081,Mrigasirsha,0.97238214,Hamsapaksha,0.97067600,Katakamukha
+Kangulam(1),Kangulam_417.jpg,Kangulam,Kangulam,0.99911604,Mukulam,0.99107463,Simhamukham,0.97758176,Kangulam
+Shanka(1),Shanka _571.jpg,Samdamsha,Samdamsha,0.99724771,Kapith,0.98633957,Sikharam,0.98392709,Samdamsha
+Padmakosha(1),Padmakosha_481.jpg,Padmakosha,Padmakosha,0.99235137,Hamsasyam,0.97899884,Samdamsha,0.96640835,Padmakosha
+Mrigasirsha(1),Mrigasirsha_252.jpg,Mrigasirsha,Mrigasirsha,0.99725249,Katakamukha,0.97885230,Mukulam,0.94816791,Mrigasirsha
+Simhamukham(1),Simhamukham_28.jpg,Simhamukham,Simhamukham,0.99953746,Mrigasirsha,0.95654159,Kangulam,0.94490145,Simhamukham
+Ardhapathaka(1),Ardhapathaka_108.jpg,Ardhapathaka,Ardhapathaka,0.99995981,Tripathaka,0.98434093,Katrimukha,0.98115382,Ardhapathaka
+Katrimukha(1),Katrimukha_345.jpg,Katrimukha,Suchi,0.92415934,Kapith,0.91857424,Tamarachudam,0.90827176,UNCERTAIN
+Mushti(1),Mushti_156.jpg,Mushti,Mushti,0.99924660,Suchi,0.96598014,Mukulam,0.94725312,Mushti
+Hamsapaksha(1),Hamsapaksha_542.jpg,Hamsapaksha,Padmakosha,0.94985280,Simhamukham,0.93639910,Hamsasyam,0.93423179,UNCERTAIN
+Hamsasyam(1),Hamsasyam_14.jpg,Hamsasyam,Hamsasyam,0.98395839,Aralam,0.96909262,Trishulam,0.96434165,UNCERTAIN
+Ardhapathaka(1),Ardhapathaka_115.jpg,Ardhapathaka,Ardhapathaka,0.99893969,Katrimukha,0.98419284,Mayura,0.98047409,Ardhapathaka
+Chandrakala(1),Chandrakala_172.jpg,Chandrakala,Chandrakala,0.99201882,Suchi,0.98663391,Sikharam,0.97865916,Chandrakala
+Chandrakala(1),Chandrakala_15.jpg,Chandrakala,Chandrakala,0.99308137,Suchi,0.93812646,Sikharam,0.92453790,Chandrakala
+Mushti(1),Mushti_16.jpg,Mushti,Mushti,0.99907192,Kapith,0.97450695,Tamarachudam,0.94898561,Mushti
+Sikharam(1),Sikharam_428.jpg,Sikharam,Sikharam,0.99798905,Mushti,0.98115989,Kapith,0.95389271,Sikharam
+Hamsasyam(1),Hamsasyam_47.jpg,Hamsasyam,Hamsasyam,0.99986594,Aralam,0.98525686,Pathaka,0.96068325,Hamsasyam
+Sarpasirsha(1),Sarpasirsha_494.jpg,Sarpasirsha,Sarpasirsha,0.99973011,Pathaka,0.99593131,Aralam,0.99077302,Sarpasirsha
+Chaturam(1),Chaturam_291.jpg,Chaturam,Chaturam,0.98692234,Aralam,0.92922338,Alapadmam,0.92477533,UNCERTAIN
+Chandrakala(1),Chandrakala_334.jpg,Chandrakala,Chandrakala,0.99239066,Suchi,0.98213237,Sikharam,0.93617894,Chandrakala
+Shanka(1),Shanka _51.jpg,Samdamsha,Samdamsha,0.99415828,Sikharam,0.98545674,Kapith,0.97782217,Samdamsha
+Katakamukha_1,Katakamukha 1_383.jpg,Katakamukha,Katakamukha,0.99833803,Bramaram,0.97271003,Suchi,0.96061914,Katakamukha
+Mushti(1),Mushti_60.jpg,Mushti,Mushti,0.99723359,Samdamsha,0.96064034,Sikharam,0.95015495,Mushti
+Sikharam(1),Sikharam_214.jpg,Sikharam,Sikharam,0.99986103,Mushti,0.96446838,Chandrakala,0.94465697,Sikharam
+Sikharam(1),Sikharam_289.jpg,Sikharam,Sikharam,0.99958342,Samdamsha,0.97107609,Mushti,0.95263422,Sikharam
+Suchi(1),Suchi_104.jpg,Suchi,Suchi,0.99985359,Chandrakala,0.96293149,Mushti,0.95929437,Suchi
+Sikharam(1),Sikharam_4.jpg,Sikharam,Sikharam,0.99963698,Mushti,0.97259326,Chandrakala,0.96246414,Sikharam
+Padmakosha(1),Padmakosha_464.jpg,Padmakosha,Padmakosha,0.95365258,Alapadmam,0.94422653,Kapith,0.93500912,UNCERTAIN
+Bramaram(1),Bramaram_226.jpg,Bramaram,Bramaram,0.97693847,Katakamukha,0.96873219,Kangulam,0.96248397,UNCERTAIN
+Aralam(1),Aralam_224.jpg,Aralam,Aralam,0.99984160,Sarpasirsha,0.99390201,Pathaka,0.99211437,Aralam
+Shukatundam(1),Shukatundam_165.jpg,Shukatundam,Shukatundam,0.99939096,Tripathaka,0.98873463,Ardhapathaka,0.98616236,Shukatundam
+Shanka(1),Shanka _9.jpg,Samdamsha,Samdamsha,0.99903767,Ardhachandran,0.98234626,Padmakosha,0.96155585,Samdamsha
+Mrigasirsha(1),Mrigasirsha_268.jpg,Mrigasirsha,Mrigasirsha,0.99725586,Katakamukha,0.96169871,Mukulam,0.93065206,Mrigasirsha
+Pathaka(1),Pathaka_109.jpg,Pathaka,Pathaka,0.99945395,Tripathaka,0.99338906,Sarpasirsha,0.99066158,Pathaka
+Shanka(1),Shanka _634.jpg,Samdamsha,Samdamsha,0.99960230,Sikharam,0.97740672,Kapith,0.97654020,Samdamsha
+Ardhachandran(1),Ardhachandran_362.jpg,Ardhachandran,Ardhachandran,0.99747282,Shukatundam,0.98521167,Chaturam,0.94101460,Ardhachandran
+Shanka(1),Shanka _577.jpg,Samdamsha,Samdamsha,0.99834295,Pathaka,0.98164752,Sarpasirsha,0.97683927,Samdamsha
+Ardhachandran(1),Ardhachandran_25.jpg,Ardhachandran,Ardhachandran,0.99608887,Shukatundam,0.99017997,Chaturam,0.96595572,Ardhachandran
+Katrimukha(1),Katrimukha_259.jpg,Katrimukha,Katrimukha,0.97340639,Tamarachudam,0.95630504,Kapith,0.94797933,UNCERTAIN
+Aralam(1),Aralam_578.jpg,Aralam,Hamsasyam,0.98820187,Aralam,0.98667366,Shukatundam,0.97110629,UNCERTAIN
+Mayura(1),Mayura_5.jpg,Mayura,Mayura,0.98631588,Katrimukha,0.97857866,Padmakosha,0.97160239,UNCERTAIN
+Trishulam(1),Trishulam_397.jpg,Trishulam,Trishulam,0.99845857,Mayura,0.99241502,Ardhapathaka,0.99134647,Trishulam
+Shanka(1),Shanka _557.jpg,Samdamsha,Samdamsha,0.99929976,Pathaka,0.98163002,Sarpasirsha,0.98109524,Samdamsha
+Simhamukham(1),Simhamukham_292.jpg,Simhamukham,Simhamukham,0.99397735,Suchi,0.97231936,Chandrakala,0.96900023,Simhamukham
+Katakamukha_1,Katakamukha 1_123.jpg,Katakamukha,Katakamukha,0.99283220,Mrigasirsha,0.98157048,Mukulam,0.94650402,Katakamukha
+Hamsasyam(1),Hamsasyam_219.jpg,Hamsasyam,Simhamukham,0.98062578,Katakamukha,0.97422452,Ardhachandran,0.97308535,UNCERTAIN
+Trishulam(1),Trishulam_266.jpg,Trishulam,Trishulam,0.99428940,Mayura,0.97465952,Ardhapathaka,0.96138756,Trishulam
+Shanka(1),Shanka _119.jpg,Samdamsha,Samdamsha,0.99886202,Sikharam,0.98110096,Kapith,0.97226595,Samdamsha
+Tripathaka(1),Tripathaka_256.jpg,Tripathaka,Tripathaka,0.99932749,Ardhapathaka,0.99621609,Pathaka,0.98941939,Tripathaka
+Pathaka(1),Pathaka_507.jpg,Pathaka,Pathaka,0.99931643,Tripathaka,0.99547880,Sarpasirsha,0.99385868,Pathaka
+Tamarachudam(1),Tamarachudam_382.jpg,Tamarachudam,Tamarachudam,0.99913683,Katrimukha,0.98412942,Aralam,0.97816679,Tamarachudam
+Padmakosha(1),Padmakosha_335.jpg,Padmakosha,Padmakosha,0.99098146,Hamsasyam,0.97035209,Kangulam,0.96003851,Padmakosha
+Mayura(1),Mayura_137.jpg,Mayura,Mayura,0.99864835,Trishulam,0.98786358,Katrimukha,0.98635010,Mayura
+Ardhachandran(1),Ardhachandran_343.jpg,Ardhachandran,Ardhachandran,0.99947650,Shukatundam,0.96620145,Chandrakala,0.93762811,Ardhachandran
+Ardhapathaka(1),Ardhapathaka_554.jpg,Ardhapathaka,Ardhapathaka,0.99949697,Tripathaka,0.99178583,Shukatundam,0.98292094,Ardhapathaka
+Shanka(1),Shanka _389.jpg,Samdamsha,Samdamsha,0.99891143,Pathaka,0.98913526,Sarpasirsha,0.98508053,Samdamsha
+Tripathaka(1),Tripathaka_534.jpg,Tripathaka,Tripathaka,0.99874437,Ardhapathaka,0.99183543,Pathaka,0.98943229,Tripathaka
+Ardhachandran(1),Ardhachandran_143.jpg,Ardhachandran,Ardhachandran,0.99992392,Simhamukham,0.98888456,Shukatundam,0.95008568,Ardhachandran
+Kapith(1),Kapith_318.jpg,Kapith,Kapith,0.98833640,Katakamukha,0.97333100,Tamarachudam,0.96276511,UNCERTAIN
+Mrigasirsha(1),Mrigasirsha_344.jpg,Mrigasirsha,Mrigasirsha,0.99905537,Hamsapaksha,0.98711096,Katakamukha,0.96622560,Mrigasirsha
+Suchi(1),Suchi_353.jpg,Suchi,Suchi,0.99967716,Kapith,0.97775298,Katakamukha,0.96344581,Suchi
+Mukulam(1),Mukulam_70.jpg,Mukulam,Mukulam,0.99959523,Padmakosha,0.97411995,Samdamsha,0.95945285,Mukulam
+Shanka(1),Shanka _264.jpg,Samdamsha,Samdamsha,0.99711904,Sikharam,0.98653949,Kapith,0.98038118,Samdamsha
+Shukatundam(1),Shukatundam_488.jpg,Shukatundam,Shukatundam,0.99894040,Tripathaka,0.98785100,Ardhapathaka,0.98533645,Shukatundam
+Hamsasyam(1),Hamsasyam_80.jpg,Hamsasyam,Hamsasyam,0.99987190,Aralam,0.96381875,Alapadmam,0.95276540,Hamsasyam
+Trishulam(1),Trishulam_412.jpg,Trishulam,Simhamukham,0.97350445,Hamsasyam,0.96957506,Trishulam,0.95964352,UNCERTAIN
+Sarpasirsha(1),Sarpasirsha_281.jpg,Sarpasirsha,Sarpasirsha,0.99879625,Aralam,0.98512908,Hamsasyam,0.98153276,Sarpasirsha
+Trishulam(1),Trishulam_327.jpg,Trishulam,Shukatundam,0.97766946,Mayura,0.97272967,Ardhapathaka,0.96821380,UNCERTAIN
+Mukulam(1),Mukulam_128.jpg,Mukulam,Mukulam,0.99955081,Padmakosha,0.97516827,Alapadmam,0.96796490,Mukulam
+Ardhachandran(1),Ardhachandran_24.jpg,Ardhachandran,Ardhachandran,0.99957452,Simhamukham,0.98164904,Kapith,0.97430402,Ardhachandran
+Simhamukham(1),Simhamukham_363.jpg,Simhamukham,Simhamukham,0.99719601,Mayura,0.98952819,Katrimukha,0.98722719,Simhamukham
+Kangulam(1),Kangulam_490.jpg,Kangulam,Kangulam,0.99910432,Mukulam,0.98964863,Simhamukham,0.97795166,Kangulam
+Trishulam(1),Trishulam_389.jpg,Trishulam,Trishulam,0.99305383,Mayura,0.96456667,Pathaka,0.96218034,Trishulam
+Mayura(1),Mayura_477.jpg,Mayura,Mayura,0.99895385,Trishulam,0.98151699,Tripathaka,0.97852675,Mayura
+Chandrakala(1),Chandrakala_262.jpg,Chandrakala,Chandrakala,0.99986162,Suchi,0.94252873,Sikharam,0.91823646,Chandrakala
+Mukulam(1),Mukulam_90.jpg,Mukulam,Mukulam,0.99770341,Katakamukha,0.97485640,Sarpasirsha,0.97288877,Mukulam
+Pathaka(1),Pathaka_455.jpg,Pathaka,Pathaka,0.99963767,Sarpasirsha,0.99295220,Tripathaka,0.99186157,Pathaka
+Tamarachudam(1),Tamarachudam_483.jpg,Tamarachudam,Tamarachudam,0.99867034,Katrimukha,0.98549250,Trishulam,0.98178747,Tamarachudam
+Shanka(1),Shanka _539.jpg,Samdamsha,Samdamsha,0.99677122,Ardhachandran,0.98418156,Shukatundam,0.98242790,Samdamsha
+Tripathaka(1),Tripathaka_426.jpg,Tripathaka,Tripathaka,0.99638713,Sarpasirsha,0.99063807,Pathaka,0.99019731,Tripathaka
+Ardhapathaka(1),Ardhapathaka_419.jpg,Ardhapathaka,Tripathaka,0.99833475,Ardhapathaka,0.99801295,Mayura,0.99111812,Tripathaka
+Katrimukha(1),Katrimukha_14.jpg,Katrimukha,Katrimukha,0.99936931,Mayura,0.99819631,Trishulam,0.98519271,Katrimukha
+Tripathaka(1),Tripathaka_332.jpg,Tripathaka,Mayura,0.97815464,Trishulam,0.97718963,Katrimukha,0.97031580,UNCERTAIN
+Mushti(1),Mushti_260.jpg,Mushti,Mushti,0.98924689,Sikharam,0.92471454,Suchi,0.89119507,UNCERTAIN
+kapitha_2,Katakamukha 3_106.jpg,Katakamukha,Simhamukham,0.95429121,Hamsasyam,0.94715520,Kangulam,0.94356214,UNCERTAIN
+Sikharam(1),Sikharam_23.jpg,Sikharam,Sikharam,0.99986492,Kapith,0.97032694,Samdamsha,0.96247566,Sikharam
+Tamarachudam(1),Tamarachudam_495.jpg,Tamarachudam,Tamarachudam,0.98777065,Suchi,0.98583425,Mayura,0.98094710,UNCERTAIN
+Chaturam(1),Chaturam_166.jpg,Chaturam,Chaturam,0.99945167,Alapadmam,0.90836796,Ardhachandran,0.89525589,Chaturam
+Mukulam(1),Mukulam_62.jpg,Mukulam,Mukulam,0.99961786,Kangulam,0.98972733,Katakamukha,0.97782340,Mukulam
+kapitha_2,Katakamukha 3_200.jpg,Katakamukha,Katakamukha,0.98697011,Mukulam,0.96707161,Kapith,0.96409747,UNCERTAIN
+Sikharam(1),Sikharam_264.jpg,Sikharam,Sikharam,0.99664245,Samdamsha,0.98240732,Kapith,0.97513671,Sikharam
+Sikharam(1),Sikharam_405.jpg,Sikharam,Sikharam,0.99984542,Mushti,0.97889939,Chandrakala,0.96942152,Sikharam
+Mayura(1),Mayura_263.jpg,Mayura,Katrimukha,0.98079160,Mayura,0.97985845,Aralam,0.97641709,UNCERTAIN
+Tripathaka(1),Tripathaka_109.jpg,Tripathaka,Ardhapathaka,0.99347600,Tripathaka,0.99210893,Shukatundam,0.99130248,Ardhapathaka
+Mukulam(1),Mukulam_136.jpg,Mukulam,Mukulam,0.99451097,Aralam,0.97800924,Tripathaka,0.97797595,Mukulam
+Kapith(1),Kapith_264.jpg,Kapith,Kapith,0.99980057,Katakamukha,0.97763058,Tamarachudam,0.97731123,Kapith
+Bramaram(1),Bramaram_1.jpg,Bramaram,Bramaram,0.99779294,Kangulam,0.97800705,Katakamukha,0.95757527,Bramaram
+Katakamukha_2,Katakamukha 2_257.jpg,Katakamukha,Katakamukha,0.99984344,Kapith,0.98415447,Tamarachudam,0.97614939,Katakamukha
+Aralam(1),Aralam_395.jpg,Aralam,Aralam,0.99666608,Shukatundam,0.97836936,Padmakosha,0.97608613,Aralam
+Alapadmam(1),Alapadmam_276.jpg,Alapadmam,Alapadmam,0.99893138,Padmakosha,0.97576581,Mukulam,0.96819582,Alapadmam
+Ardhachandran(1),Ardhachandran_119.jpg,Ardhachandran,Ardhachandran,0.99996719,Shukatundam,0.98075340,Chandrakala,0.96767275,Ardhachandran
+Hamsasyam(1),Hamsasyam_312.jpg,Hamsasyam,Hamsasyam,0.99978449,Katakamukha,0.96743703,Trishulam,0.95796050,Hamsasyam
+Aralam(1),Aralam_182.jpg,Aralam,Aralam,0.99968180,Pathaka,0.99167645,Sarpasirsha,0.98966755,Aralam
+kapitha_2,Katakamukha 3_406.jpg,Katakamukha,Katakamukha,0.99776475,Kapith,0.96685657,Mrigasirsha,0.95961196,Katakamukha
+Sarpasirsha(1),Sarpasirsha_486.jpg,Sarpasirsha,Sarpasirsha,0.99878270,Pathaka,0.98487123,Aralam,0.97515469,Sarpasirsha
+Simhamukham(1),Simhamukham_14.jpg,Simhamukham,Simhamukham,0.99607533,Mayura,0.98453932,Aralam,0.96923246,Simhamukham
+Simhamukham(1),Simhamukham_212.jpg,Simhamukham,Simhamukham,0.99898643,Katakamukha,0.96484592,Mrigasirsha,0.95844333,Simhamukham
+Trishulam(1),Trishulam_145.jpg,Trishulam,Trishulam,0.99408372,Pathaka,0.96351026,Katrimukha,0.96208453,Trishulam
+Aralam(1),Aralam_565.jpg,Aralam,Aralam,0.98358821,Hamsasyam,0.98165900,Tripathaka,0.95716426,UNCERTAIN
+Mushti(1),Mushti_11.jpg,Mushti,Mushti,0.94893741,Sikharam,0.94188617,Tamarachudam,0.93128027,UNCERTAIN
+Chandrakala(1),Chandrakala_164.jpg,Chandrakala,Chandrakala,0.99862262,Sikharam,0.95415349,Ardhapathaka,0.94953847,Chandrakala
+Chandrakala(1),Chandrakala_435.jpg,Chandrakala,Chandrakala,0.99973249,Suchi,0.94586067,Sikharam,0.91741699,Chandrakala
+Shukatundam(1),Shukatundam_366.jpg,Shukatundam,Shukatundam,0.99977771,Ardhachandran,0.99495707,Samdamsha,0.97777541,Shukatundam
+Katakamukha_1,Katakamukha 1_102.jpg,Katakamukha,Katakamukha,0.99671905,Ardhachandran,0.97598685,Simhamukham,0.97375106,Katakamukha
+Mayura(1),Mayura_238.jpg,Mayura,Mayura,0.99836444,Simhamukham,0.99001227,Suchi,0.98684386,Mayura
+Katrimukha(1),Katrimukha_112.jpg,Katrimukha,Katrimukha,0.99143872,Mayura,0.94809282,Tamarachudam,0.92280654,Katrimukha
+Hamsasyam(1),Hamsasyam_337.jpg,Hamsasyam,Katakamukha,0.97808185,Kangulam,0.97416143,Hamsapaksha,0.96975604,UNCERTAIN
+Pathaka(1),Pathaka_415.jpg,Pathaka,Pathaka,0.99684338,Tripathaka,0.99333586,Sarpasirsha,0.99278937,Pathaka
+Trishulam(1),Trishulam_181.jpg,Trishulam,Katakamukha,0.98041226,Hamsasyam,0.97735877,Aralam,0.94500494,UNCERTAIN
+kapitha_2,Katakamukha 3_452.jpg,Katakamukha,Katakamukha,0.98077641,Katrimukha,0.95920135,Mayura,0.95760119,UNCERTAIN
+Shanka(1),Shanka _494.jpg,Samdamsha,Samdamsha,0.99831191,Sarpasirsha,0.98768469,Pathaka,0.98223623,Samdamsha
+kapitha_2,Katakamukha 3_29.jpg,Katakamukha,Katakamukha,0.99923608,Mukulam,0.98188344,Kangulam,0.98184775,Katakamukha
+Alapadmam(1),Alapadmam_423.jpg,Alapadmam,Alapadmam,0.99979899,Padmakosha,0.97102772,Mukulam,0.94304560,Alapadmam
+Aralam(1),Aralam_154.jpg,Aralam,Aralam,0.99991791,Hamsasyam,0.99272388,Sarpasirsha,0.99132697,Aralam
+Ardhachandran(1),Ardhachandran_290.jpg,Ardhachandran,Ardhachandran,0.99812258,Hamsapaksha,0.98259300,Shukatundam,0.97637945,Ardhachandran
+Mushti(1),Mushti_199.jpg,Mushti,Mushti,0.99971335,Suchi,0.96244609,Sikharam,0.95425865,Mushti
+Kapith(1),Kapith_248.jpg,Kapith,Kapith,0.99741013,Tamarachudam,0.98857729,Katakamukha,0.96609760,Kapith
+Katakamukha_1,Katakamukha 1_352.jpg,Katakamukha,Katakamukha,0.99780599,Hamsapaksha,0.97043258,Sarpasirsha,0.96212899,Katakamukha
+Kangulam(1),Kangulam_321.jpg,Kangulam,Kangulam,0.99909383,Mukulam,0.99070273,Simhamukham,0.97928733,Kangulam
+Shanka(1),Shanka _110.jpg,Samdamsha,Samdamsha,0.99841515,Sarpasirsha,0.98924915,Pathaka,0.98174384,Samdamsha
+Katakamukha_2,Katakamukha 2_214.jpg,Katakamukha,Katakamukha,0.99973982,Ardhapathaka,0.97409752,Kapith,0.97138736,Katakamukha
+Suchi(1),Suchi_30.jpg,Suchi,Suchi,0.99950303,Chandrakala,0.94121775,Mushti,0.90163636,Suchi
+Ardhapathaka(1),Ardhapathaka_520.jpg,Ardhapathaka,Ardhapathaka,0.99939313,Tripathaka,0.99173881,Mayura,0.98683571,Ardhapathaka
+Suchi(1),Suchi_126.jpg,Suchi,Suchi,0.99830784,Tamarachudam,0.96204549,Kangulam,0.94881581,Suchi
+Hamsasyam(1),Hamsasyam_101.jpg,Hamsasyam,Hamsasyam,0.99897565,Aralam,0.99272491,Shukatundam,0.95631756,Hamsasyam
+Kangulam(1),Kangulam_280.jpg,Kangulam,Kangulam,0.99912989,Hamsapaksha,0.95282987,Katakamukha,0.94836759,Kangulam
+Shanka(1),Shanka _315.jpg,Samdamsha,Samdamsha,0.99841139,Sarpasirsha,0.98138977,Pathaka,0.96795639,Samdamsha
+Ardhapathaka(1),Ardhapathaka_80.jpg,Ardhapathaka,Ardhapathaka,0.99980512,Tripathaka,0.98990086,Pathaka,0.98647552,Ardhapathaka
+Aralam(1),Aralam_338.jpg,Aralam,Aralam,0.99954834,Hamsasyam,0.98734354,Ardhapathaka,0.98550975,Aralam
+Shanka(1),Shanka _675.jpg,Samdamsha,Samdamsha,0.99982056,Sikharam,0.98933111,Kapith,0.98756717,Samdamsha
+Chandrakala(1),Chandrakala_57.jpg,Chandrakala,Chandrakala,0.99897146,Sikharam,0.96801761,Samdamsha,0.96131490,Chandrakala
+Kapith(1),Kapith_70.jpg,Kapith,Kapith,0.99969950,Tamarachudam,0.98277342,Katakamukha,0.97785360,Kapith
+Katrimukha(1),Katrimukha_126.jpg,Katrimukha,Katrimukha,0.99555222,Suchi,0.97786595,Tamarachudam,0.96653264,Katrimukha
+Sikharam(1),Sikharam_233.jpg,Sikharam,Sikharam,0.99720012,Kapith,0.93385045,Tamarachudam,0.91227696,Sikharam
+Ardhachandran(1),Ardhachandran_256.jpg,Ardhachandran,Ardhachandran,0.99939004,Hamsapaksha,0.92416061,Samdamsha,0.91480128,Ardhachandran
+Alapadmam(1),Alapadmam_4.jpg,Alapadmam,Alapadmam,0.96291355,Padmakosha,0.95844467,Hamsasyam,0.94259055,UNCERTAIN
+Pathaka(1),Pathaka_316.jpg,Pathaka,Pathaka,0.99979251,Sarpasirsha,0.99457833,Ardhapathaka,0.99267337,Pathaka
+Simhamukham(1),Simhamukham_171.jpg,Simhamukham,Simhamukham,0.99923117,Tamarachudam,0.96821913,Suchi,0.96799616,Simhamukham
+Katakamukha_1,Katakamukha 1_435.jpg,Katakamukha,Katakamukha,0.99951005,Bramaram,0.98591322,Hamsapaksha,0.96671451,Katakamukha
+Sarpasirsha(1),Sarpasirsha_414.jpg,Sarpasirsha,Sarpasirsha,0.99955529,Pathaka,0.99232782,Aralam,0.99147433,Sarpasirsha
+Tamarachudam(1),Tamarachudam_112.jpg,Tamarachudam,Tamarachudam,0.99960420,Suchi,0.98204020,Kapith,0.97750694,Tamarachudam
+Mushti(1),Mushti_10.jpg,Mushti,Hamsapaksha,0.95659821,Simhamukham,0.94867963,Ardhachandran,0.94078688,UNCERTAIN
+Simhamukham(1),Simhamukham_317.jpg,Simhamukham,Simhamukham,0.99583463,Suchi,0.95791586,Bramaram,0.95411384,Simhamukham
+Padmakosha(1),Padmakosha_306.jpg,Padmakosha,Ardhachandran,0.97345915,Padmakosha,0.95263863,Chaturam,0.94485568,UNCERTAIN
+Katakamukha_1,Katakamukha 1_18.jpg,Katakamukha,Katakamukha,0.98398004,Bramaram,0.97613099,Kangulam,0.96350979,UNCERTAIN
+Mrigasirsha(1),Mrigasirsha_169.jpg,Mrigasirsha,Mrigasirsha,0.99992036,Hamsapaksha,0.99059438,Katakamukha,0.97441803,Mrigasirsha
+Sarpasirsha(1),Sarpasirsha_297.jpg,Sarpasirsha,Sarpasirsha,0.99983972,Pathaka,0.99485218,Aralam,0.98867879,Sarpasirsha
+Mayura(1),Mayura_13.jpg,Mayura,Mayura,0.99872942,Ardhapathaka,0.98466189,Aralam,0.98307111,Mayura
+Aralam(1),Aralam_591.jpg,Aralam,Aralam,0.99989943,Sarpasirsha,0.98167957,Pathaka,0.98159401,Aralam
+Simhamukham(1),Simhamukham_125.jpg,Simhamukham,Simhamukham,0.99550162,Mayura,0.95817779,Shukatundam,0.95141634,Simhamukham
+Kapith(1),Kapith_230.jpg,Kapith,Kapith,0.99148579,Mushti,0.98322692,Tamarachudam,0.98247462,Kapith
+Tamarachudam(1),Tamarachudam_300.jpg,Tamarachudam,Tamarachudam,0.98742622,Suchi,0.98042169,Kapith,0.97049006,UNCERTAIN
+Kangulam(1),Kangulam_265.jpg,Kangulam,Kangulam,0.99828476,Mukulam,0.98486292,Simhamukham,0.96378919,Kangulam
+Tamarachudam(1),Tamarachudam_248.jpg,Tamarachudam,Tamarachudam,0.99616388,Kapith,0.99447463,Mushti,0.97764097,Tamarachudam
+Padmakosha(1),Padmakosha_220.jpg,Padmakosha,Padmakosha,0.99993136,Alapadmam,0.97268355,Samdamsha,0.95674957,Padmakosha
+Katakamukha_1,Katakamukha 1_196.jpg,Katakamukha,Katakamukha,0.99882437,Simhamukham,0.96512556,Hamsapaksha,0.96448873,Katakamukha
+Shanka(1),Shanka _425.jpg,Samdamsha,Samdamsha,0.99991218,Pathaka,0.97620289,Sarpasirsha,0.97078725,Samdamsha
+Mukulam(1),Mukulam_540.jpg,Mukulam,Mukulam,0.99848348,Kangulam,0.98512554,Katakamukha,0.97865239,Mukulam
+Mrigasirsha(1),Mrigasirsha_242.jpg,Mrigasirsha,Mrigasirsha,0.99569358,Katakamukha,0.97476318,Hamsapaksha,0.95550871,Mrigasirsha
+Bramaram(1),Bramaram_130.jpg,Bramaram,Bramaram,0.99886025,Katakamukha,0.99420439,Hamsasyam,0.96792833,Bramaram
+Chaturam(1),Chaturam_465.jpg,Chaturam,Chaturam,0.99894822,Ardhachandran,0.97667647,Shukatundam,0.96500969,Chaturam
+Kapith(1),Kapith_234.jpg,Kapith,Kapith,0.99965727,Katakamukha,0.99129221,Tamarachudam,0.97848283,Kapith
+Bramaram(1),Bramaram_107.jpg,Bramaram,Bramaram,0.99941897,Katakamukha,0.95858743,Mayura,0.95840481,Bramaram
+Hamsasyam(1),Hamsasyam_433.jpg,Hamsasyam,Trishulam,0.95591817,Katrimukha,0.94013814,Simhamukham,0.93013583,UNCERTAIN
+Bramaram(1),Bramaram_359.jpg,Bramaram,Bramaram,0.99154935,Simhamukham,0.96644976,Katakamukha,0.94600573,Bramaram
+kapitha_2,Katakamukha 3_404.jpg,Katakamukha,Katakamukha,0.99679394,Simhamukham,0.96639928,Mrigasirsha,0.96410376,Katakamukha
+Simhamukham(1),Simhamukham_475.jpg,Simhamukham,Simhamukham,0.99705756,Mayura,0.97816372,Tamarachudam,0.97813041,Simhamukham
+Shanka(1),Shanka _133.jpg,Samdamsha,Samdamsha,0.99859806,Sikharam,0.97228635,Kapith,0.97086743,Samdamsha
+Sarpasirsha(1),Sarpasirsha_478.jpg,Sarpasirsha,Sarpasirsha,0.99827378,Pathaka,0.99055176,Tripathaka,0.98588805,Sarpasirsha
+Trishulam(1),Trishulam_395.jpg,Trishulam,Trishulam,0.99775371,Mayura,0.99121890,Katrimukha,0.98685516,Trishulam
+Padmakosha(1),Padmakosha_218.jpg,Padmakosha,Padmakosha,0.99630708,Hamsasyam,0.97760083,Aralam,0.96883421,Padmakosha
+Bramaram(1),Bramaram_178.jpg,Bramaram,Bramaram,0.96404006,Katakamukha,0.94690142,Suchi,0.92097179,UNCERTAIN
+Chaturam(1),Chaturam_21.jpg,Chaturam,Chaturam,0.99983056,Ardhachandran,0.96885032,Shukatundam,0.94977633,Chaturam
+Hamsasyam(1),Hamsasyam_105.jpg,Hamsasyam,Hamsasyam,0.98465407,Katakamukha,0.96009406,Ardhachandran,0.94892345,UNCERTAIN
+Sikharam(1),Sikharam_432.jpg,Sikharam,Sikharam,0.99961035,Mushti,0.97222282,Chandrakala,0.95910979,Sikharam
+Hamsapaksha(1),Hamsapaksha_364.jpg,Hamsapaksha,Mrigasirsha,0.98082244,Hamsapaksha,0.96423746,Mukulam,0.96125984,UNCERTAIN
+Katrimukha(1),Katrimukha_462.jpg,Katrimukha,Katrimukha,0.97911984,Simhamukham,0.96663325,Suchi,0.96066080,UNCERTAIN
+Padmakosha(1),Padmakosha_296.jpg,Padmakosha,Padmakosha,0.99985705,Alapadmam,0.96072658,Mukulam,0.95855084,Padmakosha
+Pathaka(1),Pathaka_236.jpg,Pathaka,Pathaka,0.99816191,Sarpasirsha,0.99475093,Tripathaka,0.99322089,Pathaka
+Sarpasirsha(1),Sarpasirsha_237.jpg,Sarpasirsha,Sarpasirsha,0.99983310,Pathaka,0.99504519,Tripathaka,0.99153046,Sarpasirsha
+Shanka(1),Shanka _239.jpg,Samdamsha,Samdamsha,0.99972876,Sarpasirsha,0.98646706,Pathaka,0.97074857,Samdamsha
+Ardhachandran(1),Ardhachandran_130.jpg,Ardhachandran,Ardhachandran,0.99980696,Shukatundam,0.96437158,Chandrakala,0.93500438,Ardhachandran
+Katakamukha_1,Katakamukha 1_420.jpg,Katakamukha,Katakamukha,0.99748476,Hamsasyam,0.98607318,Hamsapaksha,0.95480214,Katakamukha
+Shanka(1),Shanka _369.jpg,Samdamsha,Samdamsha,0.99926699,Kapith,0.97787335,Sikharam,0.97487826,Samdamsha
+Tamarachudam(1),Tamarachudam_296.jpg,Tamarachudam,Tamarachudam,0.99495162,Suchi,0.98254955,Kapith,0.97051572,Tamarachudam
+Tripathaka(1),Tripathaka_134.jpg,Tripathaka,Tripathaka,0.99986051,Mayura,0.99320705,Ardhapathaka,0.98560212,Tripathaka
+Katrimukha(1),Katrimukha_194.jpg,Katrimukha,Katrimukha,0.99956235,Tamarachudam,0.97395195,Katakamukha,0.97146884,Katrimukha
+Hamsapaksha(1),Hamsapaksha_401.jpg,Hamsapaksha,Hamsapaksha,0.97979381,Mukulam,0.95772468,Suchi,0.92716360,UNCERTAIN
+Hamsasyam(1),Hamsasyam_511.jpg,Hamsasyam,Hamsasyam,0.99984310,Aralam,0.99432226,Sarpasirsha,0.98889328,Hamsasyam
+Katakamukha_1,Katakamukha 1_369.jpg,Katakamukha,Katakamukha,0.99911804,Simhamukham,0.96759917,Bramaram,0.96521413,Katakamukha
+Simhamukham(1),Simhamukham_168.jpg,Simhamukham,Aralam,0.99387178,Hamsasyam,0.99113044,Simhamukham,0.98232935,Aralam
+Mayura(1),Mayura_107.jpg,Mayura,Mayura,0.99984061,Katrimukha,0.97541014,Tripathaka,0.97383711,Mayura
+Mayura(1),Mayura_426.jpg,Mayura,Mayura,0.99363337,Katrimukha,0.97242542,Aralam,0.96425597,Mayura
+Alapadmam(1),Alapadmam_206.jpg,Alapadmam,Alapadmam,0.99954308,Ardhapathaka,0.95836020,Shukatundam,0.95467354,Alapadmam
+Kapith(1),Kapith_474.jpg,Kapith,Kapith,0.99879611,Katakamukha,0.98033528,Tamarachudam,0.97863834,Kapith
+Katakamukha_1,Katakamukha 1_206.jpg,Katakamukha,Padmakosha,0.97905524,Hamsasyam,0.97132327,Samdamsha,0.96914085,UNCERTAIN
+Padmakosha(1),Padmakosha_242.jpg,Padmakosha,Padmakosha,0.99685841,Hamsasyam,0.97093111,Mayura,0.97036395,Padmakosha
+Ardhachandran(1),Ardhachandran_132.jpg,Ardhachandran,Ardhachandran,0.99979347,Simhamukham,0.98214841,Shukatundam,0.97606039,Ardhachandran
+Chaturam(1),Chaturam_10.jpg,Chaturam,Chaturam,0.99872072,Ardhachandran,0.93681290,Kangulam,0.91396359,Chaturam
+Hamsasyam(1),Hamsasyam_539.jpg,Hamsasyam,Hamsasyam,0.99962848,Aralam,0.99609686,Simhamukham,0.97931766,Hamsasyam
+Pathaka(1),Pathaka_122.jpg,Pathaka,Pathaka,0.99956504,Sarpasirsha,0.99735481,Tripathaka,0.99644813,Pathaka
+Hamsapaksha(1),Hamsapaksha_241.jpg,Hamsapaksha,Bramaram,0.94391607,Mrigasirsha,0.93135606,Mayura,0.92329798,UNCERTAIN
+Pathaka(1),Pathaka_117.jpg,Pathaka,Pathaka,0.99898788,Sarpasirsha,0.99424681,Tripathaka,0.99008436,Pathaka
+Aralam(1),Aralam_142.jpg,Aralam,Aralam,0.99836053,Mukulam,0.98710284,Tripathaka,0.97546033,Aralam
+Mayura(1),Mayura_324.jpg,Mayura,Mayura,0.99683354,Simhamukham,0.98598447,Ardhapathaka,0.98088306,Mayura
+Kangulam(1),Kangulam_25.jpg,Kangulam,Kangulam,0.99779295,Hamsasyam,0.97472695,Suchi,0.95774112,Kangulam
+Hamsasyam(1),Hamsasyam_274.jpg,Hamsasyam,Hamsasyam,0.99583146,Aralam,0.99122615,Pathaka,0.98188199,Hamsasyam
+Ardhachandran(1),Ardhachandran_313.jpg,Ardhachandran,Ardhachandran,0.99519637,Shukatundam,0.99206625,Hamsapaksha,0.97766484,Ardhachandran
+Trishulam(1),Trishulam_96.jpg,Trishulam,Trishulam,0.99630192,Mayura,0.96759865,Katrimukha,0.96517119,Trishulam
+Katrimukha(1),Katrimukha_321.jpg,Katrimukha,Katrimukha,0.99568577,Katakamukha,0.94752664,Kapith,0.93323745,Katrimukha
+Chaturam(1),Chaturam_404.jpg,Chaturam,Chaturam,0.99898248,Ardhachandran,0.93682714,Shukatundam,0.93221055,Chaturam
+Shanka(1),Shanka _63.jpg,Samdamsha,Samdamsha,0.99710567,Shukatundam,0.98642191,Ardhachandran,0.98560654,Samdamsha
+Kangulam(1),Kangulam_292.jpg,Kangulam,Katakamukha,0.95329704,Kangulam,0.93434709,Ardhapathaka,0.91103489,UNCERTAIN
+Sikharam(1),Sikharam_167.jpg,Sikharam,Sikharam,0.99978389,Samdamsha,0.97196642,Chandrakala,0.96752557,Sikharam
+Sikharam(1),Sikharam_266.jpg,Sikharam,Sikharam,0.99964067,Mushti,0.96302684,Chandrakala,0.94638017,Sikharam
+Katrimukha(1),Katrimukha_558.jpg,Katrimukha,Katrimukha,0.97946910,Bramaram,0.97170081,Ardhapathaka,0.96900419,UNCERTAIN
+Aralam(1),Aralam_526.jpg,Aralam,Aralam,0.99795205,Pathaka,0.98097028,Sarpasirsha,0.98079909,Aralam
+Bramaram(1),Bramaram_244.jpg,Bramaram,Bramaram,0.99959580,Katakamukha,0.98186504,Aralam,0.96562498,Bramaram
+Shukatundam(1),Shukatundam_400.jpg,Shukatundam,Shukatundam,0.99897564,Tripathaka,0.99180814,Ardhapathaka,0.99060284,Shukatundam
+Ardhachandran(1),Ardhachandran_23.jpg,Ardhachandran,Ardhachandran,0.99136690,Shukatundam,0.98247339,Mukulam,0.96125137,Ardhachandran
+Shanka(1),Shanka _41.jpg,Samdamsha,Samdamsha,0.99867967,Sikharam,0.98288215,Kapith,0.97793348,Samdamsha
+kapitha_2,Katakamukha 3_101.jpg,Katakamukha,Katakamukha,0.99971239,Tripathaka,0.96299505,Ardhapathaka,0.95834202,Katakamukha
+Aralam(1),Aralam_494.jpg,Aralam,Aralam,0.99906388,Shukatundam,0.99055154,Pathaka,0.98492714,Aralam
+kapitha_2,Katakamukha 3_334.jpg,Katakamukha,Katakamukha,0.99970526,Kapith,0.98692390,Sarpasirsha,0.97251883,Katakamukha
+Suchi(1),Suchi_13.jpg,Suchi,Suchi,0.98890997,Kapith,0.97244587,Tamarachudam,0.95726082,UNCERTAIN
+Hamsasyam(1),Hamsasyam_145.jpg,Hamsasyam,Hamsasyam,0.99951586,Aralam,0.99321209,Sarpasirsha,0.98674660,Hamsasyam
+Mushti(1),Mushti_133.jpg,Mushti,Mushti,0.99959997,Sikharam,0.98557376,Suchi,0.96680905,Mushti
+Pathaka(1),Pathaka_192.jpg,Pathaka,Pathaka,0.99984321,Tripathaka,0.99547091,Sarpasirsha,0.99336784,Pathaka
+Hamsasyam(1),Hamsasyam_86.jpg,Hamsasyam,Hamsasyam,0.99989429,Aralam,0.96348826,Alapadmam,0.95292884,Hamsasyam
+Katrimukha(1),Katrimukha_174.jpg,Katrimukha,Katrimukha,0.99835167,Tamarachudam,0.98895315,Trishulam,0.98689578,Katrimukha
+Trishulam(1),Trishulam_252.jpg,Trishulam,Trishulam,0.99966713,Pathaka,0.98219300,Mayura,0.98146317,Trishulam
+Ardhapathaka(1),Ardhapathaka_557.jpg,Ardhapathaka,Tripathaka,0.99211179,Ardhapathaka,0.98981050,Pathaka,0.97518332,Tripathaka
+Suchi(1),Suchi_160.jpg,Suchi,Suchi,0.99627528,Tamarachudam,0.97488939,Mayura,0.96711806,Suchi
+Ardhachandran(1),Ardhachandran_222.jpg,Ardhachandran,Ardhachandran,0.99961047,Chandrakala,0.96375080,Shukatundam,0.96141583,Ardhachandran
+Suchi(1),Suchi_119.jpg,Suchi,Suchi,0.99892882,Kangulam,0.94642482,Simhamukham,0.93100031,Suchi
+kapitha_2,Katakamukha 3_468.jpg,Katakamukha,Katakamukha,0.99798719,Mukulam,0.98677284,Kangulam,0.97929001,Katakamukha
+Kapith(1),Kapith_192.jpg,Kapith,Katakamukha,0.99588530,Kapith,0.99531944,Sarpasirsha,0.97421184,Katakamukha
+Sarpasirsha(1),Sarpasirsha_193.jpg,Sarpasirsha,Sarpasirsha,0.99994005,Pathaka,0.99641435,Aralam,0.99248008,Sarpasirsha
+Mayura(1),Mayura_100.jpg,Mayura,Mayura,0.99963585,Tripathaka,0.98425278,Katrimukha,0.98108066,Mayura
+Mushti(1),Mushti_248.jpg,Mushti,Mushti,0.99988714,Sikharam,0.98844082,Suchi,0.96858348,Mushti
+Mukulam(1),Mukulam_195.jpg,Mukulam,Kapith,0.72084084,Chaturam,0.66927980,Simhamukham,0.59303506,UNCERTAIN
+Chandrakala(1),Chandrakala_118.jpg,Chandrakala,Chandrakala,0.99297632,Sikharam,0.96082163,Ardhachandran,0.94838874,Chandrakala
+Simhamukham(1),Simhamukham_422.jpg,Simhamukham,Simhamukham,0.99681166,Mayura,0.97864566,Tamarachudam,0.97519574,Simhamukham
+Katakamukha_2,Katakamukha 2_122.jpg,Katakamukha,Katakamukha,0.99967668,Ardhapathaka,0.97261205,Kapith,0.97236409,Katakamukha
+Suchi(1),Suchi_218.jpg,Suchi,Suchi,0.99937916,Chandrakala,0.95915922,Mushti,0.95201227,Suchi
+Shanka(1),Shanka _400.jpg,Samdamsha,Samdamsha,0.99762401,Kapith,0.97021581,Padmakosha,0.96903887,Samdamsha
+Padmakosha(1),Padmakosha_388.jpg,Padmakosha,Padmakosha,0.97836688,Alapadmam,0.97814559,Chaturam,0.95741219,UNCERTAIN
+Kangulam(1),Kangulam_34.jpg,Kangulam,Kangulam,0.98006238,Bramaram,0.94399341,Mukulam,0.92773719,UNCERTAIN
+Alapadmam(1),Alapadmam_157.jpg,Alapadmam,Alapadmam,0.97414901,Hamsasyam,0.96423336,Tripathaka,0.92790251,UNCERTAIN
+Trishulam(1),Trishulam_258.jpg,Trishulam,Trishulam,0.99578764,Alapadmam,0.95375543,Mayura,0.94293468,Trishulam
+kapitha_2,Katakamukha 3_194.jpg,Katakamukha,Bramaram,0.97995615,Hamsasyam,0.97693099,Aralam,0.97671210,UNCERTAIN
+Tripathaka(1),Tripathaka_54.jpg,Tripathaka,Ardhapathaka,0.99639610,Sarpasirsha,0.98718003,Tripathaka,0.97845805,Ardhapathaka
+Simhamukham(1),Simhamukham_60.jpg,Simhamukham,Mayura,0.97081174,Simhamukham,0.96675882,Mrigasirsha,0.95218955,UNCERTAIN
+Trishulam(1),Trishulam_176.jpg,Trishulam,Trishulam,0.99789839,Mayura,0.97295859,Pathaka,0.97000965,Trishulam
+Shanka(1),Shanka _56.jpg,Samdamsha,Samdamsha,0.99982973,Sarpasirsha,0.98564536,Pathaka,0.98214775,Samdamsha
+Katrimukha(1),Katrimukha_118.jpg,Katrimukha,Katrimukha,0.98642790,Ardhapathaka,0.98268224,Mayura,0.97945394,UNCERTAIN
+Aralam(1),Aralam_415.jpg,Aralam,Aralam,0.99901862,Hamsasyam,0.98463400,Shukatundam,0.97959964,Aralam
+Chandrakala(1),Chandrakala_409.jpg,Chandrakala,Chandrakala,0.99858185,Suchi,0.94889643,Sikharam,0.94493137,Chandrakala
+Katakamukha_2,Katakamukha 2_375.jpg,Katakamukha,Katakamukha,0.99981819,Ardhapathaka,0.97311739,Kapith,0.97057629,Katakamukha
+Sikharam(1),Sikharam_100.jpg,Sikharam,Sikharam,0.99978016,Mushti,0.98399928,Chandrakala,0.95432887,Sikharam
+Shukatundam(1),Shukatundam_226.jpg,Shukatundam,Shukatundam,0.99847538,Sarpasirsha,0.97977897,Tripathaka,0.97638365,Shukatundam
+Sikharam(1),Sikharam_418.jpg,Sikharam,Sikharam,0.99926852,Mushti,0.97223212,Chandrakala,0.95729712,Sikharam
+Hamsasyam(1),Hamsasyam_258.jpg,Hamsasyam,Hamsasyam,0.99976937,Aralam,0.99452500,Sarpasirsha,0.98937732,Hamsasyam
+Ardhapathaka(1),Ardhapathaka_123.jpg,Ardhapathaka,Ardhapathaka,0.99757550,Tripathaka,0.99585389,Shukatundam,0.98635699,Ardhapathaka
+Tamarachudam(1),Tamarachudam_337.jpg,Tamarachudam,Tamarachudam,0.99918580,Suchi,0.98585656,Kapith,0.97832634,Tamarachudam
+Sarpasirsha(1),Sarpasirsha_267.jpg,Sarpasirsha,Sarpasirsha,0.99974963,Pathaka,0.99680482,Tripathaka,0.99560728,Sarpasirsha
+Shanka(1),Shanka _622.jpg,Samdamsha,Samdamsha,0.99956810,Sarpasirsha,0.98437526,Pathaka,0.97933940,Samdamsha
+Katakamukha_2,Katakamukha 2_88.jpg,Katakamukha,Katakamukha,0.99970103,Kapith,0.98876211,Sarpasirsha,0.98349851,Katakamukha
+Alapadmam(1),Alapadmam_278.jpg,Alapadmam,Alapadmam,0.99787702,Mukulam,0.93725983,Padmakosha,0.93207968,Alapadmam
+Pathaka(1),Pathaka_546.jpg,Pathaka,Pathaka,0.99767448,Sarpasirsha,0.99497590,Tripathaka,0.99458540,Pathaka
+Mrigasirsha(1),Mrigasirsha_448.jpg,Mrigasirsha,Mrigasirsha,0.96455781,Katakamukha,0.95474962,Hamsapaksha,0.95415737,UNCERTAIN
+Kangulam(1),Kangulam_23.jpg,Kangulam,Bramaram,0.96575459,Hamsasyam,0.94224495,Katrimukha,0.93475331,UNCERTAIN
+Shanka(1),Shanka _126.jpg,Samdamsha,Samdamsha,0.99912164,Pathaka,0.98767506,Trishulam,0.98488209,Samdamsha
+Sikharam(1),Sikharam_341.jpg,Sikharam,Sikharam,0.99921604,Mushti,0.98088389,Chandrakala,0.95068992,Sikharam
+Shanka(1),Shanka _180.jpg,Samdamsha,Samdamsha,0.99847453,Kapith,0.97001747,Sikharam,0.95634950,Samdamsha
+Mushti(1),Mushti_384.jpg,Mushti,Mushti,0.99455448,Sikharam,0.98641056,Suchi,0.97385805,Mushti
+Chaturam(1),Chaturam_224.jpg,Chaturam,Chaturam,0.99993528,Ardhachandran,0.95640023,Padmakosha,0.94753740,Chaturam
+Alapadmam(1),Alapadmam_483.jpg,Alapadmam,Alapadmam,0.96117460,Ardhachandran,0.94406830,Mukulam,0.92053262,UNCERTAIN
+Tripathaka(1),Tripathaka_118.jpg,Tripathaka,Tripathaka,0.99650861,Ardhapathaka,0.98921530,Shukatundam,0.98471690,Tripathaka
+Hamsasyam(1),Hamsasyam_495.jpg,Hamsasyam,Hamsasyam,0.99932193,Aralam,0.99398241,Ardhapathaka,0.97892666,Hamsasyam
+Chaturam(1),Chaturam_97.jpg,Chaturam,Chaturam,0.99916508,Ardhachandran,0.98546093,Shukatundam,0.96936124,Chaturam
+Ardhachandran(1),Ardhachandran_251.jpg,Ardhachandran,Ardhachandran,0.99896420,Shukatundam,0.93987513,Chandrakala,0.93425570,Ardhachandran
+Aralam(1),Aralam_260.jpg,Aralam,Hamsasyam,0.99029582,Simhamukham,0.98847967,Shukatundam,0.98558352,Hamsasyam
+Pathaka(1),Pathaka_448.jpg,Pathaka,Pathaka,0.99942966,Sarpasirsha,0.99745946,Tripathaka,0.99295030,Pathaka
+Katakamukha_2,Katakamukha 2_144.jpg,Katakamukha,Katakamukha,0.99584068,Ardhapathaka,0.97540175,Kapith,0.97206727,Katakamukha
+Hamsasyam(1),Hamsasyam_560.jpg,Hamsasyam,Hamsasyam,0.99567257,Aralam,0.99105985,Shukatundam,0.97332261,Hamsasyam
+Tripathaka(1),Tripathaka_318.jpg,Tripathaka,Tripathaka,0.99874856,Mayura,0.98993500,Ardhapathaka,0.98978357,Tripathaka
+Mayura(1),Mayura_472.jpg,Mayura,Mayura,0.99394854,Tamarachudam,0.97182882,Simhamukham,0.96410815,Mayura
+Trishulam(1),Trishulam_446.jpg,Trishulam,Trishulam,0.99801558,Mayura,0.98791514,Katrimukha,0.98415223,Trishulam
+Shanka(1),Shanka _484.jpg,Samdamsha,Samdamsha,0.99927982,Pathaka,0.97882984,Sarpasirsha,0.97460455,Samdamsha
+Aralam(1),Aralam_603.jpg,Aralam,Aralam,0.99796415,Shukatundam,0.98672015,Hamsasyam,0.97992520,Aralam
+Simhamukham(1),Simhamukham_140.jpg,Simhamukham,Simhamukham,0.99786126,Tamarachudam,0.98337132,Katakamukha,0.98011946,Simhamukham
+Trishulam(1),Trishulam_72.jpg,Trishulam,Trishulam,0.99746098,Mayura,0.95285915,Katrimukha,0.95235200,Trishulam
+Tripathaka(1),Tripathaka_422.jpg,Tripathaka,Tripathaka,0.99995281,Mayura,0.99355213,Ardhapathaka,0.98575660,Tripathaka
+Sarpasirsha(1),Sarpasirsha_219.jpg,Sarpasirsha,Sarpasirsha,0.99803588,Pathaka,0.99673861,Tripathaka,0.99224426,Sarpasirsha
+Katrimukha(1),Katrimukha_135.jpg,Katrimukha,Katrimukha,0.98925209,Shukatundam,0.92562266,Padmakosha,0.91466427,UNCERTAIN
+Mayura(1),Mayura_174.jpg,Mayura,Mayura,0.99421767,Simhamukham,0.99104187,Katrimukha,0.98870712,Mayura
+Kangulam(1),Kangulam_176.jpg,Kangulam,Kangulam,0.99892422,Katakamukha,0.97285522,Mukulam,0.97097609,Kangulam
+Sikharam(1),Sikharam_0.jpg,Sikharam,Sikharam,0.99810511,Chandrakala,0.96012852,Samdamsha,0.93306567,Sikharam
+kapitha_2,Katakamukha 3_299.jpg,Katakamukha,Katakamukha,0.99283535,Kapith,0.97239021,Mrigasirsha,0.96899978,Katakamukha
+Tamarachudam(1),Tamarachudam_147.jpg,Tamarachudam,Suchi,0.95187442,Tamarachudam,0.94160147,Simhamukham,0.93250446,UNCERTAIN
+Chandrakala(1),Chandrakala_400.jpg,Chandrakala,Chandrakala,0.99934293,Katakamukha,0.94744424,Sikharam,0.94444014,Chandrakala
+Tamarachudam(1),Tamarachudam_6.jpg,Tamarachudam,Tamarachudam,0.99282043,Suchi,0.97562632,Kapith,0.96167666,Tamarachudam
+Hamsapaksha(1),Hamsapaksha_114.jpg,Hamsapaksha,Hamsapaksha,0.99562732,Katakamukha,0.96950893,Mrigasirsha,0.96550301,Hamsapaksha
+Kangulam(1),Kangulam_221.jpg,Kangulam,Kangulam,0.99932535,Mukulam,0.98190370,Simhamukham,0.98023077,Kangulam
+Pathaka(1),Pathaka_310.jpg,Pathaka,Pathaka,0.99969003,Shukatundam,0.99112339,Sarpasirsha,0.98980162,Pathaka
+Padmakosha(1),Padmakosha_111.jpg,Padmakosha,Padmakosha,0.99423318,Alapadmam,0.97150284,Mukulam,0.97041193,Padmakosha
+Mukulam(1),Mukulam_5.jpg,Mukulam,Katakamukha,0.97911321,Hamsapaksha,0.95894567,Hamsasyam,0.94693534,UNCERTAIN
+Aralam(1),Aralam_144.jpg,Aralam,Katakamukha,0.96285517,Hamsapaksha,0.96276459,Ardhachandran,0.94621402,UNCERTAIN
+Katakamukha_1,Katakamukha 1_490.jpg,Katakamukha,Katakamukha,0.97320299,Hamsapaksha,0.93468315,Mrigasirsha,0.93054311,UNCERTAIN
+Ardhapathaka(1),Ardhapathaka_117.jpg,Ardhapathaka,Ardhapathaka,0.99944386,Tripathaka,0.98316569,Mayura,0.98126335,Ardhapathaka
+Tamarachudam(1),Tamarachudam_190.jpg,Tamarachudam,Tamarachudam,0.99863281,Suchi,0.99416355,Kapith,0.96227462,Tamarachudam
+Shukatundam(1),Shukatundam_302.jpg,Shukatundam,Shukatundam,0.99909801,Tripathaka,0.98845294,Ardhapathaka,0.98591520,Shukatundam
+Trishulam(1),Trishulam_169.jpg,Trishulam,Trishulam,0.99943613,Katrimukha,0.97662486,Mayura,0.97460865,Trishulam
+Shanka(1),Shanka _390.jpg,Samdamsha,Samdamsha,0.99508775,Mukulam,0.97136921,Tripathaka,0.96462695,Samdamsha
+Simhamukham(1),Simhamukham_225.jpg,Simhamukham,Simhamukham,0.99947808,Mayura,0.98811879,Suchi,0.97748432,Simhamukham
+Mushti(1),Mushti_329.jpg,Mushti,Mushti,0.99961567,Tamarachudam,0.96355423,Kapith,0.96096689,Mushti
+kapitha_2,Katakamukha 3_313.jpg,Katakamukha,Katakamukha,0.99653403,Mukulam,0.97454083,Hamsapaksha,0.97220956,Katakamukha
+Mayura(1),Mayura_39.jpg,Mayura,Kangulam,0.98088290,Ardhapathaka,0.97535362,Mayura,0.97075110,UNCERTAIN
+Ardhapathaka(1),Ardhapathaka_237.jpg,Ardhapathaka,Tripathaka,0.99148252,Ardhapathaka,0.98475773,Sarpasirsha,0.98260634,Tripathaka
+Sikharam(1),Sikharam_274.jpg,Sikharam,Sikharam,0.99988399,Tamarachudam,0.96409969,Chandrakala,0.92708367,Sikharam
+Chandrakala(1),Chandrakala_83.jpg,Chandrakala,Chandrakala,0.99378646,Samdamsha,0.95722892,Sikharam,0.95526873,Chandrakala
+Suchi(1),Suchi_35.jpg,Suchi,Suchi,0.99962571,Tamarachudam,0.98693443,Katrimukha,0.97426636,Suchi
+Bramaram(1),Bramaram_134.jpg,Bramaram,Bramaram,0.99752261,Katakamukha,0.98312869,Tamarachudam,0.95963543,Bramaram
+Kapith(1),Kapith_406.jpg,Kapith,Kapith,0.99673187,Katakamukha,0.97502276,Tamarachudam,0.97340715,Kapith
+Shanka(1),Shanka _168.jpg,Samdamsha,Samdamsha,0.99940859,Kapith,0.96692273,Sikharam,0.96266333,Samdamsha
+Katrimukha(1),Katrimukha_67.jpg,Katrimukha,Katrimukha,0.99935403,Mayura,0.98604422,Trishulam,0.98271685,Katrimukha
+Trishulam(1),Trishulam_285.jpg,Trishulam,Trishulam,0.99957813,Katrimukha,0.97213087,Padmakosha,0.97103397,Trishulam
+Sarpasirsha(1),Sarpasirsha_276.jpg,Sarpasirsha,Sarpasirsha,0.99973817,Pathaka,0.98723470,Ardhapathaka,0.98010457,Sarpasirsha
+Alapadmam(1),Alapadmam_372.jpg,Alapadmam,Alapadmam,0.99665492,Padmakosha,0.94611069,Chaturam,0.94059668,Alapadmam
+Padmakosha(1),Padmakosha_182.jpg,Padmakosha,Padmakosha,0.98302029,Hamsasyam,0.97745918,Mayura,0.96689477,UNCERTAIN
+Mukulam(1),Mukulam_335.jpg,Mukulam,Mukulam,0.99893137,Simhamukham,0.96133752,Kangulam,0.93519234,Mukulam
+Katakamukha_2,Katakamukha 2_459.jpg,Katakamukha,Katakamukha,0.99504888,Kapith,0.98214576,Shukatundam,0.97558097,Katakamukha
+Ardhachandran(1),Ardhachandran_147.jpg,Ardhachandran,Ardhachandran,0.99848535,Simhamukham,0.98291445,Shukatundam,0.97694255,Ardhachandran
+Bramaram(1),Bramaram_180.jpg,Bramaram,Bramaram,0.99799109,Katakamukha,0.98112473,Hamsapaksha,0.95030157,Bramaram
+Shanka(1),Shanka _18.jpg,Samdamsha,Samdamsha,0.99875800,Sarpasirsha,0.98186256,Pathaka,0.98084600,Samdamsha
+Padmakosha(1),Padmakosha_158.jpg,Padmakosha,Padmakosha,0.99795573,Mayura,0.97221136,Katakamukha,0.96278300,Padmakosha
+Shukatundam(1),Shukatundam_427.jpg,Shukatundam,Shukatundam,0.99856675,Padmakosha,0.98501210,Aralam,0.98301473,Shukatundam
+Kapith(1),Kapith_485.jpg,Kapith,Kapith,0.99810272,Katakamukha,0.99361474,Sarpasirsha,0.97035519,Kapith
+Shukatundam(1),Shukatundam_147.jpg,Shukatundam,Shukatundam,0.99990168,Aralam,0.97403787,Mayura,0.96762971,Shukatundam
+Mayura(1),Mayura_117.jpg,Mayura,Mayura,0.99857425,Tripathaka,0.97792634,Ardhapathaka,0.97748971,Mayura
+Aralam(1),Aralam_43.jpg,Aralam,Aralam,0.99963591,Mukulam,0.97055293,Hamsapaksha,0.96730731,Aralam
+Mrigasirsha(1),Mrigasirsha_468.jpg,Mrigasirsha,Mrigasirsha,0.99897454,Hamsapaksha,0.98231275,Katakamukha,0.95519047,Mrigasirsha
+Simhamukham(1),Simhamukham_326.jpg,Simhamukham,Simhamukham,0.99821460,Tamarachudam,0.98040652,Mayura,0.97395774,Simhamukham
+Shukatundam(1),Shukatundam_523.jpg,Shukatundam,Shukatundam,0.99622873,Padmakosha,0.98404854,Aralam,0.98133875,Shukatundam
+Trishulam(1),Trishulam_61.jpg,Trishulam,Trishulam,0.99913819,Mayura,0.98907647,Samdamsha,0.97602870,Trishulam
+Mayura(1),Mayura_88.jpg,Mayura,Kangulam,0.98566983,Ardhapathaka,0.97875826,Trishulam,0.96264415,UNCERTAIN
+Ardhapathaka(1),Ardhapathaka_93.jpg,Ardhapathaka,Ardhapathaka,0.99956228,Katrimukha,0.98746451,Mayura,0.97365635,Ardhapathaka
+Mukulam(1),Mukulam_352.jpg,Mukulam,Mukulam,0.99910373,Katakamukha,0.98296784,Katrimukha,0.98241952,Mukulam
+Shukatundam(1),Shukatundam_431.jpg,Shukatundam,Aralam,0.90908803,Hamsasyam,0.89187919,Kangulam,0.87394655,UNCERTAIN
+Sarpasirsha(1),Sarpasirsha_205.jpg,Sarpasirsha,Sarpasirsha,0.99957987,Tripathaka,0.98496933,Pathaka,0.98445206,Sarpasirsha
+Katrimukha(1),Katrimukha_201.jpg,Katrimukha,Katrimukha,0.98617290,Tamarachudam,0.98081407,Trishulam,0.97803845,UNCERTAIN
+Tamarachudam(1),Tamarachudam_46.jpg,Tamarachudam,Tamarachudam,0.99967033,Suchi,0.98153202,Katrimukha,0.98135275,Tamarachudam
+Mushti(1),Mushti_166.jpg,Mushti,Mushti,0.99990504,Sikharam,0.95665641,Suchi,0.95213852,Mushti
+Trishulam(1),Trishulam_30.jpg,Trishulam,Trishulam,0.99950319,Katrimukha,0.99098883,Mayura,0.98625965,Trishulam
+Chaturam(1),Chaturam_33.jpg,Chaturam,Chaturam,0.99939136,Padmakosha,0.96698866,Alapadmam,0.95487535,Chaturam
+Pathaka(1),Pathaka_51.jpg,Pathaka,Ardhapathaka,0.96709028,Kapith,0.96019437,Sarpasirsha,0.95571748,UNCERTAIN
+Simhamukham(1),Simhamukham_54.jpg,Simhamukham,Simhamukham,0.99765827,Shukatundam,0.98190936,Tamarachudam,0.97736769,Simhamukham
+Aralam(1),Aralam_29.jpg,Aralam,Aralam,0.99983073,Shukatundam,0.99047594,Sarpasirsha,0.98888234,Aralam
+Kapith(1),Kapith_326.jpg,Kapith,Kapith,0.99860972,Tamarachudam,0.97405876,Suchi,0.97254439,Kapith
+Mushti(1),Mushti_265.jpg,Mushti,Mushti,0.99748972,Samdamsha,0.92850357,Sikharam,0.92094188,Mushti
+Shanka(1),Shanka _160.jpg,Samdamsha,Samdamsha,0.99958690,Ardhachandran,0.96858743,Mukulam,0.96058111,Samdamsha
+Shanka(1),Shanka _232.jpg,Samdamsha,Samdamsha,0.99971417,Sarpasirsha,0.98743923,Pathaka,0.98185772,Samdamsha
+Aralam(1),Aralam_222.jpg,Aralam,Aralam,0.99924031,Hamsasyam,0.99470116,Sarpasirsha,0.99041312,Aralam
+Shanka(1),Shanka _42.jpg,Samdamsha,Samdamsha,0.99414996,Sarpasirsha,0.96907433,Tripathaka,0.95752788,Samdamsha
+Pathaka(1),Pathaka_111.jpg,Pathaka,Pathaka,0.99846256,Sarpasirsha,0.99746988,Tripathaka,0.99577455,Pathaka
+Mushti(1),Mushti_478.jpg,Mushti,Mushti,0.99940636,Suchi,0.96219343,Sikharam,0.95248765,Mushti
+Tripathaka(1),Tripathaka_155.jpg,Tripathaka,Tripathaka,0.99957471,Pathaka,0.99599364,Sarpasirsha,0.99408894,Tripathaka
+Sarpasirsha(1),Sarpasirsha_128.jpg,Sarpasirsha,Sarpasirsha,0.99395806,Samdamsha,0.98207941,Katakamukha,0.97764493,Sarpasirsha
+Katakamukha_2,Katakamukha 2_349.jpg,Katakamukha,Katakamukha,0.99975902,Kapith,0.97994202,Shukatundam,0.97244509,Katakamukha
+Chaturam(1),Chaturam_215.jpg,Chaturam,Chaturam,0.99669976,Ardhachandran,0.93500401,Kangulam,0.93232054,Chaturam
+kapitha_2,Katakamukha 3_169.jpg,Katakamukha,Katakamukha,0.99947851,Hamsapaksha,0.97386849,Mukulam,0.97006204,Katakamukha
+Tamarachudam(1),Tamarachudam_67.jpg,Tamarachudam,Tamarachudam,0.99285841,Sikharam,0.98471364,Mushti,0.94760220,Tamarachudam
+Katrimukha(1),Katrimukha_488.jpg,Katrimukha,Katrimukha,0.94689330,Tamarachudam,0.92788068,Padmakosha,0.89675208,UNCERTAIN
+Chaturam(1),Chaturam_22.jpg,Chaturam,Chaturam,0.99643683,Alapadmam,0.93901258,Ardhachandran,0.92037845,Chaturam
+Hamsasyam(1),Hamsasyam_107.jpg,Hamsasyam,Hamsasyam,0.99967026,Aralam,0.96425705,Alapadmam,0.95734202,Hamsasyam
+Mushti(1),Mushti_131.jpg,Mushti,Mushti,0.99937631,Suchi,0.96428124,Sikharam,0.95306213,Mushti
+Katrimukha(1),Katrimukha_32.jpg,Katrimukha,Katrimukha,0.99763000,Aralam,0.98595437,Mayura,0.98264447,Katrimukha
+Pathaka(1),Pathaka_106.jpg,Pathaka,Tripathaka,0.98953735,Shukatundam,0.97341452,Trishulam,0.96985630,UNCERTAIN
+Sarpasirsha(1),Sarpasirsha_401.jpg,Sarpasirsha,Sarpasirsha,0.99970347,Pathaka,0.99179972,Tripathaka,0.98913263,Sarpasirsha
+Hamsasyam(1),Hamsasyam_372.jpg,Hamsasyam,Hamsasyam,0.99926474,Aralam,0.99391479,Katakamukha,0.97947170,Hamsasyam
+Kangulam(1),Kangulam_136.jpg,Kangulam,Kangulam,0.99978017,Mukulam,0.98882623,Katakamukha,0.97831736,Kangulam
+Tamarachudam(1),Tamarachudam_357.jpg,Tamarachudam,Tamarachudam,0.99925298,Suchi,0.99142838,Kapith,0.98542522,Tamarachudam
+Katrimukha(1),Katrimukha_237.jpg,Katrimukha,Trishulam,0.95320586,Chaturam,0.92206490,Padmakosha,0.91494575,UNCERTAIN
+Shanka(1),Shanka _409.jpg,Samdamsha,Samdamsha,0.99821096,Kapith,0.98516800,Sikharam,0.98503288,Samdamsha
+Suchi(1),Suchi_333.jpg,Suchi,Suchi,0.99887049,Tamarachudam,0.96652860,Simhamukham,0.95641549,Suchi
+Kangulam(1),Kangulam_146.jpg,Kangulam,Kangulam,0.99518342,Hamsasyam,0.95492072,Alapadmam,0.95064354,Kangulam
+Tamarachudam(1),Tamarachudam_415.jpg,Tamarachudam,Tamarachudam,0.99944401,Kapith,0.99008180,Katakamukha,0.97774949,Tamarachudam
+Chandrakala(1),Chandrakala_425.jpg,Chandrakala,Chandrakala,0.99968770,Sikharam,0.97059124,Ardhachandran,0.96505268,Chandrakala
+Sarpasirsha(1),Sarpasirsha_9.jpg,Sarpasirsha,Sarpasirsha,0.99939899,Pathaka,0.98825954,Katakamukha,0.98552091,Sarpasirsha
+Mrigasirsha(1),Mrigasirsha_353.jpg,Mrigasirsha,Mrigasirsha,0.98494061,Hamsapaksha,0.98243609,Katakamukha,0.96366284,UNCERTAIN
+Suchi(1),Suchi_212.jpg,Suchi,Suchi,0.99872385,Chandrakala,0.94618091,Mushti,0.93673466,Suchi
+Katakamukha_1,Katakamukha 1_275.jpg,Katakamukha,Katakamukha,0.99946294,Bramaram,0.98005143,Simhamukham,0.96532223,Katakamukha
+Kapith(1),Kapith_2.jpg,Kapith,Kapith,0.99959854,Tamarachudam,0.97794814,Suchi,0.97648409,Kapith
+Kapith(1),Kapith_167.jpg,Kapith,Kapith,0.99040608,Tamarachudam,0.97400551,Mushti,0.97001483,Kapith
+Hamsapaksha(1),Hamsapaksha_112.jpg,Hamsapaksha,Hamsapaksha,0.99149063,Mrigasirsha,0.98798201,Katakamukha,0.96610379,Hamsapaksha
+Kangulam(1),Kangulam_400.jpg,Kangulam,Kangulam,0.99925959,Bramaram,0.97988359,Mukulam,0.97003501,Kangulam
+Hamsapaksha(1),Hamsapaksha_182.jpg,Hamsapaksha,Hamsapaksha,0.99138939,Simhamukham,0.94846066,Alapadmam,0.91427718,Hamsapaksha
+Sikharam(1),Sikharam_160.jpg,Sikharam,Sikharam,0.99987780,Mushti,0.97231368,Chandrakala,0.95782517,Sikharam
+Kapith(1),Kapith_340.jpg,Kapith,Kapith,0.99939793,Tamarachudam,0.98401240,Katakamukha,0.97257567,Kapith
+Shanka(1),Shanka _213.jpg,Samdamsha,Samdamsha,0.99960315,Sarpasirsha,0.98552218,Pathaka,0.96733856,Samdamsha
+Sikharam(1),Sikharam_286.jpg,Sikharam,Sikharam,0.99596582,Kapith,0.97580828,Samdamsha,0.97189032,Sikharam
+Tamarachudam(1),Tamarachudam_306.jpg,Tamarachudam,Tamarachudam,0.99935247,Suchi,0.98232880,Simhamukham,0.98024152,Tamarachudam
+Kapith(1),Kapith_551.jpg,Kapith,Kapith,0.99989522,Suchi,0.97619007,Tamarachudam,0.97370732,Kapith
+Mrigasirsha(1),Mrigasirsha_223.jpg,Mrigasirsha,Mrigasirsha,0.99906397,Hamsapaksha,0.98749041,Katakamukha,0.97945386,Mrigasirsha
+Shanka(1),Shanka _14.jpg,Samdamsha,Samdamsha,0.99941303,Pathaka,0.98122593,Shukatundam,0.97557851,Samdamsha
+Ardhapathaka(1),Ardhapathaka_502.jpg,Ardhapathaka,Ardhapathaka,0.99832176,Tripathaka,0.99594728,Pathaka,0.98922289,Ardhapathaka
+Hamsasyam(1),Hamsasyam_438.jpg,Hamsasyam,Hamsasyam,0.99736071,Trishulam,0.97057384,Pathaka,0.94322865,Hamsasyam
+Chaturam(1),Chaturam_317.jpg,Chaturam,Chaturam,0.99847642,Ardhachandran,0.87813011,Suchi,0.86053849,Chaturam
+Aralam(1),Aralam_71.jpg,Aralam,Aralam,0.99941191,Sarpasirsha,0.98639978,Pathaka,0.98562678,Aralam
+Aralam(1),Aralam_18.jpg,Aralam,Aralam,0.99978181,Hamsasyam,0.99520410,Sarpasirsha,0.99133585,Aralam
+Mukulam(1),Mukulam_268.jpg,Mukulam,Mukulam,0.99978228,Padmakosha,0.97326173,Alapadmam,0.96836110,Mukulam
+Padmakosha(1),Padmakosha_63.jpg,Padmakosha,Padmakosha,0.99716071,Mukulam,0.97689120,Alapadmam,0.96238833,Padmakosha
+Mayura(1),Mayura_264.jpg,Mayura,Mayura,0.99951789,Suchi,0.97333536,Katrimukha,0.97208868,Mayura
+Suchi(1),Suchi_235.jpg,Suchi,Suchi,0.99961226,Tamarachudam,0.98640734,Katrimukha,0.98232078,Suchi
+Trishulam(1),Trishulam_216.jpg,Trishulam,Trishulam,0.99745487,Mayura,0.98623511,Katrimukha,0.98023855,Trishulam
+Mayura(1),Mayura_253.jpg,Mayura,Mayura,0.99234555,Katrimukha,0.98232581,Tripathaka,0.97609299,Mayura
+Kangulam(1),Kangulam_206.jpg,Kangulam,Kangulam,0.99678899,Mukulam,0.98263530,Katakamukha,0.96757116,Kangulam
+Katakamukha_1,Katakamukha 1_418.jpg,Katakamukha,Katakamukha,0.99903994,Bramaram,0.99076659,Hamsasyam,0.97864036,Katakamukha
+Pathaka(1),Pathaka_516.jpg,Pathaka,Pathaka,0.99982899,Sarpasirsha,0.99572416,Tripathaka,0.99571506,Pathaka
+Bramaram(1),Bramaram_333.jpg,Bramaram,Bramaram,0.98385905,Katakamukha,0.98008957,Suchi,0.96638043,UNCERTAIN
+Sikharam(1),Sikharam_439.jpg,Sikharam,Sikharam,0.99790908,Samdamsha,0.98139970,Chandrakala,0.97592372,Sikharam
+Shanka(1),Shanka _196.jpg,Samdamsha,Samdamsha,0.99562034,Sikharam,0.97307236,Ardhachandran,0.97110443,Samdamsha
+Tripathaka(1),Tripathaka_59.jpg,Tripathaka,Tripathaka,0.99879423,Mayura,0.99417449,Pathaka,0.99174450,Tripathaka
+Trishulam(1),Trishulam_91.jpg,Trishulam,Trishulam,0.98646906,Tripathaka,0.94886762,Katrimukha,0.94676352,UNCERTAIN
+Kangulam(1),Kangulam_500.jpg,Kangulam,Kangulam,0.99793520,Mukulam,0.98997722,Katakamukha,0.97982718,Kangulam
+Chandrakala(1),Chandrakala_339.jpg,Chandrakala,Chandrakala,0.99566080,Sikharam,0.95702563,Kapith,0.93054702,Chandrakala
+Mushti(1),Mushti_415.jpg,Mushti,Mushti,0.99942797,Suchi,0.96849407,Sikharam,0.95239176,Mushti
+Hamsapaksha(1),Hamsapaksha_336.jpg,Hamsapaksha,Hamsapaksha,0.99968388,Mrigasirsha,0.97455391,Katakamukha,0.95771762,Hamsapaksha
+Tamarachudam(1),Tamarachudam_534.jpg,Tamarachudam,Tamarachudam,0.98395832,Suchi,0.98120644,Simhamukham,0.96959647,UNCERTAIN
+Ardhachandran(1),Ardhachandran_406.jpg,Ardhachandran,Ardhachandran,0.99900471,Shukatundam,0.98455598,Chaturam,0.95094992,Ardhachandran
+Bramaram(1),Bramaram_343.jpg,Bramaram,Bramaram,0.99483891,Katakamukha,0.98016625,Kangulam,0.97575577,Bramaram
+Shanka(1),Shanka _83.jpg,Samdamsha,Samdamsha,0.99929238,Sarpasirsha,0.98384939,Tripathaka,0.96916216,Samdamsha
+Tripathaka(1),Tripathaka_98.jpg,Tripathaka,Ardhapathaka,0.99012354,Tripathaka,0.98863347,Mayura,0.98081389,Ardhapathaka
+Shanka(1),Shanka _692.jpg,Samdamsha,Samdamsha,0.99956191,Sarpasirsha,0.97838109,Pathaka,0.97778867,Samdamsha
+Tripathaka(1),Tripathaka_374.jpg,Tripathaka,Sarpasirsha,0.99191301,Trishulam,0.99095539,Tripathaka,0.98977294,Sarpasirsha
+Ardhapathaka(1),Ardhapathaka_320.jpg,Ardhapathaka,Ardhapathaka,0.99962166,Tripathaka,0.99710117,Pathaka,0.99139536,Ardhapathaka
+Ardhapathaka(1),Ardhapathaka_392.jpg,Ardhapathaka,Ardhapathaka,0.99589130,Tripathaka,0.99021373,Aralam,0.98310954,Ardhapathaka
+kapitha_2,Katakamukha 3_67.jpg,Katakamukha,Katakamukha,0.99932200,Kapith,0.98754273,Sarpasirsha,0.97231291,Katakamukha
+Alapadmam(1),Alapadmam_499.jpg,Alapadmam,Alapadmam,0.99759866,Shukatundam,0.95405210,Ardhapathaka,0.95177989,Alapadmam
+Bramaram(1),Bramaram_34.jpg,Bramaram,Bramaram,0.99137403,Katakamukha,0.95601894,Simhamukham,0.95042971,Bramaram
+Katrimukha(1),Katrimukha_378.jpg,Katrimukha,Katrimukha,0.99918639,Trishulam,0.99341318,Mayura,0.99327824,Katrimukha
+Chandrakala(1),Chandrakala_407.jpg,Chandrakala,Chandrakala,0.99903823,Sikharam,0.94515078,Ardhapathaka,0.93300674,Chandrakala
+Suchi(1),Suchi_253.jpg,Suchi,Suchi,0.99888554,Katrimukha,0.98280137,Tamarachudam,0.96782288,Suchi
+kapitha_2,Katakamukha 3_322.jpg,Katakamukha,Katakamukha,0.99941827,Kapith,0.98728733,Tamarachudam,0.97229824,Katakamukha
+Alapadmam(1),Alapadmam_112.jpg,Alapadmam,Alapadmam,0.99951568,Padmakosha,0.97239658,Hamsasyam,0.94492981,Alapadmam
+Simhamukham(1),Simhamukham_50.jpg,Simhamukham,Simhamukham,0.99897488,Hamsasyam,0.97742419,Shukatundam,0.96504725,Simhamukham
+Mayura(1),Mayura_380.jpg,Mayura,Mayura,0.99488642,Tripathaka,0.98978648,Shukatundam,0.98175929,Mayura
+Aralam(1),Aralam_220.jpg,Aralam,Trishulam,0.96784092,Pathaka,0.96707366,Mayura,0.95735120,UNCERTAIN
+Mukulam(1),Mukulam_27.jpg,Mukulam,Mukulam,0.99963017,Katrimukha,0.98182976,Katakamukha,0.97832661,Mukulam
+Kapith(1),Kapith_456.jpg,Kapith,Kapith,0.99936807,Tamarachudam,0.99238107,Katakamukha,0.97753879,Kapith
+Kangulam(1),Kangulam_456.jpg,Kangulam,Kangulam,0.99807649,Bramaram,0.97263970,Hamsasyam,0.97224363,Kangulam
+Chaturam(1),Chaturam_422.jpg,Chaturam,Chaturam,0.99966674,Ardhachandran,0.97635092,Shukatundam,0.96665535,Chaturam
+Pathaka(1),Pathaka_205.jpg,Pathaka,Pathaka,0.99965810,Sarpasirsha,0.99628669,Ardhapathaka,0.99400460,Pathaka
+Tripathaka(1),Tripathaka_257.jpg,Tripathaka,Tripathaka,0.99986167,Sarpasirsha,0.99482339,Ardhapathaka,0.99480803,Tripathaka
+Tripathaka(1),Tripathaka_116.jpg,Tripathaka,Tripathaka,0.99967276,Ardhapathaka,0.99471335,Shukatundam,0.98820392,Tripathaka
+Pathaka(1),Pathaka_435.jpg,Pathaka,Pathaka,0.99893128,Sarpasirsha,0.99310738,Tripathaka,0.99137364,Pathaka
+Mayura(1),Mayura_189.jpg,Mayura,Mayura,0.99898526,Katrimukha,0.97756142,Ardhapathaka,0.97630037,Mayura
+Trishulam(1),Trishulam_231.jpg,Trishulam,Trishulam,0.99988206,Mayura,0.97775926,Katrimukha,0.97450548,Trishulam
+Ardhachandran(1),Ardhachandran_175.jpg,Ardhachandran,Ardhachandran,0.99980157,Shukatundam,0.99312057,Samdamsha,0.98476254,Ardhachandran
+Shukatundam(1),Shukatundam_208.jpg,Shukatundam,Simhamukham,0.91624409,Kapith,0.61362129,Ardhapathaka,0.58881077,UNCERTAIN
+kapitha_2,Katakamukha 3_190.jpg,Katakamukha,Katakamukha,0.99703599,Kapith,0.96565699,Tamarachudam,0.95071914,Katakamukha
+Shanka(1),Shanka _620.jpg,Samdamsha,Samdamsha,0.99835229,Kapith,0.97334777,Sikharam,0.96603629,Samdamsha
+Kapith(1),Kapith_16.jpg,Kapith,Kapith,0.99936316,Tamarachudam,0.98847332,Katakamukha,0.96905735,Kapith
+kapitha_2,Katakamukha 3_77.jpg,Katakamukha,Katakamukha,0.99730068,Mrigasirsha,0.95795203,Padmakosha,0.95506462,Katakamukha
+Pathaka(1),Pathaka_417.jpg,Pathaka,Pathaka,0.99691562,Sarpasirsha,0.99668336,Tripathaka,0.99214068,Pathaka
+Chaturam(1),Chaturam_118.jpg,Chaturam,Chaturam,0.96819089,Padmakosha,0.92019755,Alapadmam,0.89833047,UNCERTAIN
+Shanka(1),Shanka _406.jpg,Samdamsha,Samdamsha,0.99924486,Sarpasirsha,0.98569911,Pathaka,0.97636068,Samdamsha
+Katakamukha_1,Katakamukha 1_258.jpg,Katakamukha,Katakamukha,0.99942318,Simhamukham,0.97010192,Bramaram,0.96867600,Katakamukha
+Mayura(1),Mayura_16.jpg,Mayura,Mayura,0.99950699,Suchi,0.96997976,Katrimukha,0.96814073,Mayura
+Tamarachudam(1),Tamarachudam_350.jpg,Tamarachudam,Tamarachudam,0.99245018,Simhamukham,0.96594365,Suchi,0.95262629,Tamarachudam
+Suchi(1),Suchi_438.jpg,Suchi,Suchi,0.99683217,Tamarachudam,0.98345256,Kapith,0.95133351,Suchi
+Katrimukha(1),Katrimukha_529.jpg,Katrimukha,Katrimukha,0.99946826,Tripathaka,0.96941993,Samdamsha,0.96327762,Katrimukha
+Shanka(1),Shanka _414.jpg,Samdamsha,Samdamsha,0.99928650,Sikharam,0.98166463,Kapith,0.97534020,Samdamsha
+Mrigasirsha(1),Mrigasirsha_22.jpg,Mrigasirsha,Mrigasirsha,0.99849317,Sarpasirsha,0.97336970,Katakamukha,0.96597574,Mrigasirsha
+Mrigasirsha(1),Mrigasirsha_288.jpg,Mrigasirsha,Mrigasirsha,0.98883639,Shukatundam,0.96314171,Ardhachandran,0.95701844,UNCERTAIN
+Mukulam(1),Mukulam_241.jpg,Mukulam,Mukulam,0.96770169,Kangulam,0.95908857,Aralam,0.95295024,UNCERTAIN
+Simhamukham(1),Simhamukham_279.jpg,Simhamukham,Simhamukham,0.99285680,Hamsapaksha,0.96432763,Mukulam,0.96316410,Simhamukham
+Shanka(1),Shanka _410.jpg,Samdamsha,Samdamsha,0.99959303,Sarpasirsha,0.98644036,Pathaka,0.97157438,Samdamsha
+Trishulam(1),Trishulam_353.jpg,Trishulam,Trishulam,0.98786788,Aralam,0.97396920,Mayura,0.95265130,UNCERTAIN
+Chandrakala(1),Chandrakala_94.jpg,Chandrakala,Chandrakala,0.99779968,Sikharam,0.96395733,Samdamsha,0.96151167,Chandrakala
+Sikharam(1),Sikharam_232.jpg,Sikharam,Sikharam,0.97422171,Mushti,0.96762975,Kapith,0.95184187,UNCERTAIN
+Katakamukha_1,Katakamukha 1_401.jpg,Katakamukha,Bramaram,0.97869873,Suchi,0.94583894,Mukulam,0.94285958,UNCERTAIN
+Ardhachandran(1),Ardhachandran_14.jpg,Ardhachandran,Ardhachandran,0.99857973,Katakamukha,0.97572640,Kangulam,0.96896307,Ardhachandran
+Sikharam(1),Sikharam_442.jpg,Sikharam,Sikharam,0.99949546,Mushti,0.96994565,Chandrakala,0.95591422,Sikharam
+Bramaram(1),Bramaram_378.jpg,Bramaram,Bramaram,0.99851050,Katakamukha,0.97968331,Hamsapaksha,0.94635105,Bramaram
+Shukatundam(1),Shukatundam_76.jpg,Shukatundam,Shukatundam,0.99493291,Ardhapathaka,0.98623944,Pathaka,0.98322886,Shukatundam
+Mrigasirsha(1),Mrigasirsha_189.jpg,Mrigasirsha,Hamsapaksha,0.99207083,Mrigasirsha,0.98950294,Katakamukha,0.95187797,Hamsapaksha
+Aralam(1),Aralam_370.jpg,Aralam,Katrimukha,0.98294017,Aralam,0.98203302,Mayura,0.97447517,UNCERTAIN
+Ardhapathaka(1),Ardhapathaka_257.jpg,Ardhapathaka,Ardhapathaka,0.99983189,Katrimukha,0.98662866,Mayura,0.97509881,Ardhapathaka
+Pathaka(1),Pathaka_567.jpg,Pathaka,Pathaka,0.99841131,Sarpasirsha,0.99752338,Tripathaka,0.99096875,Pathaka
+Katakamukha_2,Katakamukha 2_186.jpg,Katakamukha,Katakamukha,0.99906206,Kapith,0.99515584,Sarpasirsha,0.97920954,Katakamukha
+Hamsapaksha(1),Hamsapaksha_502.jpg,Hamsapaksha,Hamsapaksha,0.99205394,Mayura,0.97603839,Mrigasirsha,0.97142633,Hamsapaksha
+Sarpasirsha(1),Sarpasirsha_89.jpg,Sarpasirsha,Sarpasirsha,0.99988137,Tripathaka,0.99771712,Pathaka,0.99753625,Sarpasirsha
+Shanka(1),Shanka _161.jpg,Samdamsha,Samdamsha,0.99908951,Sarpasirsha,0.98473452,Pathaka,0.97792504,Samdamsha
+Sarpasirsha(1),Sarpasirsha_549.jpg,Sarpasirsha,Sarpasirsha,0.99941969,Pathaka,0.99626632,Tripathaka,0.99224985,Sarpasirsha
+Chandrakala(1),Chandrakala_438.jpg,Chandrakala,Chandrakala,0.99822065,Sikharam,0.95111378,Kapith,0.94541704,Chandrakala
+Shukatundam(1),Shukatundam_407.jpg,Shukatundam,Shukatundam,0.99450083,Tripathaka,0.98338006,Sarpasirsha,0.97773985,Shukatundam
+Sikharam(1),Sikharam_242.jpg,Sikharam,Sikharam,0.99857963,Mushti,0.98040923,Chandrakala,0.96199094,Sikharam
+Ardhachandran(1),Ardhachandran_263.jpg,Ardhachandran,Ardhachandran,0.99921680,Chaturam,0.94366316,Kapith,0.93660717,Ardhachandran
+Ardhachandran(1),Ardhachandran_218.jpg,Ardhachandran,Ardhachandran,0.99979208,Samdamsha,0.99243871,Shukatundam,0.98210368,Ardhachandran
+Trishulam(1),Trishulam_238.jpg,Trishulam,Aralam,0.99123445,Ardhapathaka,0.98430122,Hamsasyam,0.98191907,Aralam
+Tripathaka(1),Tripathaka_498.jpg,Tripathaka,Tripathaka,0.99871163,Ardhapathaka,0.98831293,Sarpasirsha,0.98713760,Tripathaka
+Sarpasirsha(1),Sarpasirsha_126.jpg,Sarpasirsha,Sarpasirsha,0.99989548,Pathaka,0.99734987,Aralam,0.99340647,Sarpasirsha
+Katakamukha_2,Katakamukha 2_156.jpg,Katakamukha,Katakamukha,0.99722582,Ardhapathaka,0.97517122,Kapith,0.97072258,Katakamukha
+kapitha_2,Katakamukha 3_12.jpg,Katakamukha,Katakamukha,0.99902810,Mrigasirsha,0.98089353,Hamsapaksha,0.96701896,Katakamukha
+Shanka(1),Shanka _419.jpg,Samdamsha,Samdamsha,0.99989106,Sarpasirsha,0.98835056,Pathaka,0.97853375,Samdamsha
+Suchi(1),Suchi_186.jpg,Suchi,Suchi,0.99600185,Katakamukha,0.97477277,Tamarachudam,0.97183294,Suchi
+Bramaram(1),Bramaram_151.jpg,Bramaram,Bramaram,0.99892327,Katakamukha,0.95576963,Simhamukham,0.95174913,Bramaram
+Padmakosha(1),Padmakosha_429.jpg,Padmakosha,Padmakosha,0.99944549,Mukulam,0.95937529,Hamsasyam,0.95584414,Padmakosha
+Hamsasyam(1),Hamsasyam_236.jpg,Hamsasyam,Hamsasyam,0.99852631,Katakamukha,0.96585412,Samdamsha,0.96317599,Hamsasyam
+Mayura(1),Mayura_131.jpg,Mayura,Mayura,0.99970358,Katrimukha,0.98409713,Ardhapathaka,0.98290294,Mayura
+Simhamukham(1),Simhamukham_303.jpg,Simhamukham,Simhamukham,0.99535574,Katakamukha,0.96074647,Kapith,0.95670844,Simhamukham
+Tamarachudam(1),Tamarachudam_313.jpg,Tamarachudam,Tamarachudam,0.99852931,Suchi,0.98722652,Katakamukha,0.97975225,Tamarachudam
+Pathaka(1),Pathaka_478.jpg,Pathaka,Pathaka,0.99952112,Sarpasirsha,0.99740680,Tripathaka,0.99363029,Pathaka
+Bramaram(1),Bramaram_144.jpg,Bramaram,Bramaram,0.99445144,Katakamukha,0.98136928,Hamsapaksha,0.96956120,Bramaram
+Tripathaka(1),Tripathaka_7.jpg,Tripathaka,Tripathaka,0.99739973,Pathaka,0.99681329,Sarpasirsha,0.99627024,Tripathaka
+Chandrakala(1),Chandrakala_14.jpg,Chandrakala,Chandrakala,0.98171808,Sikharam,0.97179807,Ardhachandran,0.96593802,UNCERTAIN
+Shanka(1),Shanka _597.jpg,Samdamsha,Samdamsha,0.99913026,Sikharam,0.97965963,Kapith,0.97311722,Samdamsha
+Katakamukha_2,Katakamukha 2_111.jpg,Katakamukha,Katakamukha,0.99973987,Ardhapathaka,0.97503189,Kapith,0.97144532,Katakamukha
+Hamsapaksha(1),Hamsapaksha_367.jpg,Hamsapaksha,Hamsapaksha,0.97508618,Bramaram,0.96066834,Katakamukha,0.95401999,UNCERTAIN
+Katrimukha(1),Katrimukha_349.jpg,Katrimukha,Katrimukha,0.99960491,Mayura,0.98644693,Aralam,0.98570513,Katrimukha
+Mrigasirsha(1),Mrigasirsha_15.jpg,Mrigasirsha,Katakamukha,0.96183868,Mrigasirsha,0.96137742,Hamsapaksha,0.95493174,UNCERTAIN
+Kapith(1),Kapith_116.jpg,Kapith,Kapith,0.99908754,Tamarachudam,0.98314730,Katakamukha,0.98161425,Kapith
+Mayura(1),Mayura_180.jpg,Mayura,Mayura,0.99277178,Ardhapathaka,0.97903363,Tripathaka,0.97806112,Mayura
+kapitha_2,Katakamukha 3_231.jpg,Katakamukha,Katakamukha,0.99661893,Kapith,0.96188067,Tamarachudam,0.95969742,Katakamukha
+Chaturam(1),Chaturam_40.jpg,Chaturam,Chaturam,0.99295558,Padmakosha,0.91336248,Ardhachandran,0.90353453,Chaturam
+Kapith(1),Kapith_429.jpg,Kapith,Kapith,0.99152168,Katakamukha,0.97980167,Tamarachudam,0.96680319,Kapith
+Katakamukha_2,Katakamukha 2_99.jpg,Katakamukha,Katakamukha,0.99927090,Ardhapathaka,0.97229617,Kapith,0.97215548,Katakamukha
+Chaturam(1),Chaturam_148.jpg,Chaturam,Chaturam,0.99233297,Padmakosha,0.94174638,Shukatundam,0.91300555,Chaturam
+Trishulam(1),Trishulam_539.jpg,Trishulam,Trishulam,0.99918768,Mayura,0.97427426,Tripathaka,0.96627992,Trishulam
+Hamsasyam(1),Hamsasyam_196.jpg,Hamsasyam,Hamsasyam,0.99933727,Katakamukha,0.97880187,Simhamukham,0.97306320,Hamsasyam
+Simhamukham(1),Simhamukham_364.jpg,Simhamukham,Simhamukham,0.96841175,Ardhapathaka,0.95813379,Kangulam,0.95591220,UNCERTAIN
+Padmakosha(1),Padmakosha_101.jpg,Padmakosha,Mrigasirsha,0.96992658,Alapadmam,0.96346476,Simhamukham,0.94714839,UNCERTAIN
+Kapith(1),Kapith_122.jpg,Kapith,Kapith,0.98899234,Ardhachandran,0.96344163,Simhamukham,0.94463106,UNCERTAIN
+Mukulam(1),Mukulam_418.jpg,Mukulam,Kangulam,0.97417785,Katakamukha,0.96702119,Hamsapaksha,0.94920286,UNCERTAIN
+Kangulam(1),Kangulam_463.jpg,Kangulam,Kangulam,0.99911352,Alapadmam,0.95018925,Katrimukha,0.92058190,Kangulam
+Shanka(1),Shanka _262.jpg,Samdamsha,Samdamsha,0.99787753,Sikharam,0.98253781,Kapith,0.97902125,Samdamsha
+Chandrakala(1),Chandrakala_420.jpg,Chandrakala,Chandrakala,0.99850129,Katakamukha,0.95256524,Sikharam,0.95140181,Chandrakala
+Mukulam(1),Mukulam_46.jpg,Mukulam,Mukulam,0.99977944,Padmakosha,0.96266113,Alapadmam,0.94733715,Mukulam
+Mushti(1),Mushti_39.jpg,Mushti,Mushti,0.99640616,Kapith,0.97670370,Sikharam,0.95829926,Mushti
+Simhamukham(1),Simhamukham_135.jpg,Simhamukham,Simhamukham,0.99297661,Suchi,0.96388291,Tamarachudam,0.95055867,Simhamukham
+Simhamukham(1),Simhamukham_381.jpg,Simhamukham,Simhamukham,0.97611908,Kangulam,0.97553844,Mukulam,0.97431655,UNCERTAIN
+Shukatundam(1),Shukatundam_512.jpg,Shukatundam,Shukatundam,0.99795577,Tripathaka,0.98596501,Simhamukham,0.98563622,Shukatundam
+Kapith(1),Kapith_44.jpg,Kapith,Kapith,0.99914843,Katakamukha,0.99118706,Tamarachudam,0.99100887,Kapith
+Aralam(1),Aralam_575.jpg,Aralam,Aralam,0.99981674,Sarpasirsha,0.98884209,Shukatundam,0.98752807,Aralam
+Hamsasyam(1),Hamsasyam_470.jpg,Hamsasyam,Hamsasyam,0.99383976,Katakamukha,0.99211359,Aralam,0.99118781,Hamsasyam
+Simhamukham(1),Simhamukham_274.jpg,Simhamukham,Simhamukham,0.99894704,Mukulam,0.97893540,Kangulam,0.97676782,Simhamukham
+Suchi(1),Suchi_234.jpg,Suchi,Suchi,0.99534905,Mushti,0.96467025,Chandrakala,0.94805965,Suchi
+Ardhachandran(1),Ardhachandran_200.jpg,Ardhachandran,Ardhachandran,0.99319769,Chandrakala,0.97934874,Shukatundam,0.96475081,Ardhachandran
+Padmakosha(1),Padmakosha_104.jpg,Padmakosha,Padmakosha,0.99363501,Hamsasyam,0.98351522,Samdamsha,0.97125882,Padmakosha
+Shukatundam(1),Shukatundam_11.jpg,Shukatundam,Shukatundam,0.99763886,Tripathaka,0.98572797,Mayura,0.98126255,Shukatundam
+Ardhachandran(1),Ardhachandran_291.jpg,Ardhachandran,Ardhachandran,0.99959125,Shukatundam,0.98015358,Simhamukham,0.96936450,Ardhachandran
+Simhamukham(1),Simhamukham_104.jpg,Simhamukham,Simhamukham,0.99858330,Mayura,0.96057795,Mrigasirsha,0.95501818,Simhamukham
+Hamsasyam(1),Hamsasyam_392.jpg,Hamsasyam,Hamsasyam,0.99288348,Katakamukha,0.97902945,Simhamukham,0.97403934,Hamsasyam
+Trishulam(1),Trishulam_162.jpg,Trishulam,Trishulam,0.99589208,Katrimukha,0.96682351,Tripathaka,0.96357813,Trishulam
+Shanka(1),Shanka _665.jpg,Samdamsha,Samdamsha,0.99957627,Sarpasirsha,0.98584422,Pathaka,0.97967780,Samdamsha
+Katrimukha(1),Katrimukha_39.jpg,Katrimukha,Katrimukha,0.99975150,Ardhapathaka,0.97934819,Mayura,0.97636768,Katrimukha
+Tripathaka(1),Tripathaka_223.jpg,Tripathaka,Tripathaka,0.99696138,Ardhapathaka,0.99213751,Pathaka,0.98789175,Tripathaka
+Aralam(1),Aralam_323.jpg,Aralam,Aralam,0.99759001,Hamsasyam,0.99063057,Shukatundam,0.98774627,Aralam
+Alapadmam(1),Alapadmam_203.jpg,Alapadmam,Alapadmam,0.99876678,Padmakosha,0.95187147,Hamsasyam,0.92905222,Alapadmam
+Mayura(1),Mayura_302.jpg,Mayura,Katrimukha,0.98557746,Mayura,0.98311868,Tripathaka,0.98023523,UNCERTAIN
+Hamsasyam(1),Hamsasyam_308.jpg,Hamsasyam,Hamsasyam,0.99691385,Aralam,0.98469488,Shukatundam,0.97209107,Hamsasyam
+Ardhachandran(1),Ardhachandran_233.jpg,Ardhachandran,Ardhachandran,0.99989391,Shukatundam,0.96589681,Simhamukham,0.95623916,Ardhachandran
+Chandrakala(1),Chandrakala_188.jpg,Chandrakala,Chandrakala,0.99560159,Sikharam,0.97074819,Ardhachandran,0.96362682,Chandrakala
+Padmakosha(1),Padmakosha_329.jpg,Padmakosha,Alapadmam,0.98232312,Trishulam,0.97490636,Padmakosha,0.97415739,UNCERTAIN
+Alapadmam(1),Alapadmam_535.jpg,Alapadmam,Alapadmam,0.96983579,Hamsasyam,0.92984550,Padmakosha,0.92835889,UNCERTAIN
+Hamsasyam(1),Hamsasyam_344.jpg,Hamsasyam,Hamsasyam,0.99780962,Trishulam,0.98099729,Katakamukha,0.95037342,Hamsasyam
+Padmakosha(1),Padmakosha_109.jpg,Padmakosha,Padmakosha,0.99738019,Alapadmam,0.97748915,Mukulam,0.95300367,Padmakosha
+Katakamukha_2,Katakamukha 2_483.jpg,Katakamukha,Katakamukha,0.99991747,Ardhapathaka,0.97452113,Mukulam,0.97303032,Katakamukha
+Simhamukham(1),Simhamukham_276.jpg,Simhamukham,Simhamukham,0.98843135,Mrigasirsha,0.94600516,Mukulam,0.92480866,UNCERTAIN
+Shanka(1),Shanka _422.jpg,Samdamsha,Samdamsha,0.99784794,Ardhachandran,0.96901258,Kapith,0.96378432,Samdamsha
+Katrimukha(1),Katrimukha_234.jpg,Katrimukha,Katrimukha,0.98980930,Mayura,0.93716328,Tamarachudam,0.92409315,UNCERTAIN
+kapitha_2,Katakamukha 3_300.jpg,Katakamukha,Katakamukha,0.99804820,Hamsapaksha,0.95808089,Sarpasirsha,0.93341708,Katakamukha
+Kangulam(1),Kangulam_300.jpg,Kangulam,Kangulam,0.99287046,Trishulam,0.92943785,Alapadmam,0.92910973,Kangulam
+Hamsasyam(1),Hamsasyam_298.jpg,Hamsasyam,Hamsasyam,0.98662163,Aralam,0.98317765,Katakamukha,0.97934131,UNCERTAIN
+kapitha_2,Katakamukha 3_110.jpg,Katakamukha,Katakamukha,0.98712845,Kapith,0.97841303,Mrigasirsha,0.96360304,UNCERTAIN
+Chandrakala(1),Chandrakala_124.jpg,Chandrakala,Chandrakala,0.99988263,Suchi,0.97688626,Sikharam,0.94221265,Chandrakala
+Pathaka(1),Pathaka_267.jpg,Pathaka,Pathaka,0.99838588,Sarpasirsha,0.99703849,Tripathaka,0.99454670,Pathaka
+Mushti(1),Mushti_447.jpg,Mushti,Mushti,0.99627648,Kapith,0.96812866,Sikharam,0.95238966,Mushti
+kapitha_2,Katakamukha 3_426.jpg,Katakamukha,Katakamukha,0.99868851,Sarpasirsha,0.96179858,Pathaka,0.95696116,Katakamukha
+Katakamukha_2,Katakamukha 2_345.jpg,Katakamukha,Katakamukha,0.99876692,Kapith,0.99479091,Sarpasirsha,0.98629431,Katakamukha
+Katakamukha_1,Katakamukha 1_386.jpg,Katakamukha,Katakamukha,0.99921233,Bramaram,0.99316564,Hamsasyam,0.93280934,Katakamukha
+Mukulam(1),Mukulam_148.jpg,Mukulam,Mukulam,0.99921975,Padmakosha,0.97720499,Alapadmam,0.97008241,Mukulam
+Sarpasirsha(1),Sarpasirsha_26.jpg,Sarpasirsha,Sarpasirsha,0.99859678,Pathaka,0.99579846,Tripathaka,0.98777282,Sarpasirsha
+Mukulam(1),Mukulam_180.jpg,Mukulam,Mukulam,0.94425644,Mrigasirsha,0.94317521,Kapith,0.94170600,UNCERTAIN
+Shanka(1),Shanka _31.jpg,Samdamsha,Samdamsha,0.99977204,Kapith,0.97563268,Sikharam,0.97212572,Samdamsha
+Suchi(1),Suchi_206.jpg,Suchi,Suchi,0.99813331,Mukulam,0.97213041,Mushti,0.96391876,Suchi
+kapitha_2,Katakamukha 3_316.jpg,Katakamukha,Katakamukha,0.99734782,Mrigasirsha,0.96285524,Kapith,0.95754584,Katakamukha
+Mayura(1),Mayura_279.jpg,Mayura,Mayura,0.99930112,Shukatundam,0.97817413,Trishulam,0.97529065,Mayura
+Aralam(1),Aralam_104.jpg,Aralam,Aralam,0.99817454,Sarpasirsha,0.98780436,Hamsasyam,0.98712421,Aralam
+Mrigasirsha(1),Mrigasirsha_99.jpg,Mrigasirsha,Mrigasirsha,0.99682032,Katakamukha,0.97656835,Mukulam,0.94860673,Mrigasirsha
+Kangulam(1),Kangulam_66.jpg,Kangulam,Kangulam,0.99814725,Mukulam,0.98790572,Katakamukha,0.97698672,Kangulam
+Alapadmam(1),Alapadmam_330.jpg,Alapadmam,Alapadmam,0.99868012,Padmakosha,0.97731034,Chaturam,0.96881246,Alapadmam
+Ardhachandran(1),Ardhachandran_51.jpg,Ardhachandran,Ardhachandran,0.99664580,Simhamukham,0.98736023,Kapith,0.95282421,Ardhachandran
+Chandrakala(1),Chandrakala_444.jpg,Chandrakala,Chandrakala,0.99236817,Suchi,0.96695731,Sikharam,0.96004611,Chandrakala
+Ardhapathaka(1),Ardhapathaka_0.jpg,Ardhapathaka,Shukatundam,0.98649057,Tripathaka,0.97918551,Mayura,0.97707501,UNCERTAIN
+Pathaka(1),Pathaka_240.jpg,Pathaka,Pathaka,0.99920127,Sarpasirsha,0.99812612,Tripathaka,0.99457800,Pathaka
+Kangulam(1),Kangulam_408.jpg,Kangulam,Kangulam,0.99940242,Mukulam,0.98075780,Katakamukha,0.97382444,Kangulam
+Trishulam(1),Trishulam_35.jpg,Trishulam,Trishulam,0.98976153,Katrimukha,0.97093314,Mayura,0.96446832,UNCERTAIN
+Mushti(1),Mushti_112.jpg,Mushti,Mushti,0.99914066,Sikharam,0.97998734,Suchi,0.96545741,Mushti
+Hamsasyam(1),Hamsasyam_149.jpg,Hamsasyam,Hamsasyam,0.99939615,Aralam,0.98973650,Shukatundam,0.95745414,Hamsasyam
+Shanka(1),Shanka _10.jpg,Samdamsha,Samdamsha,0.99906218,Sarpasirsha,0.98623569,Pathaka,0.97462671,Samdamsha
+Padmakosha(1),Padmakosha_324.jpg,Padmakosha,Padmakosha,0.99955214,Chaturam,0.96522645,Alapadmam,0.95399719,Padmakosha
+Chaturam(1),Chaturam_37.jpg,Chaturam,Chaturam,0.99954497,Ardhachandran,0.96225719,Padmakosha,0.95204066,Chaturam
+Trishulam(1),Trishulam_291.jpg,Trishulam,Trishulam,0.99866415,Tripathaka,0.95726573,Pathaka,0.94864736,Trishulam
+Chandrakala(1),Chandrakala_310.jpg,Chandrakala,Chandrakala,0.99587805,Samdamsha,0.96246053,Sikharam,0.95553873,Chandrakala
+Katrimukha(1),Katrimukha_439.jpg,Katrimukha,Katrimukha,0.99956678,Tamarachudam,0.97323173,Katakamukha,0.97051284,Katrimukha
+Mayura(1),Mayura_139.jpg,Mayura,Mayura,0.99984690,Tripathaka,0.97439650,Ardhapathaka,0.97342625,Mayura
+Shanka(1),Shanka _405.jpg,Samdamsha,Samdamsha,0.99868693,Pathaka,0.97998409,Sarpasirsha,0.97789527,Samdamsha
+Katakamukha_2,Katakamukha 2_150.jpg,Katakamukha,Katakamukha,0.99866095,Kapith,0.97176682,Ardhapathaka,0.97064101,Katakamukha
+Suchi(1),Suchi_116.jpg,Suchi,Katrimukha,0.99268269,Suchi,0.98807024,Tamarachudam,0.98032088,Katrimukha
+Pathaka(1),Pathaka_554.jpg,Pathaka,Ardhapathaka,0.99008112,Pathaka,0.98878168,Shukatundam,0.97211641,Ardhapathaka
+Shukatundam(1),Shukatundam_408.jpg,Shukatundam,Shukatundam,0.99962354,Ardhapathaka,0.97793215,Tripathaka,0.97639008,Shukatundam
+Hamsasyam(1),Hamsasyam_368.jpg,Hamsasyam,Hamsasyam,0.97503745,Aralam,0.96213021,Katakamukha,0.94099001,UNCERTAIN
+Chandrakala(1),Chandrakala_71.jpg,Chandrakala,Chandrakala,0.99947674,Sikharam,0.95841003,Samdamsha,0.95525654,Chandrakala
+Mrigasirsha(1),Mrigasirsha_4.jpg,Mrigasirsha,Mrigasirsha,0.99557951,Katakamukha,0.96520811,Hamsapaksha,0.93972550,Mrigasirsha
+Mushti(1),Mushti_275.jpg,Mushti,Mushti,0.99974794,Sikharam,0.95781534,Suchi,0.90511269,Mushti
+Sarpasirsha(1),Sarpasirsha_181.jpg,Sarpasirsha,Sarpasirsha,0.99860826,Pathaka,0.98494919,Tripathaka,0.98417316,Sarpasirsha
+Hamsasyam(1),Hamsasyam_199.jpg,Hamsasyam,Hamsasyam,0.99849809,Katakamukha,0.97672184,Katrimukha,0.97179907,Hamsasyam
+Hamsasyam(1),Hamsasyam_525.jpg,Hamsasyam,Hamsasyam,0.97726462,Sarpasirsha,0.93562455,Pathaka,0.92528393,UNCERTAIN
+Sarpasirsha(1),Sarpasirsha_339.jpg,Sarpasirsha,Sarpasirsha,0.98782677,Tripathaka,0.98567941,Pathaka,0.98059612,UNCERTAIN
+Mrigasirsha(1),Mrigasirsha_26.jpg,Mrigasirsha,Hamsapaksha,0.98389150,Mrigasirsha,0.96874885,Katakamukha,0.95920649,UNCERTAIN
+Hamsapaksha(1),Hamsapaksha_324.jpg,Hamsapaksha,Hamsapaksha,0.99678985,Mrigasirsha,0.96904580,Katakamukha,0.96424252,Hamsapaksha
+Tripathaka(1),Tripathaka_128.jpg,Tripathaka,Tripathaka,0.99716690,Ardhapathaka,0.99280913,Shukatundam,0.99255582,Tripathaka
+Tamarachudam(1),Tamarachudam_199.jpg,Tamarachudam,Tamarachudam,0.99720967,Suchi,0.97980440,Kapith,0.95457671,Tamarachudam
+Bramaram(1),Bramaram_293.jpg,Bramaram,Bramaram,0.98966605,Katakamukha,0.97329327,Mrigasirsha,0.96542942,UNCERTAIN
+Chandrakala(1),Chandrakala_365.jpg,Chandrakala,Chandrakala,0.99978557,Suchi,0.98058618,Ardhachandran,0.97585219,Chandrakala
+Simhamukham(1),Simhamukham_7.jpg,Simhamukham,Kangulam,0.94511184,Katakamukha,0.92752422,Simhamukham,0.91178420,UNCERTAIN
+Sarpasirsha(1),Sarpasirsha_535.jpg,Sarpasirsha,Sarpasirsha,0.99958763,Pathaka,0.99427385,Tripathaka,0.98948558,Sarpasirsha
+Pathaka(1),Pathaka_162.jpg,Pathaka,Pathaka,0.99884244,Sarpasirsha,0.99635442,Tripathaka,0.98822876,Pathaka
+Tamarachudam(1),Tamarachudam_133.jpg,Tamarachudam,Tamarachudam,0.94242976,Suchi,0.93682340,Simhamukham,0.93497508,UNCERTAIN
+Shanka(1),Shanka _305.jpg,Samdamsha,Samdamsha,0.99978634,Sarpasirsha,0.98033590,Pathaka,0.97182469,Samdamsha
+Chaturam(1),Chaturam_434.jpg,Chaturam,Chaturam,0.99985958,Ardhachandran,0.95321040,Kangulam,0.94785308,Chaturam
+Katrimukha(1),Katrimukha_532.jpg,Katrimukha,Katrimukha,0.99968635,Ardhapathaka,0.93792660,Tamarachudam,0.93646500,Katrimukha
+Hamsapaksha(1),Hamsapaksha_15.jpg,Hamsapaksha,Hamsapaksha,0.99120551,Simhamukham,0.95428032,Samdamsha,0.94868547,Hamsapaksha
+Tripathaka(1),Tripathaka_344.jpg,Tripathaka,Tripathaka,0.99365334,Shukatundam,0.97643019,Samdamsha,0.97380506,Tripathaka
+Shanka(1),Shanka _485.jpg,Samdamsha,Samdamsha,0.99539517,Kapith,0.97636024,Sikharam,0.97267407,Samdamsha
+Ardhachandran(1),Ardhachandran_331.jpg,Ardhachandran,Ardhachandran,0.99957853,Simhamukham,0.96440775,Shukatundam,0.96077216,Ardhachandran
+Chaturam(1),Chaturam_145.jpg,Chaturam,Chaturam,0.99991690,Ardhachandran,0.97118218,Shukatundam,0.96589275,Chaturam
+Aralam(1),Aralam_124.jpg,Aralam,Shukatundam,0.98911210,Ardhapathaka,0.98364399,Pathaka,0.98311329,UNCERTAIN
+Shukatundam(1),Shukatundam_209.jpg,Shukatundam,Shukatundam,0.99988391,Tripathaka,0.98282704,Mayura,0.97725077,Shukatundam
+Trishulam(1),Trishulam_211.jpg,Trishulam,Trishulam,0.99953141,Katrimukha,0.97648864,Mayura,0.97448207,Trishulam
+Shanka(1),Shanka _288.jpg,Samdamsha,Samdamsha,0.99940297,Sikharam,0.97132662,Kapith,0.96737822,Samdamsha
+Tamarachudam(1),Tamarachudam_499.jpg,Tamarachudam,Tamarachudam,0.97786235,Suchi,0.97477415,Kapith,0.97112595,UNCERTAIN
+Padmakosha(1),Padmakosha_25.jpg,Padmakosha,Padmakosha,0.99979627,Mukulam,0.96304609,Alapadmam,0.94749465,Padmakosha
+Tripathaka(1),Tripathaka_307.jpg,Tripathaka,Tripathaka,0.99945694,Ardhapathaka,0.97797716,Mayura,0.96691573,Tripathaka
+Padmakosha(1),Padmakosha_43.jpg,Padmakosha,Padmakosha,0.99889165,Alapadmam,0.96947532,Samdamsha,0.96032363,Padmakosha
+Suchi(1),Suchi_222.jpg,Suchi,Suchi,0.99926837,Mushti,0.96559744,Mukulam,0.95285919,Suchi
+Alapadmam(1),Alapadmam_165.jpg,Alapadmam,Alapadmam,0.99856697,Hamsasyam,0.95617284,Padmakosha,0.93739379,Alapadmam
+Ardhachandran(1),Ardhachandran_457.jpg,Ardhachandran,Ardhachandran,0.99906386,Shukatundam,0.98439510,Chandrakala,0.95527345,Ardhachandran
+Kangulam(1),Kangulam_148.jpg,Kangulam,Kangulam,0.96699763,Hamsasyam,0.95310863,Katakamukha,0.93772493,UNCERTAIN
+Bramaram(1),Bramaram_232.jpg,Bramaram,Bramaram,0.99288954,Simhamukham,0.98242104,Katakamukha,0.97119134,Bramaram
+Sikharam(1),Sikharam_236.jpg,Sikharam,Sikharam,0.99949716,Kapith,0.91227458,Tamarachudam,0.88514567,Sikharam
+Tamarachudam(1),Tamarachudam_331.jpg,Tamarachudam,Tamarachudam,0.99950914,Suchi,0.98644579,Kapith,0.98239847,Tamarachudam
+Sikharam(1),Sikharam_426.jpg,Sikharam,Sikharam,0.99971485,Samdamsha,0.97126658,Chandrakala,0.96869994,Sikharam
+Mushti(1),Mushti_141.jpg,Mushti,Mushti,0.99899797,Samdamsha,0.95213222,Kangulam,0.93405241,Mushti
+Suchi(1),Suchi_52.jpg,Suchi,Suchi,0.99975363,Chandrakala,0.96331044,Mushti,0.95926553,Suchi
+Sikharam(1),Sikharam_509.jpg,Sikharam,Sikharam,0.99873168,Mushti,0.95721575,Chandrakala,0.94217079,Sikharam
+Tamarachudam(1),Tamarachudam_342.jpg,Tamarachudam,Tamarachudam,0.99889950,Kapith,0.97865576,Suchi,0.96777539,Tamarachudam
+Kapith(1),Kapith_171.jpg,Kapith,Kapith,0.99979279,Katakamukha,0.98586280,Tamarachudam,0.98218819,Kapith
+Mukulam(1),Mukulam_357.jpg,Mukulam,Mukulam,0.99988380,Padmakosha,0.97266890,Alapadmam,0.97028106,Mukulam
+Pathaka(1),Pathaka_559.jpg,Pathaka,Pathaka,0.99982891,Sarpasirsha,0.99417709,Trishulam,0.99219351,Pathaka
+Sikharam(1),Sikharam_305.jpg,Sikharam,Sikharam,0.95194114,Hamsapaksha,0.90550412,Simhamukham,0.89882794,UNCERTAIN
+Shanka(1),Shanka _654.jpg,Samdamsha,Samdamsha,0.99988887,Kapith,0.97621858,Sikharam,0.97482759,Samdamsha
+Shanka(1),Shanka _175.jpg,Samdamsha,Samdamsha,0.99940542,Sarpasirsha,0.98568951,Pathaka,0.97773371,Samdamsha
+Katakamukha_2,Katakamukha 2_112.jpg,Katakamukha,Katakamukha,0.99315233,Mukulam,0.98650463,Kapith,0.97936000,Katakamukha
+Shanka(1),Shanka _156.jpg,Samdamsha,Samdamsha,0.99913064,Sarpasirsha,0.98087030,Pathaka,0.97562468,Samdamsha
+Padmakosha(1),Padmakosha_178.jpg,Padmakosha,Padmakosha,0.99951808,Alapadmam,0.97163563,Chaturam,0.92982680,Padmakosha
+Tamarachudam(1),Tamarachudam_406.jpg,Tamarachudam,Tamarachudam,0.99981145,Suchi,0.98328128,Katakamukha,0.97880680,Tamarachudam
+Aralam(1),Aralam_399.jpg,Aralam,Aralam,0.99574720,Hamsasyam,0.96960802,Padmakosha,0.96613356,Aralam
+Tripathaka(1),Tripathaka_407.jpg,Tripathaka,Tripathaka,0.99966332,Pathaka,0.99285571,Sarpasirsha,0.99141060,Tripathaka
+Chaturam(1),Chaturam_115.jpg,Chaturam,Chaturam,0.99917966,Padmakosha,0.95306926,Samdamsha,0.94671619,Chaturam
+Pathaka(1),Pathaka_406.jpg,Pathaka,Pathaka,0.99916884,Sarpasirsha,0.99840026,Tripathaka,0.99395970,Pathaka
+Hamsasyam(1),Hamsasyam_180.jpg,Hamsasyam,Hamsasyam,0.98882501,Katrimukha,0.97427523,Trishulam,0.97397340,UNCERTAIN
+Tamarachudam(1),Tamarachudam_250.jpg,Tamarachudam,Tamarachudam,0.99943650,Suchi,0.98644412,Kapith,0.98357753,Tamarachudam
+Katakamukha_1,Katakamukha 1_314.jpg,Katakamukha,Katakamukha,0.99939874,Bramaram,0.96503128,Hamsasyam,0.95990286,Katakamukha
+Mayura(1),Mayura_496.jpg,Mayura,Mayura,0.99567402,Padmakosha,0.97612313,Kangulam,0.96639077,Mayura
+Alapadmam(1),Alapadmam_196.jpg,Alapadmam,Padmakosha,0.97323098,Alapadmam,0.96428526,Trishulam,0.93564039,UNCERTAIN
+Simhamukham(1),Simhamukham_420.jpg,Simhamukham,Simhamukham,0.99243530,Katrimukha,0.96590840,Suchi,0.96169355,Simhamukham
+kapitha_2,Katakamukha 3_172.jpg,Katakamukha,Katakamukha,0.99855890,Kangulam,0.97736795,Mukulam,0.97492521,Katakamukha
+Tamarachudam(1),Tamarachudam_116.jpg,Tamarachudam,Tamarachudam,0.98995362,Suchi,0.97845284,Kapith,0.96114013,UNCERTAIN
+Chandrakala(1),Chandrakala_187.jpg,Chandrakala,Chandrakala,0.99893778,Katakamukha,0.94873972,Sikharam,0.93807342,Chandrakala
+kapitha_2,Katakamukha 3_268.jpg,Katakamukha,Katakamukha,0.97957657,Mrigasirsha,0.96487815,Sarpasirsha,0.95760462,UNCERTAIN
+Suchi(1),Suchi_337.jpg,Suchi,Suchi,0.99442773,Kangulam,0.98097308,Katakamukha,0.93414032,Suchi
+Hamsasyam(1),Hamsasyam_76.jpg,Hamsasyam,Hamsasyam,0.99879774,Trishulam,0.97310922,Pathaka,0.93847301,Hamsasyam
+Hamsasyam(1),Hamsasyam_144.jpg,Hamsasyam,Hamsasyam,0.99273704,Kangulam,0.97934544,Simhamukham,0.97752861,Hamsasyam
+Kangulam(1),Kangulam_139.jpg,Kangulam,Kangulam,0.99723378,Alapadmam,0.93909691,Katrimukha,0.92874590,Kangulam
+Kangulam(1),Kangulam_381.jpg,Kangulam,Kangulam,0.99929391,Ardhapathaka,0.98068880,Alapadmam,0.96525517,Kangulam
+Hamsasyam(1),Hamsasyam_20.jpg,Hamsasyam,Hamsasyam,0.99732524,Aralam,0.95870997,Tripathaka,0.95814349,Hamsasyam
+Shukatundam(1),Shukatundam_13.jpg,Shukatundam,Shukatundam,0.99888276,Tripathaka,0.98976748,Ardhapathaka,0.98823525,Shukatundam
+Mayura(1),Mayura_179.jpg,Mayura,Mayura,0.99144185,Katrimukha,0.98011725,Tripathaka,0.97576695,Mayura
+kapitha_2,Katakamukha 3_214.jpg,Katakamukha,Katakamukha,0.99790021,Mukulam,0.98092051,Shukatundam,0.97141764,Katakamukha
+Bramaram(1),Bramaram_212.jpg,Bramaram,Bramaram,0.99278288,Katakamukha,0.96564667,Simhamukham,0.96186546,Bramaram
+Mayura(1),Mayura_338.jpg,Mayura,Mayura,0.99992291,Tripathaka,0.98943915,Ardhapathaka,0.97933803,Mayura
+Chaturam(1),Chaturam_231.jpg,Chaturam,Chaturam,0.99513765,Padmakosha,0.95664217,Ardhachandran,0.95639263,Chaturam
+Mushti(1),Mushti_398.jpg,Mushti,Mushti,0.99761649,Kapith,0.97765876,Tamarachudam,0.94393469,Mushti
+Kapith(1),Kapith_534.jpg,Kapith,Kapith,0.99921448,Mushti,0.98064578,Tamarachudam,0.97062976,Kapith
+Shanka(1),Shanka _722.jpg,Samdamsha,Samdamsha,0.99962331,Sarpasirsha,0.97666806,Tripathaka,0.97097589,Samdamsha
+Suchi(1),Suchi_227.jpg,Suchi,Suchi,0.99625125,Mukulam,0.96888268,Mushti,0.96206181,Suchi
+Tripathaka(1),Tripathaka_177.jpg,Tripathaka,Tripathaka,0.99970192,Pathaka,0.99515776,Sarpasirsha,0.99446765,Tripathaka
+Mayura(1),Mayura_75.jpg,Mayura,Mayura,0.99925356,Tripathaka,0.99135167,Ardhapathaka,0.98690637,Mayura
+Shukatundam(1),Shukatundam_343.jpg,Shukatundam,Shukatundam,0.99983964,Tripathaka,0.98103475,Ardhapathaka,0.97765672,Shukatundam
+Katakamukha_2,Katakamukha 2_83.jpg,Katakamukha,Katakamukha,0.99955917,Sarpasirsha,0.99056825,Kapith,0.98980088,Katakamukha
+Mukulam(1),Mukulam_548.jpg,Mukulam,Mukulam,0.99971610,Kapith,0.97347030,Kangulam,0.96652910,Mukulam
+Alapadmam(1),Alapadmam_54.jpg,Alapadmam,Alapadmam,0.99841816,Padmakosha,0.96863768,Mukulam,0.96446135,Alapadmam
+Kapith(1),Kapith_50.jpg,Kapith,Kapith,0.99868207,Katakamukha,0.99073372,Tamarachudam,0.96864815,Kapith
+Kangulam(1),Kangulam_415.jpg,Kangulam,Kangulam,0.99525689,Katrimukha,0.91404378,Mushti,0.91114084,Kangulam
+Chandrakala(1),Chandrakala_127.jpg,Chandrakala,Chandrakala,0.99539310,Suchi,0.95968253,Sikharam,0.94115223,Chandrakala
+Shanka(1),Shanka _612.jpg,Samdamsha,Samdamsha,0.99792239,Tripathaka,0.98468668,Pathaka,0.97994420,Samdamsha
+Kapith(1),Kapith_388.jpg,Kapith,Kapith,0.99730690,Katakamukha,0.99722340,Tamarachudam,0.98754235,Kapith
+Simhamukham(1),Simhamukham_174.jpg,Simhamukham,Simhamukham,0.98925973,Mukulam,0.98208500,Katakamukha,0.97994828,UNCERTAIN
+Katakamukha_1,Katakamukha 1_162.jpg,Katakamukha,Katakamukha,0.99850386,Bramaram,0.95725877,Suchi,0.95280895,Katakamukha
+Mukulam(1),Mukulam_155.jpg,Mukulam,Mukulam,0.99926640,Katakamukha,0.98789608,Aralam,0.97471802,Mukulam
+Alapadmam(1),Alapadmam_351.jpg,Alapadmam,Alapadmam,0.99910852,Padmakosha,0.97299965,Hamsasyam,0.94457459,Alapadmam
+Sikharam(1),Sikharam_9.jpg,Sikharam,Sikharam,0.99914184,Mushti,0.98583888,Ardhachandran,0.97133029,Sikharam
+Aralam(1),Aralam_431.jpg,Aralam,Aralam,0.99939564,Shukatundam,0.98899143,Sarpasirsha,0.98764096,Aralam
+Hamsasyam(1),Hamsasyam_288.jpg,Hamsasyam,Hamsasyam,0.99929438,Aralam,0.99048644,Katakamukha,0.98139203,Hamsasyam
+Alapadmam(1),Alapadmam_419.jpg,Alapadmam,Alapadmam,0.99653816,Padmakosha,0.94269844,Hamsasyam,0.92546712,Alapadmam
+Aralam(1),Aralam_604.jpg,Aralam,Aralam,0.99855127,Hamsasyam,0.99285315,Shukatundam,0.98954125,Aralam
+Ardhapathaka(1),Ardhapathaka_18.jpg,Ardhapathaka,Katrimukha,0.97629613,Ardhapathaka,0.97275054,Trishulam,0.95942305,UNCERTAIN
+Shanka(1),Shanka _34.jpg,Samdamsha,Samdamsha,0.99920764,Pathaka,0.97881529,Sarpasirsha,0.97456692,Samdamsha
+kapitha_2,Katakamukha 3_311.jpg,Katakamukha,Katakamukha,0.99958612,Kapith,0.97095942,Tamarachudam,0.96418543,Katakamukha
+Aralam(1),Aralam_146.jpg,Aralam,Aralam,0.99587818,Hamsasyam,0.99028586,Ardhapathaka,0.98681480,Aralam
+Katakamukha_1,Katakamukha 1_180.jpg,Katakamukha,Katakamukha,0.99970966,Bramaram,0.96740364,Hamsapaksha,0.96059373,Katakamukha
+Padmakosha(1),Padmakosha_471.jpg,Padmakosha,Padmakosha,0.99677151,Tripathaka,0.99012503,Sarpasirsha,0.98935024,Padmakosha
+Ardhachandran(1),Ardhachandran_365.jpg,Ardhachandran,Ardhachandran,0.99946969,Sikharam,0.97103761,Simhamukham,0.96659108,Ardhachandran
+Sikharam(1),Sikharam_425.jpg,Sikharam,Sikharam,0.99927092,Tamarachudam,0.91604116,Kapith,0.88421902,Sikharam
+Shanka(1),Shanka _227.jpg,Samdamsha,Samdamsha,0.99485629,Kapith,0.96911373,Sikharam,0.96401575,Samdamsha
+Trishulam(1),Trishulam_171.jpg,Trishulam,Trishulam,0.99174250,Mayura,0.97025853,Katrimukha,0.96159577,Trishulam
+Trishulam(1),Trishulam_173.jpg,Trishulam,Trishulam,0.99880065,Padmakosha,0.97619710,Katrimukha,0.97539077,Trishulam
+Shanka(1),Shanka _520.jpg,Samdamsha,Samdamsha,0.99978766,Sikharam,0.98964551,Kapith,0.98885443,Samdamsha
+Katrimukha(1),Katrimukha_403.jpg,Katrimukha,Katrimukha,0.99942363,Tamarachudam,0.98253781,Mayura,0.97781288,Katrimukha
+Hamsasyam(1),Hamsasyam_456.jpg,Hamsasyam,Hamsasyam,0.96972216,Sarpasirsha,0.95156923,Aralam,0.94324489,UNCERTAIN
+Shanka(1),Shanka _616.jpg,Samdamsha,Samdamsha,0.99872105,Ardhachandran,0.98902087,Shukatundam,0.97705041,Samdamsha
+Simhamukham(1),Simhamukham_3.jpg,Simhamukham,Padmakosha,0.96615536,Ardhachandran,0.96116013,Simhamukham,0.95112611,UNCERTAIN
+Aralam(1),Aralam_128.jpg,Aralam,Aralam,0.99976559,Pathaka,0.98204523,Sarpasirsha,0.98167983,Aralam
+Shanka(1),Shanka _164.jpg,Samdamsha,Samdamsha,0.99955949,Sarpasirsha,0.98099112,Pathaka,0.97400517,Samdamsha
+Ardhapathaka(1),Ardhapathaka_106.jpg,Ardhapathaka,Pathaka,0.93887216,Kapith,0.93337642,Suchi,0.91804273,UNCERTAIN
+Sikharam(1),Sikharam_431.jpg,Sikharam,Sikharam,0.99928406,Samdamsha,0.95853603,Chandrakala,0.95484773,Sikharam
+Tripathaka(1),Tripathaka_359.jpg,Tripathaka,Tripathaka,0.99971557,Sarpasirsha,0.99575164,Pathaka,0.99514665,Tripathaka
+Katakamukha_2,Katakamukha 2_243.jpg,Katakamukha,Katakamukha,0.99953707,Kapith,0.99556078,Tamarachudam,0.98817396,Katakamukha
+Mayura(1),Mayura_409.jpg,Mayura,Mayura,0.99681090,Katrimukha,0.97652821,Aralam,0.97479428,Mayura
+Trishulam(1),Trishulam_192.jpg,Trishulam,Trishulam,0.99287442,Mayura,0.99079235,Katrimukha,0.98410634,Trishulam
+Ardhachandran(1),Ardhachandran_347.jpg,Ardhachandran,Ardhachandran,0.99963759,Katakamukha,0.97856482,Kangulam,0.96999438,Ardhachandran
+Shanka(1),Shanka _482.jpg,Samdamsha,Samdamsha,0.99815706,Ardhachandran,0.96577120,Shukatundam,0.96488564,Samdamsha
+Ardhachandran(1),Ardhachandran_214.jpg,Ardhachandran,Ardhachandran,0.99472876,Shukatundam,0.98728644,Chaturam,0.97260587,Ardhachandran
+Sarpasirsha(1),Sarpasirsha_23.jpg,Sarpasirsha,Tripathaka,0.99460389,Pathaka,0.99419699,Sarpasirsha,0.99402655,Tripathaka
+Mushti(1),Mushti_80.jpg,Mushti,Mushti,0.99559713,Suchi,0.97043794,Mukulam,0.95653968,Mushti
+Katrimukha(1),Katrimukha_323.jpg,Katrimukha,Katrimukha,0.99947270,Trishulam,0.98059712,Simhamukham,0.97648607,Katrimukha
+Aralam(1),Aralam_14.jpg,Aralam,Aralam,0.99969844,Sarpasirsha,0.98646381,Pathaka,0.98433310,Aralam
+Shanka(1),Shanka _102.jpg,Samdamsha,Samdamsha,0.99950834,Sarpasirsha,0.98097760,Tripathaka,0.97216833,Samdamsha
+Shukatundam(1),Shukatundam_462.jpg,Shukatundam,Shukatundam,0.99981741,Tripathaka,0.98045753,Sarpasirsha,0.97926919,Shukatundam
+Chaturam(1),Chaturam_199.jpg,Chaturam,Chaturam,0.99927873,Alapadmam,0.93185487,Ardhachandran,0.93112405,Chaturam
+Hamsasyam(1),Hamsasyam_50.jpg,Hamsasyam,Hamsasyam,0.99672390,Katakamukha,0.98263105,Hamsapaksha,0.94110390,Hamsasyam
+Ardhachandran(1),Ardhachandran_203.jpg,Ardhachandran,Ardhachandran,0.99431907,Simhamukham,0.97178309,Shukatundam,0.96563559,Ardhachandran
+Shanka(1),Shanka _195.jpg,Samdamsha,Samdamsha,0.99102835,Mukulam,0.96133267,Ardhapathaka,0.95455258,Samdamsha
+Mrigasirsha(1),Mrigasirsha_422.jpg,Mrigasirsha,Mrigasirsha,0.99309570,Katakamukha,0.96479916,Hamsapaksha,0.96464162,Mrigasirsha
+Padmakosha(1),Padmakosha_165.jpg,Padmakosha,Padmakosha,0.99869406,Alapadmam,0.96423380,Chaturam,0.95230561,Padmakosha
+Bramaram(1),Bramaram_416.jpg,Bramaram,Katakamukha,0.98120096,Bramaram,0.96926747,Hamsapaksha,0.94354218,UNCERTAIN
+Katrimukha(1),Katrimukha_276.jpg,Katrimukha,Katrimukha,0.99717039,Ardhapathaka,0.96901699,Mayura,0.96100709,Katrimukha
+Chandrakala(1),Chandrakala_191.jpg,Chandrakala,Chandrakala,0.99982608,Sikharam,0.95914773,Suchi,0.95696046,Chandrakala
+Simhamukham(1),Simhamukham_465.jpg,Simhamukham,Simhamukham,0.99979187,Mrigasirsha,0.95813675,Kangulam,0.95729328,Simhamukham
+Katakamukha_1,Katakamukha 1_70.jpg,Katakamukha,Katakamukha,0.99960264,Bramaram,0.96693334,Hamsapaksha,0.96130064,Katakamukha
+Shukatundam(1),Shukatundam_143.jpg,Shukatundam,Shukatundam,0.99943018,Ardhachandran,0.99519868,Samdamsha,0.98122199,Shukatundam
+Mayura(1),Mayura_106.jpg,Mayura,Mayura,0.99985726,Ardhapathaka,0.97364871,Katrimukha,0.97297428,Mayura
+Ardhachandran(1),Ardhachandran_303.jpg,Ardhachandran,Ardhachandran,0.99950612,Shukatundam,0.97090103,Mukulam,0.96331608,Ardhachandran
+Sarpasirsha(1),Sarpasirsha_143.jpg,Sarpasirsha,Sarpasirsha,0.99988491,Pathaka,0.99175869,Shukatundam,0.98875427,Sarpasirsha
+Katakamukha_1,Katakamukha 1_237.jpg,Katakamukha,Katakamukha,0.98477707,Kangulam,0.97986003,Simhamukham,0.97800123,UNCERTAIN
+Tripathaka(1),Tripathaka_259.jpg,Tripathaka,Tripathaka,0.99972772,Pathaka,0.99338276,Ardhapathaka,0.99261957,Tripathaka
+Chaturam(1),Chaturam_13.jpg,Chaturam,Chaturam,0.99559199,Padmakosha,0.93126105,Ardhachandran,0.90402434,Chaturam
+Mrigasirsha(1),Mrigasirsha_161.jpg,Mrigasirsha,Mrigasirsha,0.99880922,Hamsapaksha,0.94769002,Sarpasirsha,0.94470185,Mrigasirsha
+Simhamukham(1),Simhamukham_509.jpg,Simhamukham,Simhamukham,0.99794201,Suchi,0.97690159,Tamarachudam,0.96308002,Simhamukham
+Aralam(1),Aralam_35.jpg,Aralam,Aralam,0.99929308,Hamsasyam,0.99240600,Shukatundam,0.97962963,Aralam
+Kapith(1),Kapith_154.jpg,Kapith,Kapith,0.99522425,Katakamukha,0.99331287,Mukulam,0.96857619,Kapith
+Pathaka(1),Pathaka_294.jpg,Pathaka,Pathaka,0.99975059,Sarpasirsha,0.99474326,Tripathaka,0.99006719,Pathaka
+Bramaram(1),Bramaram_323.jpg,Bramaram,Bramaram,0.97862972,Kangulam,0.95071965,Katakamukha,0.95058472,UNCERTAIN
+Mayura(1),Mayura_21.jpg,Mayura,Mayura,0.99957814,Simhamukham,0.98546134,Suchi,0.98200542,Mayura
+Trishulam(1),Trishulam_255.jpg,Trishulam,Trishulam,0.98903090,Tripathaka,0.95299408,Kapith,0.95239764,UNCERTAIN
+Suchi(1),Suchi_330.jpg,Suchi,Suchi,0.99906909,Simhamukham,0.97229288,Kangulam,0.96152955,Suchi
+Trishulam(1),Trishulam_288.jpg,Trishulam,Trishulam,0.99706526,Ardhapathaka,0.97904157,Katrimukha,0.97539398,Trishulam
+Hamsapaksha(1),Hamsapaksha_452.jpg,Hamsapaksha,Hamsapaksha,0.99584155,Simhamukham,0.97804261,Ardhachandran,0.94728269,Hamsapaksha
+Katakamukha_1,Katakamukha 1_215.jpg,Katakamukha,Katakamukha,0.99764202,Hamsasyam,0.99100159,Bramaram,0.98665866,Katakamukha
+Katakamukha_1,Katakamukha 1_238.jpg,Katakamukha,Bramaram,0.98682114,Katakamukha,0.97788237,Simhamukham,0.97636602,UNCERTAIN
+Pathaka(1),Pathaka_167.jpg,Pathaka,Pathaka,0.99997543,Tripathaka,0.99775208,Sarpasirsha,0.99465211,Pathaka
+Kapith(1),Kapith_466.jpg,Kapith,Kapith,0.99254863,Katakamukha,0.98493912,Tamarachudam,0.97776313,Kapith
+Simhamukham(1),Simhamukham_516.jpg,Simhamukham,Simhamukham,0.97770483,Kapith,0.95159811,Mukulam,0.94042534,UNCERTAIN
+Mayura(1),Mayura_121.jpg,Mayura,Mayura,0.99941275,Suchi,0.97190406,Katrimukha,0.97003658,Mayura
+Sikharam(1),Sikharam_243.jpg,Sikharam,Sikharam,0.99879031,Mushti,0.98532535,Chandrakala,0.96923303,Sikharam
+Mushti(1),Mushti_238.jpg,Mushti,Mushti,0.99949672,Katrimukha,0.88328703,Kangulam,0.87406102,Mushti
+Kangulam(1),Kangulam_2.jpg,Kangulam,Kangulam,0.99901054,Mukulam,0.96901793,Simhamukham,0.95359973,Kangulam
+Sikharam(1),Sikharam_69.jpg,Sikharam,Sikharam,0.99978224,Kapith,0.98692149,Samdamsha,0.98685771,Sikharam
+Katakamukha_1,Katakamukha 1_338.jpg,Katakamukha,Katakamukha,0.99706923,Hamsapaksha,0.94620653,Hamsasyam,0.93732843,Katakamukha
+Simhamukham(1),Simhamukham_334.jpg,Simhamukham,Simhamukham,0.99161859,Suchi,0.96831301,Tamarachudam,0.96060369,Simhamukham
+Bramaram(1),Bramaram_451.jpg,Bramaram,Bramaram,0.99565497,Kangulam,0.97939102,Katakamukha,0.97724194,Bramaram
+Shanka(1),Shanka _380.jpg,Samdamsha,Samdamsha,0.99957432,Pathaka,0.98757282,Tripathaka,0.97117065,Samdamsha
+Shanka(1),Shanka _233.jpg,Samdamsha,Samdamsha,0.99872521,Sarpasirsha,0.98866130,Pathaka,0.97745971,Samdamsha
+Ardhachandran(1),Ardhachandran_415.jpg,Ardhachandran,Ardhachandran,0.99953696,Shukatundam,0.99237829,Samdamsha,0.98423196,Ardhachandran
+Mukulam(1),Mukulam_464.jpg,Mukulam,Mukulam,0.99759901,Simhamukham,0.96039120,Kangulam,0.93877984,Mukulam
+Kangulam(1),Kangulam_380.jpg,Kangulam,Kangulam,0.99740659,Alapadmam,0.92341704,Katrimukha,0.90820857,Kangulam
+Pathaka(1),Pathaka_524.jpg,Pathaka,Pathaka,0.99707264,Samdamsha,0.99264117,Trishulam,0.98699357,Pathaka
+Hamsasyam(1),Hamsasyam_391.jpg,Hamsasyam,Hamsasyam,0.99949953,Aralam,0.98897620,Trishulam,0.98070634,Hamsasyam
+Hamsapaksha(1),Hamsapaksha_152.jpg,Hamsapaksha,Hamsapaksha,0.99889299,Mrigasirsha,0.98457895,Katakamukha,0.96004981,Hamsapaksha
+Mrigasirsha(1),Mrigasirsha_17.jpg,Mrigasirsha,Mrigasirsha,0.99954459,Sarpasirsha,0.97320011,Hamsapaksha,0.96122473,Mrigasirsha
+Padmakosha(1),Padmakosha_374.jpg,Padmakosha,Padmakosha,0.98669161,Samdamsha,0.94557746,Sarpasirsha,0.93108937,UNCERTAIN
+Trishulam(1),Trishulam_320.jpg,Trishulam,Trishulam,0.99952108,Mayura,0.99039065,Katrimukha,0.98665219,Trishulam
+Aralam(1),Aralam_520.jpg,Aralam,Aralam,0.99702390,Mukulam,0.96376669,Hamsasyam,0.96240244,Aralam
+Tamarachudam(1),Tamarachudam_107.jpg,Tamarachudam,Tamarachudam,0.99037119,Suchi,0.97211511,Mayura,0.97120942,Tamarachudam
+Shukatundam(1),Shukatundam_160.jpg,Shukatundam,Shukatundam,0.99786732,Aralam,0.99201789,Pathaka,0.98545019,Shukatundam
+Simhamukham(1),Simhamukham_488.jpg,Simhamukham,Simhamukham,0.97510314,Samdamsha,0.96543051,Ardhachandran,0.96274539,UNCERTAIN
+Hamsasyam(1),Hamsasyam_523.jpg,Hamsasyam,Hamsasyam,0.99932997,Trishulam,0.97330120,Pathaka,0.94101645,Hamsasyam
+Tripathaka(1),Tripathaka_27.jpg,Tripathaka,Tripathaka,0.99285406,Ardhapathaka,0.99027597,Pathaka,0.98538392,Tripathaka
+Kapith(1),Kapith_103.jpg,Kapith,Kapith,0.99919397,Tamarachudam,0.98500487,Katakamukha,0.97211877,Kapith
+Shanka(1),Shanka _693.jpg,Samdamsha,Samdamsha,0.99866438,Sarpasirsha,0.98392901,Pathaka,0.97588312,Samdamsha
+Tripathaka(1),Tripathaka_266.jpg,Tripathaka,Tripathaka,0.99912132,Pathaka,0.98712883,Shukatundam,0.98271101,Tripathaka
+Shukatundam(1),Shukatundam_247.jpg,Shukatundam,Ardhapathaka,0.99088783,Aralam,0.98970673,Tripathaka,0.98954877,Ardhapathaka
+Tamarachudam(1),Tamarachudam_194.jpg,Tamarachudam,Tamarachudam,0.99890140,Suchi,0.98425033,Kapith,0.97775994,Tamarachudam
+Shanka(1),Shanka _314.jpg,Samdamsha,Samdamsha,0.99951087,Pathaka,0.98559997,Sarpasirsha,0.97917209,Samdamsha
+Mrigasirsha(1),Mrigasirsha_23.jpg,Mrigasirsha,Mrigasirsha,0.99645674,Padmakosha,0.95316784,Alapadmam,0.94717809,Mrigasirsha
+Katrimukha(1),Katrimukha_343.jpg,Katrimukha,Ardhapathaka,0.99141026,Katrimukha,0.99121758,Mayura,0.98746920,Ardhapathaka
+Sarpasirsha(1),Sarpasirsha_442.jpg,Sarpasirsha,Sarpasirsha,0.99983370,Tripathaka,0.99041939,Pathaka,0.98749059,Sarpasirsha
+Hamsasyam(1),Hamsasyam_25.jpg,Hamsasyam,Hamsasyam,0.99954995,Aralam,0.98878363,Trishulam,0.98157072,Hamsasyam
+Sarpasirsha(1),Sarpasirsha_0.jpg,Sarpasirsha,Sarpasirsha,0.99934542,Aralam,0.99266665,Hamsasyam,0.98887512,Sarpasirsha
+Trishulam(1),Trishulam_232.jpg,Trishulam,Trishulam,0.99827447,Tripathaka,0.96167827,Mayura,0.95970849,Trishulam
+Aralam(1),Aralam_245.jpg,Aralam,Aralam,0.98641937,Tripathaka,0.97330362,Trishulam,0.97265945,UNCERTAIN
+Simhamukham(1),Simhamukham_152.jpg,Simhamukham,Simhamukham,0.99440073,Mayura,0.97764971,Tamarachudam,0.97642625,Simhamukham
+Pathaka(1),Pathaka_336.jpg,Pathaka,Sarpasirsha,0.99793214,Pathaka,0.99648986,Tripathaka,0.99478245,Sarpasirsha
+Shukatundam(1),Shukatundam_130.jpg,Shukatundam,Shukatundam,0.99224669,Sarpasirsha,0.97478793,Aralam,0.97338554,Shukatundam
+Pathaka(1),Pathaka_345.jpg,Pathaka,Pathaka,0.99873361,Sarpasirsha,0.99269227,Tripathaka,0.99045425,Pathaka
+Mukulam(1),Mukulam_372.jpg,Mukulam,Mukulam,0.99983796,Padmakosha,0.97197035,Alapadmam,0.95962766,Mukulam
+Suchi(1),Suchi_445.jpg,Suchi,Suchi,0.99891037,Tamarachudam,0.98926971,Kapith,0.96999605,Suchi
+Kapith(1),Kapith_39.jpg,Kapith,Kapith,0.98677169,Mushti,0.98203871,Samdamsha,0.97701404,UNCERTAIN
+Alapadmam(1),Alapadmam_429.jpg,Alapadmam,Alapadmam,0.99964395,Katrimukha,0.96197189,Trishulam,0.96019873,Alapadmam
+Katakamukha_1,Katakamukha 1_104.jpg,Katakamukha,Katakamukha,0.99812858,Bramaram,0.98635701,Hamsapaksha,0.96731413,Katakamukha
+Shanka(1),Shanka _574.jpg,Samdamsha,Samdamsha,0.99954027,Ardhapathaka,0.98193856,Pathaka,0.97763035,Samdamsha
+Katakamukha_1,Katakamukha 1_164.jpg,Katakamukha,Katakamukha,0.97999493,Bramaram,0.97830699,Simhamukham,0.97517738,UNCERTAIN
+Trishulam(1),Trishulam_442.jpg,Trishulam,Trishulam,0.99659176,Katrimukha,0.97810120,Ardhapathaka,0.97618618,Trishulam
+Pathaka(1),Pathaka_59.jpg,Pathaka,Pathaka,0.99977536,Tripathaka,0.99897299,Sarpasirsha,0.99650835,Pathaka
+Alapadmam(1),Alapadmam_100.jpg,Alapadmam,Alapadmam,0.99264187,Hamsasyam,0.96372828,Padmakosha,0.93494036,Alapadmam
+Shanka(1),Shanka _500.jpg,Samdamsha,Samdamsha,0.99871804,Sikharam,0.97927166,Kapith,0.96994152,Samdamsha
+Kapith(1),Kapith_15.jpg,Kapith,Tamarachudam,0.97460890,Kapith,0.95975040,Suchi,0.95268443,UNCERTAIN
+Ardhachandran(1),Ardhachandran_340.jpg,Ardhachandran,Ardhachandran,0.99972323,Shukatundam,0.98540539,Hamsapaksha,0.97718590,Ardhachandran
+Katrimukha(1),Katrimukha_164.jpg,Katrimukha,Katrimukha,0.99152254,Mayura,0.95288125,Tamarachudam,0.94801394,Katrimukha
+Sikharam(1),Sikharam_101.jpg,Sikharam,Sikharam,0.99968153,Samdamsha,0.97200510,Chandrakala,0.95934329,Sikharam
+Kapith(1),Kapith_515.jpg,Kapith,Kapith,0.98405058,Katakamukha,0.98222441,Suchi,0.95893741,UNCERTAIN
+Katrimukha(1),Katrimukha_467.jpg,Katrimukha,Katrimukha,0.99083045,Tamarachudam,0.94764281,Trishulam,0.94662205,Katrimukha
+Simhamukham(1),Simhamukham_319.jpg,Simhamukham,Simhamukham,0.99843325,Katakamukha,0.96227510,Suchi,0.95563713,Simhamukham
+Kangulam(1),Kangulam_263.jpg,Kangulam,Kangulam,0.99040346,Trishulam,0.91041865,Hamsasyam,0.90335812,Kangulam
+Ardhapathaka(1),Ardhapathaka_40.jpg,Ardhapathaka,Tripathaka,0.99777797,Ardhapathaka,0.99574683,Mayura,0.98283738,Tripathaka
+Hamsasyam(1),Hamsasyam_5.jpg,Hamsasyam,Shukatundam,0.98743099,Ardhachandran,0.98653219,Hamsapaksha,0.97743756,UNCERTAIN
+Katrimukha(1),Katrimukha_143.jpg,Katrimukha,Katrimukha,0.99406422,Ardhapathaka,0.98789903,Mayura,0.98711318,Katrimukha
+Katakamukha_1,Katakamukha 1_419.jpg,Katakamukha,Katakamukha,0.99572149,Kangulam,0.94690879,Hamsapaksha,0.94278222,Katakamukha
+Aralam(1),Aralam_310.jpg,Aralam,Aralam,0.99784424,Sarpasirsha,0.98967473,Pathaka,0.98790176,Aralam
+Katakamukha_1,Katakamukha 1_325.jpg,Katakamukha,Katakamukha,0.98877108,Hamsapaksha,0.96027933,Hamsasyam,0.92619159,UNCERTAIN
+Mukulam(1),Mukulam_259.jpg,Mukulam,Mukulam,0.99768070,Kangulam,0.98905091,Katakamukha,0.97269315,Mukulam
+Chandrakala(1),Chandrakala_128.jpg,Chandrakala,Chandrakala,0.98584600,Sikharam,0.96682356,Ardhachandran,0.95966876,UNCERTAIN
+Sarpasirsha(1),Sarpasirsha_415.jpg,Sarpasirsha,Sarpasirsha,0.99982682,Pathaka,0.99437553,Tripathaka,0.99228242,Sarpasirsha
+Katrimukha(1),Katrimukha_498.jpg,Katrimukha,Katrimukha,0.99533674,Tamarachudam,0.93705037,Padmakosha,0.86990877,Katrimukha
+Chaturam(1),Chaturam_84.jpg,Chaturam,Chaturam,0.99929015,Padmakosha,0.94765101,Ardhachandran,0.94075395,Chaturam
+Mayura(1),Mayura_120.jpg,Mayura,Trishulam,0.97608116,Mukulam,0.92781709,Katrimukha,0.92648678,UNCERTAIN
+Sikharam(1),Sikharam_198.jpg,Sikharam,Sikharam,0.99973781,Mushti,0.96894659,Chandrakala,0.96406886,Sikharam
+Ardhachandran(1),Ardhachandran_118.jpg,Ardhachandran,Ardhachandran,0.99996855,Shukatundam,0.98907520,Chaturam,0.95848680,Ardhachandran
+Simhamukham(1),Simhamukham_318.jpg,Simhamukham,Simhamukham,0.99818919,Hamsapaksha,0.97886331,Suchi,0.96555577,Simhamukham
+Chandrakala(1),Chandrakala_112.jpg,Chandrakala,Chandrakala,0.99462815,Sikharam,0.96063361,Ardhapathaka,0.94858341,Chandrakala
+Padmakosha(1),Padmakosha_239.jpg,Padmakosha,Padmakosha,0.99741181,Shukatundam,0.98371606,Ardhachandran,0.97763154,Padmakosha
+Shanka(1),Shanka _540.jpg,Samdamsha,Samdamsha,0.99953934,Sarpasirsha,0.98397348,Tripathaka,0.96712837,Samdamsha
+Trishulam(1),Trishulam_355.jpg,Trishulam,Trishulam,0.99914652,Padmakosha,0.97598475,Mayura,0.97287832,Trishulam
+Hamsapaksha(1),Hamsapaksha_138.jpg,Hamsapaksha,Hamsapaksha,0.97126715,Katakamukha,0.93306302,Bramaram,0.92610414,UNCERTAIN
+Shukatundam(1),Shukatundam_495.jpg,Shukatundam,Shukatundam,0.99958679,Aralam,0.98815452,Hamsasyam,0.98559211,Shukatundam
+Bramaram(1),Bramaram_313.jpg,Bramaram,Bramaram,0.99917459,Katakamukha,0.97514791,Hamsapaksha,0.95999612,Bramaram
+Trishulam(1),Trishulam_17.jpg,Trishulam,Trishulam,0.98437882,Mayura,0.96800851,Katrimukha,0.95923075,UNCERTAIN
+Simhamukham(1),Simhamukham_450.jpg,Simhamukham,Simhamukham,0.99678873,Ardhachandran,0.96601780,Kapith,0.96199437,Simhamukham
+Bramaram(1),Bramaram_161.jpg,Bramaram,Bramaram,0.99765498,Katakamukha,0.97927196,Tamarachudam,0.94737083,Bramaram
+Padmakosha(1),Padmakosha_160.jpg,Padmakosha,Padmakosha,0.99923075,Alapadmam,0.97145562,Mukulam,0.96271332,Padmakosha
+Ardhapathaka(1),Ardhapathaka_350.jpg,Ardhapathaka,Ardhapathaka,0.99525927,Tripathaka,0.99422429,Pathaka,0.98442698,Ardhapathaka
+Mushti(1),Mushti_73.jpg,Mushti,Mushti,0.99951131,Kapith,0.97588695,Tamarachudam,0.96290748,Mushti
+Ardhapathaka(1),Ardhapathaka_440.jpg,Ardhapathaka,Ardhapathaka,0.99983375,Tripathaka,0.98700846,Mayura,0.98534565,Ardhapathaka
+Sikharam(1),Sikharam_513.jpg,Sikharam,Sikharam,0.99525486,Kapith,0.98699546,Samdamsha,0.97534938,Sikharam
+kapitha_2,Katakamukha 3_337.jpg,Katakamukha,Katakamukha,0.98953366,Kapith,0.97661132,Tamarachudam,0.96707800,UNCERTAIN
+Tamarachudam(1),Tamarachudam_146.jpg,Tamarachudam,Mayura,0.97645390,Tamarachudam,0.97489896,Katakamukha,0.96893997,UNCERTAIN
+Aralam(1),Aralam_258.jpg,Aralam,Aralam,0.99974180,Sarpasirsha,0.98961762,Pathaka,0.98800692,Aralam
+Bramaram(1),Bramaram_236.jpg,Bramaram,Bramaram,0.99927771,Katakamukha,0.98522091,Tamarachudam,0.96813572,Bramaram
+Shanka(1),Shanka _121.jpg,Samdamsha,Samdamsha,0.99696133,Ardhachandran,0.97706258,Shukatundam,0.96295657,Samdamsha
+Katakamukha_2,Katakamukha 2_415.jpg,Katakamukha,Katakamukha,0.99979844,Sarpasirsha,0.98899284,Kapith,0.98890181,Katakamukha
+Ardhachandran(1),Ardhachandran_459.jpg,Ardhachandran,Ardhachandran,0.99536448,Shukatundam,0.98550333,Simhamukham,0.96606915,Ardhachandran
+Katrimukha(1),Katrimukha_352.jpg,Katrimukha,Katrimukha,0.99233406,Tamarachudam,0.94322778,Simhamukham,0.92180264,Katrimukha
+Mushti(1),Mushti_140.jpg,Mushti,Mushti,0.98067629,Sikharam,0.97639656,Kapith,0.95321823,UNCERTAIN
+Trishulam(1),Trishulam_205.jpg,Trishulam,Trishulam,0.99734264,Mayura,0.97193526,Pathaka,0.96490552,Trishulam
+Chandrakala(1),Chandrakala_431.jpg,Chandrakala,Chandrakala,0.99928282,Sikharam,0.95881519,Kapith,0.95243027,Chandrakala
+Mayura(1),Mayura_236.jpg,Mayura,Ardhapathaka,0.98241058,Tripathaka,0.97599133,Mayura,0.97516164,UNCERTAIN
+Chandrakala(1),Chandrakala_181.jpg,Chandrakala,Chandrakala,0.99356780,Suchi,0.96936845,Sikharam,0.96513507,Chandrakala
+Kapith(1),Kapith_9.jpg,Kapith,Kapith,0.99338667,Suchi,0.95535548,Pathaka,0.95256550,Kapith
+Katrimukha(1),Katrimukha_396.jpg,Katrimukha,Trishulam,0.95679462,Mayura,0.95504448,Samdamsha,0.95332076,UNCERTAIN
+Shanka(1),Shanka _341.jpg,Samdamsha,Samdamsha,0.99930209,Kapith,0.97398020,Sikharam,0.96979857,Samdamsha
+Shanka(1),Shanka _468.jpg,Samdamsha,Samdamsha,0.99879918,Pathaka,0.98252916,Sarpasirsha,0.97877247,Samdamsha
+Chaturam(1),Chaturam_223.jpg,Chaturam,Chaturam,0.99963747,Padmakosha,0.93147205,Katrimukha,0.92469534,Chaturam
+Padmakosha(1),Padmakosha_362.jpg,Padmakosha,Padmakosha,0.99929642,Chaturam,0.96978893,Alapadmam,0.93090090,Padmakosha
+Katakamukha_2,Katakamukha 2_132.jpg,Katakamukha,Katakamukha,0.99420555,Kapith,0.97972040,Tamarachudam,0.97355542,Katakamukha
+Pathaka(1),Pathaka_69.jpg,Pathaka,Pathaka,0.99967686,Ardhapathaka,0.99169285,Sarpasirsha,0.99140890,Pathaka
+Aralam(1),Aralam_499.jpg,Aralam,Aralam,0.99642490,Sarpasirsha,0.98689976,Shukatundam,0.98201318,Aralam
+Chaturam(1),Chaturam_183.jpg,Chaturam,Chaturam,0.99966475,Alapadmam,0.96605098,Padmakosha,0.95861541,Chaturam
+Chandrakala(1),Chandrakala_395.jpg,Chandrakala,Chandrakala,0.99334705,Suchi,0.96903920,Sikharam,0.96005467,Chandrakala
+Pathaka(1),Pathaka_380.jpg,Pathaka,Pathaka,0.97760827,Sarpasirsha,0.96477117,Ardhapathaka,0.95596085,UNCERTAIN
+Suchi(1),Suchi_172.jpg,Suchi,Suchi,0.99647649,Katrimukha,0.97304189,Simhamukham,0.96679319,Suchi
+Kapith(1),Kapith_536.jpg,Kapith,Kapith,0.98557085,Tamarachudam,0.96487667,Katakamukha,0.96082922,UNCERTAIN
+Chandrakala(1),Chandrakala_16.jpg,Chandrakala,Chandrakala,0.99951927,Sikharam,0.96123193,Samdamsha,0.95497273,Chandrakala
+Tripathaka(1),Tripathaka_11.jpg,Tripathaka,Tripathaka,0.99980690,Sarpasirsha,0.99627497,Pathaka,0.99624307,Tripathaka
+Mushti(1),Mushti_255.jpg,Mushti,Mushti,0.98462583,Sikharam,0.91564976,Suchi,0.89548546,UNCERTAIN
+Tamarachudam(1),Tamarachudam_396.jpg,Tamarachudam,Tamarachudam,0.99546315,Kapith,0.98610754,Katakamukha,0.97248819,Tamarachudam
+Sarpasirsha(1),Sarpasirsha_55.jpg,Sarpasirsha,Sarpasirsha,0.99975608,Pathaka,0.99612260,Tripathaka,0.99176991,Sarpasirsha
+Kangulam(1),Kangulam_13.jpg,Kangulam,Kangulam,0.99916766,Hamsapaksha,0.95370653,Katakamukha,0.95009453,Kangulam
+Hamsapaksha(1),Hamsapaksha_38.jpg,Hamsapaksha,Hamsasyam,0.97258594,Mrigasirsha,0.94638430,Katakamukha,0.94136083,UNCERTAIN
+Shukatundam(1),Shukatundam_417.jpg,Shukatundam,Shukatundam,0.99447304,Mayura,0.98757451,Simhamukham,0.98744562,Shukatundam
+Suchi(1),Suchi_88.jpg,Suchi,Suchi,0.99943929,Mushti,0.96721091,Chandrakala,0.94544768,Suchi
+Suchi(1),Suchi_64.jpg,Suchi,Suchi,0.99966375,Tamarachudam,0.99476411,Shukatundam,0.97205600,Suchi
+Alapadmam(1),Alapadmam_266.jpg,Alapadmam,Alapadmam,0.99965865,Padmakosha,0.97713535,Trishulam,0.96750315,Alapadmam
+Katrimukha(1),Katrimukha_34.jpg,Katrimukha,Katrimukha,0.98858596,Trishulam,0.95170546,Tripathaka,0.94840511,UNCERTAIN
+Mushti(1),Mushti_243.jpg,Mushti,Mushti,0.99160893,Suchi,0.96833313,Mukulam,0.95000731,Mushti
+Ardhapathaka(1),Ardhapathaka_188.jpg,Ardhapathaka,Tripathaka,0.99802051,Ardhapathaka,0.99797206,Pathaka,0.99291755,Tripathaka
+Sikharam(1),Sikharam_20.jpg,Sikharam,Sikharam,0.99554126,Tamarachudam,0.92667618,Kapith,0.91356839,Sikharam
+Suchi(1),Suchi_90.jpg,Suchi,Suchi,0.99965605,Tamarachudam,0.98982868,Kapith,0.98164852,Suchi
+Kapith(1),Kapith_327.jpg,Kapith,Kapith,0.99313956,Katakamukha,0.98319912,Tamarachudam,0.98167284,Kapith
+Mushti(1),Mushti_226.jpg,Mushti,Mushti,0.98465912,Suchi,0.96813375,Mukulam,0.95693881,UNCERTAIN
+Shukatundam(1),Shukatundam_438.jpg,Shukatundam,Shukatundam,0.99988865,Ardhachandran,0.98378810,Chaturam,0.97071230,Shukatundam
+Kangulam(1),Kangulam_283.jpg,Kangulam,Kangulam,0.99819901,Hamsasyam,0.94144394,Katakamukha,0.90269130,Kangulam
+Pathaka(1),Pathaka_254.jpg,Pathaka,Pathaka,0.99995608,Tripathaka,0.99800402,Sarpasirsha,0.99477840,Pathaka
+Trishulam(1),Trishulam_257.jpg,Trishulam,Trishulam,0.99971790,Katrimukha,0.99219973,Mayura,0.97855319,Trishulam
+Simhamukham(1),Simhamukham_500.jpg,Simhamukham,Simhamukham,0.99710264,Suchi,0.98124522,Mayura,0.98047772,Simhamukham
+Kapith(1),Kapith_132.jpg,Kapith,Kapith,0.99116695,Katakamukha,0.97959567,Tamarachudam,0.97503187,Kapith
+Mukulam(1),Mukulam_490.jpg,Mukulam,Simhamukham,0.95474167,Padmakosha,0.93183281,Shukatundam,0.92927669,UNCERTAIN
+Trishulam(1),Trishulam_357.jpg,Trishulam,Trishulam,0.99971076,Katrimukha,0.97546181,Mayura,0.97019524,Trishulam
+Katakamukha_2,Katakamukha 2_255.jpg,Katakamukha,Katakamukha,0.99936087,Kapith,0.97259099,Ardhapathaka,0.97224167,Katakamukha
+Tripathaka(1),Tripathaka_225.jpg,Tripathaka,Tripathaka,0.99984203,Ardhapathaka,0.99425676,Mayura,0.98746761,Tripathaka
+Katakamukha_1,Katakamukha 1_489.jpg,Katakamukha,Katakamukha,0.99208518,Bramaram,0.97223616,Hamsasyam,0.96884683,Katakamukha
+kapitha_2,Katakamukha 3_171.jpg,Katakamukha,Katakamukha,0.98323410,Kapith,0.97678459,Padmakosha,0.97277124,UNCERTAIN
+Ardhapathaka(1),Ardhapathaka_87.jpg,Ardhapathaka,Tripathaka,0.99508672,Ardhapathaka,0.99423550,Mayura,0.98753177,Tripathaka
+Mrigasirsha(1),Mrigasirsha_315.jpg,Mrigasirsha,Mrigasirsha,0.99597091,Hamsapaksha,0.98366576,Katakamukha,0.96714561,Mrigasirsha
+Katakamukha_2,Katakamukha 2_242.jpg,Katakamukha,Katakamukha,0.99377920,Kapith,0.99041714,Suchi,0.95595652,Katakamukha
+Ardhapathaka(1),Ardhapathaka_137.jpg,Ardhapathaka,Tripathaka,0.99059241,Sarpasirsha,0.98739158,Ardhapathaka,0.98193454,Tripathaka
+Mayura(1),Mayura_53.jpg,Mayura,Mayura,0.99962309,Tripathaka,0.98444327,Katrimukha,0.98198724,Mayura
+Ardhachandran(1),Ardhachandran_225.jpg,Ardhachandran,Ardhachandran,0.99753569,Shukatundam,0.97999190,Hamsapaksha,0.96669266,Ardhachandran
+Sarpasirsha(1),Sarpasirsha_86.jpg,Sarpasirsha,Sarpasirsha,0.99989777,Pathaka,0.98920533,Katakamukha,0.98623009,Sarpasirsha
+Mrigasirsha(1),Mrigasirsha_374.jpg,Mrigasirsha,Mrigasirsha,0.98433030,Hamsapaksha,0.96311542,Bramaram,0.95025555,UNCERTAIN
+Katrimukha(1),Katrimukha_9.jpg,Katrimukha,Katrimukha,0.99584015,Ardhapathaka,0.94694587,Tamarachudam,0.94416379,Katrimukha
+Kangulam(1),Kangulam_435.jpg,Kangulam,Kangulam,0.99864913,Hamsasyam,0.94151344,Trishulam,0.93732837,Kangulam
+Tripathaka(1),Tripathaka_385.jpg,Tripathaka,Tripathaka,0.99580491,Ardhapathaka,0.99489391,Sarpasirsha,0.99290661,Tripathaka

@@ -33,7 +33,7 @@ def main():
     print("Loading landmark dataset...")
 
     with INPUT_FILE.open(
-        "r", newline="", encoding="utf-8"
+        "r", newline="", encoding="utf-8-sig"
     ) as file:
         reader = csv.DictReader(file)
         fieldnames = reader.fieldnames

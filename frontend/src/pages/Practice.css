@@ -153,8 +153,15 @@
 .uploaded-preview {
   display: block;
   width: 100%;
+  min-height: 330px;
   max-height: 480px;
-  object-fit: contain;
+  object-fit: cover;
+  background: #111827;
+}
+
+.camera-video {
+  /* The raw front-camera stream is mirrored; show its natural orientation. */
+  transform: scaleX(-1);
 }
 
 .practice-actions {
@@ -331,9 +338,371 @@
   font-weight: 700;
 }
 
+.practice-navbar {
+  display: flex;
+  min-height: 72px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 12px 6%;
+  border-bottom: 1px solid #eee8dc;
+  background: #fff;
+}
+
+.practice-brand,
+.practice-nav {
+  display: flex;
+  align-items: center;
+}
+
+.practice-brand {
+  gap: 12px;
+}
+
+.practice-brand__seal {
+  width: 48px;
+  height: 48px;
+}
+
+.practice-brand__seal img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.practice-brand strong,
+.practice-brand small {
+  display: block;
+}
+
+.practice-brand strong {
+  color: #202b45;
+  font-family: Georgia, serif;
+  font-size: 16px;
+}
+
+.practice-brand small {
+  margin-top: 3px;
+  color: #a7833e;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.practice-nav {
+  gap: 28px;
+}
+
+.practice-nav a {
+  color: #777b85;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.practice-nav a.is-active {
+  color: #202b45;
+  font-weight: 700;
+}
+
+.practice-info {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.practice-info div {
+  padding: 12px 14px;
+  border: 1px solid #eee8dc;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.practice-info span,
+.practice-info strong {
+  display: block;
+}
+
+.practice-info span {
+  margin-bottom: 4px;
+  color: #858894;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.practice-info strong {
+  color: #303b53;
+  font-size: 13px;
+}
+
+.learning-layout {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.8fr) minmax(330px, 1.45fr) minmax(260px, 0.95fr);
+  align-items: start;
+  gap: 20px;
+}
+
+.reference-image-frame {
+  display: grid;
+  width: 100%;
+  min-height: 330px;
+  place-items: center;
+  overflow: hidden;
+  border: 1px dashed #d9c9a9;
+  border-radius: 12px;
+  background: #f8f7f3;
+}
+
+.reference-image-frame .practice-reference-image {
+  width: 100%;
+  height: 330px;
+  object-fit: contain;
+}
+
+.reference-placeholder {
+  max-width: 220px;
+  padding: 24px;
+  text-align: center;
+  color: #858894;
+}
+
+.reference-placeholder span {
+  display: block;
+  margin-bottom: 12px;
+  color: #a7833e;
+  font-size: 38px;
+}
+
+.reference-placeholder strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #303b53;
+  font-size: 13px;
+}
+
+.reference-placeholder p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.reference-name {
+  margin: 14px 0 0;
+  color: #202b45;
+  font-family: Georgia, serif;
+  text-align: center;
+}
+
+.camera-status {
+  margin: 12px 0 0;
+  color: #626879;
+  font-size: 12px;
+}
+
+.camera-hand-count,
+.camera-performance {
+  margin: 8px 0 0;
+  color: #777b85;
+  font-size: 11px;
+}
+
+.camera-performance-detail {
+  display: block;
+  margin-top: 4px;
+}
+
+.outcome-badge {
+  display: inline-flex;
+  min-height: 28px;
+  align-items: center;
+  margin-bottom: 12px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #ece8de;
+  color: #626879;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+.outcome-correct {
+  background: #dff1df;
+  color: #2f7135;
+}
+
+.outcome-incorrect,
+.outcome-no_hand {
+  background: #f4dfdc;
+  color: #963e35;
+}
+
+.outcome-uncertain {
+  background: #f2e6c7;
+  color: #80632e;
+}
+
+.outcome-recognized {
+  background: #dde9ef;
+  color: #355d70;
+}
+
+.recognition-card h2 {
+  margin: 0 0 14px;
+  color: #29344c;
+  font-family: Georgia, serif;
+  font-size: 18px;
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid #e8dfce;
+  font-size: 12px;
+}
+
+.result-row span {
+  color: #858894;
+}
+
+.result-row strong {
+  color: #303b53;
+  text-align: right;
+}
+
+.outcome-message {
+  margin: 14px 0;
+  color: #626879;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.recognition-candidates {
+  margin: 12px 0;
+  padding: 10px 12px;
+  border: 1px solid #e1dacb;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.recognition-candidates h3 {
+  margin: 0 0 4px;
+  color: #626879;
+  font-size: 11px;
+}
+
+.finger-feedback {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid #e1dacb;
+}
+
+.finger-feedback h3 {
+  margin: 0 0 10px;
+  color: #303b53;
+  font-size: 13px;
+}
+
+.finger-row {
+  margin-top: 8px;
+  padding: 8px;
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.finger-row div {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11px;
+}
+
+.finger-row div span {
+  color: #80632e;
+}
+
+.finger-row p,
+.finger-feedback > p {
+  margin: 5px 0 0;
+  color: #777b85;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.voice-toggle,
+.reference-mobile-toggle,
+.feedback-drawer-toggle {
+  min-height: 44px;
+  border: 1px solid #ded8cd;
+  border-radius: 8px;
+  background: #fff;
+  color: #303b53;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.voice-toggle {
+  padding: 0 12px;
+  margin-left: auto;
+}
+
+.reference-mobile-toggle,
+.feedback-drawer-toggle {
+  display: none;
+  padding: 0 12px;
+}
+
+.mobile-learning-controls {
+  display: none;
+}
+
+.practice-toast {
+  position: fixed;
+  z-index: 50;
+  top: 88px;
+  left: 50%;
+  max-width: min(520px, calc(100vw - 32px));
+  transform: translateX(-50%);
+  padding: 12px 16px;
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(32, 43, 69, 0.18);
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.toast-success {
+  background: #dff1df;
+  color: #2f7135;
+}
+
+.toast-warning {
+  background: #f2e6c7;
+  color: #80632e;
+}
+
+.toast-error {
+  background: #f4dfdc;
+  color: #963e35;
+}
+
 @media (max-width: 850px) {
   .practice-layout {
     grid-template-columns: 1fr;
+  }
+
+  .learning-layout {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .recognition-card {
+    grid-column: 1 / -1;
+  }
+
+  .practice-info {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .practice-sidebar {
@@ -343,6 +712,25 @@
 }
 
 @media (max-width: 600px) {
+  .mobile-learning-controls {
+    position: fixed;
+    z-index: 45;
+    top: calc(72px + env(safe-area-inset-top));
+    right: 10px;
+    display: flex;
+    gap: 8px;
+  }
+
+  .mobile-learning-controls button {
+    min-height: 44px;
+    padding: 0 10px;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 999px;
+    background: rgba(16, 44, 73, 0.86);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+  }
   .practice-page {
     padding: 25px 5%;
   }
@@ -366,6 +754,29 @@
 
   .practice-sidebar {
     display: flex;
+  }
+
+  .learning-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .recognition-card {
+    grid-column: auto;
+  }
+
+  .practice-info {
+    grid-template-columns: 1fr;
+  }
+
+  .practice-navbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .practice-nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
   }
 
   .practice-actions {
@@ -543,5 +954,158 @@
 
   .practice-user__name {
     display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .practice-navbar {
+    position: sticky;
+    z-index: 40;
+    top: 0;
+    min-height: 64px;
+    padding: 8px 12px;
+  }
+
+  .practice-brand small,
+  .practice-nav {
+    display: none;
+  }
+
+  .voice-toggle {
+    min-height: 44px;
+  }
+
+  .practice-page {
+    min-height: calc(100dvh - 64px);
+    overflow-x: hidden;
+    padding: 0;
+  }
+
+  .practice-info {
+    position: absolute;
+    z-index: 20;
+    top: 68px;
+    left: 12px;
+    right: 12px;
+    grid-template-columns: 1fr;
+    margin: 0;
+  }
+
+  .practice-info div {
+    display: none;
+  }
+
+  .practice-info div:nth-child(2) {
+    display: block;
+    border: 0;
+    background: rgba(16, 44, 73, 0.82);
+    color: #fff;
+  }
+
+  .practice-info div:nth-child(2) span,
+  .practice-info div:nth-child(2) strong {
+    color: #fff;
+  }
+
+  .learning-layout {
+    display: block;
+  }
+
+  .reference-card,
+  .recognition-card {
+    display: none;
+  }
+
+  .camera-card {
+    min-height: calc(100dvh - 64px);
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .camera-card .card-heading,
+  .camera-card .practice-actions {
+    position: absolute;
+    z-index: 30;
+  }
+
+  .camera-card .card-heading {
+    display: none;
+  }
+
+  .camera-card .practice-preview,
+  .camera-card .camera-video {
+    width: 100%;
+    height: calc(100dvh - 64px);
+    min-height: 0;
+    max-height: none;
+  }
+
+  .camera-card .camera-video {
+    object-fit: cover;
+  }
+
+  .camera-card .practice-actions {
+    right: 10px;
+    bottom: calc(10px + env(safe-area-inset-bottom));
+    left: 10px;
+    flex-direction: row;
+    margin: 0;
+  }
+
+  .camera-card .practice-actions .practice-button,
+  .camera-card .practice-actions .clear-image-button {
+    min-height: 48px;
+  }
+
+  .practice-toast {
+    top: calc(112px + env(safe-area-inset-top));
+  }
+
+  .reference-mobile-toggle,
+  .feedback-drawer-toggle {
+    display: block;
+  }
+
+  .recognition-card.feedback-drawer-open {
+    position: fixed;
+    z-index: 60;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: block;
+    max-height: 62dvh;
+    overflow-y: auto;
+    border-radius: 18px 18px 0 0;
+    padding: 22px 18px calc(18px + env(safe-area-inset-bottom));
+  }
+
+  .reference-card:has(.mobile-reference-open) {
+    position: fixed;
+    z-index: 60;
+    inset: 64px 0 0;
+    display: block;
+    overflow-y: auto;
+    background: #fff;
+  }
+
+  .reference-card:has(.mobile-reference-open) .reference-image-frame {
+    min-height: calc(100dvh - 170px);
+  }
+
+  .reference-card:has(.mobile-reference-open) .reference-image-frame .practice-reference-image {
+    height: calc(100dvh - 170px);
+  }
+
+  .camera-card .camera-status,
+  .camera-card .practice-error {
+    position: absolute;
+    z-index: 25;
+    right: 12px;
+    bottom: 78px;
+    left: 12px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.88);
   }
 }

@@ -1,1 +1,1 @@
-// Placeholder for an authentication hook; useAuth currently lives in AuthContext.jsx.
+export { useAuth } from '../context/AuthContext';

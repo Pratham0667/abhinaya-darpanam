@@ -7,6 +7,7 @@ import Practice  from '../pages/Practice';
 import Feedback  from '../pages/Feedback';
 import Progress  from '../pages/Progress';
 import Profile   from '../pages/Profile';
+import ProtectedRoute from '../components/ProtectedRoute';
 
 // Central route table for public, practice, progress, and profile pages.
 export function AppRoutes() {
@@ -17,11 +18,12 @@ export function AppRoutes() {
         <Route path="/"          element={<Home />}      />
         <Route path="/login"     element={<Login />}     />
         <Route path="/register"  element={<Register />}  />
-        <Route path="/dashboard" element={<Dashboard />} />
-        <Route path="/practice"  element={<Practice />}  />
-        <Route path="/feedback"  element={<Feedback />}  />
-        <Route path="/progress"  element={<Progress />}  />
-        <Route path="/profile"   element={<Profile />}   />
+        <Route path="/dashboard" element={<ProtectedRoute><Dashboard /></ProtectedRoute>} />
+        <Route path="/practice"  element={<ProtectedRoute><Practice /></ProtectedRoute>} />
+        <Route path="/practice/learning/:mudraId" element={<ProtectedRoute><Practice /></ProtectedRoute>} />
+        <Route path="/feedback"  element={<ProtectedRoute><Feedback /></ProtectedRoute>} />
+        <Route path="/progress"  element={<ProtectedRoute><Progress /></ProtectedRoute>} />
+        <Route path="/profile"   element={<ProtectedRoute><Profile /></ProtectedRoute>} />
       </Routes>
     </BrowserRouter>
   );

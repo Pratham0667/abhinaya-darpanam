@@ -4,7 +4,12 @@ from pathlib import Path
 
 import numpy as np
 from pgvector.psycopg2 import register_vector
-from sklearn.metrics import accuracy_score, f1_score, classification_report
+from sklearn.metrics import (
+    accuracy_score,
+    classification_report,
+    confusion_matrix,
+    f1_score,
+)
 
 from app.database.db_connection import get_connection
 
@@ -24,7 +29,7 @@ def load_test_data():
     samples = []
 
     with TEST_FILE.open(
-        "r", newline="", encoding="utf-8"
+        "r", newline="", encoding="utf-8-sig"
     ) as file:
         reader = csv.DictReader(file)
 
@@ -70,7 +75,10 @@ def predict_mudra(cursor, vector):
     predicted_mudra = result[0]
     cosine_distance = float(result[1])
 
-    similarity_score = 1.0 - (cosine_distance / 2.0)
+    similarity_score = max(
+        0.0,
+        min(1.0, 1.0 - cosine_distance)
+    )
 
     return predicted_mudra, similarity_score
 
@@ -157,6 +165,11 @@ def main():
     accepted_predicted = [
         item["predicted"] for item in accepted_predictions
     ]
+    labels = sorted({
+        item["actual"] for item in predictions
+    } | {
+        item["predicted"] for item in predictions
+    })
 
     accepted_macro_f1 = (
         f1_score(
@@ -193,6 +206,20 @@ def main():
                 item["accepted"]
             ])
 
+    matrix_file = OUTPUT_DIR / "final_test_confusion_matrix.csv"
+    matrix = confusion_matrix(
+        [item["actual"] for item in predictions],
+        [item["predicted"] for item in predictions],
+        labels=labels,
+    )
+    with matrix_file.open(
+        "w", newline="", encoding="utf-8"
+    ) as file:
+        writer = csv.writer(file)
+        writer.writerow(["Actual / Predicted", *labels])
+        for label, row in zip(labels, matrix):
+            writer.writerow([label, *row])
+
     print("\n========== FINAL TEST RESULTS ==========")
 
     print("Total test samples:", total)
@@ -221,6 +248,8 @@ def main():
 
     print("\nTest predictions saved to:")
     print(output_file)
+    print("Final test confusion matrix saved to:")
+    print(matrix_file)
 
 
 if __name__ == "__main__":

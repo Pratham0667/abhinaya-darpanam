@@ -48,7 +48,7 @@
 .progress-section-heading h2 { margin: 0; font: 600 17px 'Playfair Display', Georgia, serif; }
 .progress-section-heading p { margin: 5px 0 0; color: #879099; font-size: 10px; }
 .progress-updated { color: #9a8c77; font-size: 9px; }
-.progress-metrics { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-top: 20px; }
+.progress-metrics { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; margin-top: 20px; }
 .progress-metric { min-width: 0; padding: 15px 14px 13px; border: 1px solid #eee7dc; background: #fff; }
 .metric-icon { display: grid; place-items: center; width: 30px; height: 30px; margin-bottom: 11px; border-radius: 9px; font-size: 17px; }
 .metric-icon--gold { background: #f6eddd; color: #b8873b; }
@@ -127,7 +127,6 @@
   .progress-primary-button { min-height: 40px; }
   .progress-overview, .progress-panel { padding: 16px; }
   .progress-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
-  .progress-metric:last-child { grid-column: span 2; }
   .metric-value { font-size: 23px; }
   .progress-section-heading h2 { font-size: 15px; }
   .progress-updated { display: none; }
@@ -135,6 +134,10 @@
   .chart-summary strong { font-size: 22px; }
   .chart-summary > span { font-size: 9px; }
   .progress-lower-grid { grid-template-columns: 1fr; }
+  .recent-practice-row { align-items: flex-start; flex-direction: column; gap: 12px; }
+  .recent-practice-row__result { align-items: flex-start; text-align: left; }
+  .accuracy-history__row { grid-template-columns: 75px minmax(40px, 1fr) 40px; }
+  .accuracy-history__row small { grid-column: 2 / 4; }
   .recommended-list { gap: 8px; }
   .recommended-mudra { padding: 12px 8px; }
   .progress-footer { flex-direction: column; }
@@ -178,6 +181,83 @@
   font-size: 10px;
   line-height: 1.7;
 }
+
+.accuracy-history {
+  display: grid;
+  gap: 16px;
+  margin-top: 26px;
+}
+.accuracy-history__row {
+  display: grid;
+  grid-template-columns: 90px minmax(50px, 1fr) 48px 80px;
+  align-items: center;
+  gap: 10px;
+  color: #78818a;
+  font-size: 10px;
+}
+.accuracy-history__track {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #f0ece5;
+}
+.accuracy-history__track span {
+  display: block;
+  height: 100%;
+  background: #b8873b;
+}
+.accuracy-history__row strong { color: var(--progress-navy); }
+.accuracy-history__row small { color: #9aa1a6; font-size: 9px; }
+.attempt-breakdown {
+  display: grid;
+  gap: 14px;
+  margin-top: 28px;
+}
+.attempt-breakdown div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px;
+  border: 1px solid #eee7dc;
+  color: #78818a;
+  font-size: 11px;
+}
+.attempt-breakdown strong {
+  color: var(--progress-navy);
+  font: 600 18px 'Playfair Display', Georgia, serif;
+}
+.attempt-breakdown__correct strong { color: #4f8a69; }
+.attempt-breakdown__incorrect strong { color: #b76e61; }
+.attempt-breakdown__uncertain strong,
+.attempt-breakdown__no-hand strong { color: #a27a3c; }
+.recent-practice-panel { margin-bottom: 18px; }
+.recent-practice-list { margin-top: 18px; }
+.recent-practice-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 0;
+  border-top: 1px solid #f0e9df;
+}
+.recent-practice-row__main,
+.recent-practice-row__result {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  color: #879099;
+  font-size: 10px;
+}
+.recent-practice-row__main strong { color: var(--progress-navy); font: 600 14px 'Playfair Display', Georgia, serif; }
+.recent-practice-row__result { align-items: flex-end; text-align: right; }
+.recent-practice-row__result small { color: #9aa1a6; }
+.practice-outcome { text-transform: capitalize; }
+.practice-outcome--correct { color: #4f8a69; }
+.practice-outcome--incorrect { color: #b76e61; }
+.practice-outcome--uncertain,
+.practice-outcome--no_attempt,
+.practice-outcome--no_hand_detected { color: #a27a3c; }
+.practice-outcome--recognized { color: #4b7198; }
 .metric-icon__image {
   width: 28px;
   height: 28px;

@@ -80,7 +80,7 @@ def main():
                 batch = []
 
                 with csv_path.open(
-                    "r", newline="", encoding="utf-8"
+                    "r", newline="", encoding="utf-8-sig"
                 ) as file:
                     reader = csv.DictReader(file)
 

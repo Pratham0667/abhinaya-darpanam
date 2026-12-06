@@ -1,4 +1,4 @@
-mudra,finger,train_samples,validation_samples,train_median_deviation,train_95th_percentile,validation_flagged,validation_flagged_percent
+﻿mudra,finger,train_samples,validation_samples,train_median_deviation,train_95th_percentile,validation_flagged,validation_flagged_percent
 Alapadmam,thumb,192,42,0.291967,0.474282,3,7.14
 Alapadmam,index,192,42,0.478395,0.823982,4,9.52
 Alapadmam,middle,192,42,0.358226,0.863779,4,9.52
@@ -99,11 +99,11 @@ Sarpasirsha,index,251,54,0.148645,0.354026,1,1.85
 Sarpasirsha,middle,251,54,0.127657,0.33317,0,0.0
 Sarpasirsha,ring,251,54,0.118831,0.353366,3,5.56
 Sarpasirsha,little,251,54,0.115634,0.43788,3,5.56
-Shanka,thumb,475,101,0.238179,0.490226,5,4.95
-Shanka,index,475,101,0.149643,0.773722,3,2.97
-Shanka,middle,475,101,0.137625,0.87716,4,3.96
-Shanka,ring,475,101,0.152465,0.943626,4,3.96
-Shanka,little,475,101,0.197912,0.941407,2,1.98
+Samdamsha,thumb,475,101,0.238179,0.490226,5,4.95
+Samdamsha,index,475,101,0.149643,0.773722,3,2.97
+Samdamsha,middle,475,101,0.137625,0.87716,4,3.96
+Samdamsha,ring,475,101,0.152465,0.943626,4,3.96
+Samdamsha,little,475,101,0.197912,0.941407,2,1.98
 Shukatundam,thumb,288,62,0.210472,0.436607,4,6.45
 Shukatundam,index,288,62,0.163355,0.689251,4,6.45
 Shukatundam,middle,288,62,0.139843,0.885051,4,6.45

@@ -1,13 +1,13 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router-dom';
-import mudras from '../data/mudras';
 import logo from '../assets/images/Transparent_logo.png';
 import dashboardMark from '../assets/dashboard_images/logo.png';
-import patakaImage from '../assets/dashboard_images/pataka.png';
-import tripatakaImage from '../assets/dashboard_images/tripataka.png';
-import suchiImage from '../assets/dashboard_images/suchi.png';
-import chandrakalaImage from '../assets/dashboard_images/chandrakala.png';
+import MudraReferenceImage from '../components/MudraReferenceImage';
 import authService from '../services/authService';
+import { useAuth } from '../hooks/useAuth';
+import { getProgress } from '../services/progressService';
+import { getMudras } from '../services/recognitionService';
+import { formatPercentage } from '../utils/formatPercentage';
 import './Dashboard.css';
 
 // Inline icon component keeps small navigation and status icons independent of an icon package.
@@ -73,23 +73,26 @@ const navigation = [
 ];
 
 
-const featuredMudraSlugs = ['pataka', 'tripataka', 'suchi', 'chandrakala'];
-// Filter the mudra catalog to keep the dashboard gallery limited to featured examples.
-const featuredMudras = mudras.filter((mudra) => featuredMudraSlugs.includes(mudra.slug));
-
-const mudraImages = {
-  pataka: patakaImage,
-  tripataka: tripatakaImage,
-  suchi: suchiImage,
-  chandrakala: chandrakalaImage,
-};
-
 export default function Dashboard() {
   const navigate = useNavigate();
+  const { logout } = useAuth();
   // Account-menu state and refs support outside-click and Escape-key dismissal.
   const [accountMenuOpen, setAccountMenuOpen] = useState(false);
   const accountMenuRef = useRef(null);
   const mudraGalleryRef = useRef(null);
+  const [backendMudras, setBackendMudras] = useState([]);
+  const [progress, setProgress] = useState(null);
+
+  useEffect(() => {
+    let active = true;
+    getMudras()
+      .then((data) => { if (active) setBackendMudras(data.mudras || []); })
+      .catch(() => {});
+    getProgress()
+      .then((data) => { if (active) setProgress(data.progress); })
+      .catch(() => {});
+    return () => { active = false; };
+  }, []);
   // Read the logged-in user once on render so names and initials come from saved account data.
   const user = authService.getUser();
   const savedName = [
@@ -134,7 +137,7 @@ export default function Dashboard() {
 
   const handleLogout = () => {
     // Clear stored authentication and replace the route so users cannot go back to the dashboard.
-    authService.logout();
+    logout();
     setAccountMenuOpen(false);
     navigate('/login', { replace: true });
   };
@@ -228,13 +231,21 @@ export default function Dashboard() {
               </div>
             </div>
             <div className="db-mudra-grid">
-              {featuredMudras.map((mudra) => (
+              {backendMudras.slice(0, 4).map((mudra) => (
                 <article className="db-mudra-card" key={mudra.slug}>
-                  <div className="db-mudra-icon"><img src={mudraImages[mudra.slug] || dashboardMark} alt={`${mudra.name} mudra`} /></div>
+                  <div className="db-mudra-icon">
+                    <MudraReferenceImage
+                      mudra={mudra}
+                      className="db-mudra-reference-img"
+                      fallbackClassName="db-mudra-reference-fallback"
+                      fallback={<span aria-hidden="true">◎</span>}
+                    />
+                  </div>
                   <h3>{mudra.name}</h3>
                   <Link
                     className="db-mudra-learn"
-                    to={`/practice#mudra-${mudra.slug}`}
+                    to={`/practice/learning/${mudra.id}`}
+                    state={{ targetMudraId: mudra.id, targetMudraName: mudra.name }}
                     aria-label={`Learn ${mudra.name} in the mudra library`}
                   >
                     Learn <Icon name="arrow" size={14}/>
@@ -260,13 +271,21 @@ export default function Dashboard() {
               </button>
             </div>
             <div className="db-gallery-grid">
-              {mudras.map((mudra) => (
+              {backendMudras.map((mudra) => (
                 <article className="db-gallery-card" key={mudra.slug}>
-                  <div className="db-mudra-icon"><img src={mudraImages[mudra.slug] || dashboardMark} alt={`${mudra.name} mudra`} /></div>
+                  <div className="db-mudra-icon">
+                    <MudraReferenceImage
+                      mudra={mudra}
+                      className="db-mudra-reference-img"
+                      fallbackClassName="db-mudra-reference-fallback"
+                      fallback={<span aria-hidden="true">◎</span>}
+                    />
+                  </div>
                   <h3>{mudra.name}</h3>
                   <Link
                     className="db-mudra-learn"
-                    to={`/practice#mudra-${mudra.slug}`}
+                    to={`/practice/learning/${mudra.id}`}
+                    state={{ targetMudraId: mudra.id, targetMudraName: mudra.name }}
                     aria-label={`Learn ${mudra.name} in the mudra library`}
                   >
                     Learn <Icon name="arrow" size={14}/>
@@ -286,10 +305,14 @@ export default function Dashboard() {
                 <span className="db-progress-flower"><img src={dashboardMark} alt="" /></span>
               </div>
               <div className="db-progress-empty">
-                <span className="db-progress-ring"><span>--</span></span>
+                <span className="db-progress-ring">
+                  <span>{progress?.learning_accuracy?.accuracy_percentage == null
+                    ? 'Not enough data yet'
+                    : formatPercentage(progress.learning_accuracy.accuracy_percentage, 'percentage')}</span>
+                </span>
                 <span className="db-progress-copy">
-                  <strong>No practice data yet</strong>
-                  <span>Your learning summary will appear here.</span>
+                  <strong>{progress?.summary?.total_sessions ? 'Learning summary' : 'No practice data yet'}</strong>
+                  <span>{progress?.summary?.completed_sessions ?? 0} completed sessions</span>
                 </span>
               </div>
               <Link className="db-outline-link" to="/progress">View Progress <Icon name="arrow" size={16}/></Link>

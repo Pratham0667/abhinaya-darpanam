@@ -27,7 +27,7 @@ def load_validation_data():
     samples = []
 
     with VALIDATION_FILE.open(
-        "r", newline="", encoding="utf-8"
+        "r", newline="", encoding="utf-8-sig"
     ) as file:
 
         reader = csv.DictReader(file)
@@ -74,8 +74,11 @@ def predict_mudra(cursor, vector):
     predicted_mudra = result[0]
     cosine_distance = float(result[1])
 
-    # Same rescaled score used by vector_store.py
-    similarity_score = 1.0 - (cosine_distance / 2.0)
+    # Cosine similarity for pgvector cosine distance.
+    similarity_score = max(
+        0.0,
+        min(1.0, 1.0 - cosine_distance)
+    )
 
     return predicted_mudra, similarity_score
 

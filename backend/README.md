@@ -1,66 +1,79 @@
-# Abhinaya Darpanam — Backend Starter
+# Abhinaya Darpanam - Backend
 
-A modular Flask backend scaffold for the Bharatanatyam mudra recognition project.
+Flask backend for the Abhinaya Darpanam Bharatanatyam mudra recognition and practice system.
 
-## Current scope
-This starter includes:
-- Flask application factory and development entry point
-- API blueprints for health, mudras, recognition, feedback, and progress
-- Service-layer placeholders for MediaPipe, normalization, matching, and feedback
-- Configuration and environment examples
-- Basic request validation and starter tests
-
-**Database integration is intentionally not implemented yet.** We will review this structure first, then add PostgreSQL + pgvector together.
+The backend uses Supabase PostgreSQL and pgvector. Recognition is landmark similarity matching, not a trained CNN or deep-learning classifier.
 
 ## Setup
-Python 3.10–3.12 is recommended.
 
-```bash
-python -m venv .venv
-# Windows:
-.venv\Scripts\activate
-# macOS/Linux:
-source .venv/bin/activate
+Python 3.11 is recommended.
 
+```powershell
+cd backend
+python -m venv venv
+.\venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-cp .env.example .env
+Copy-Item .env.example .env
+```
+
+Configure placeholder values in `.env`:
+
+- `DATABASE_URL`
+- `SUPABASE_URL`
+- `SUPABASE_ANON_KEY`
+- `ALLOWED_ORIGINS`
+- `SECRET_KEY`
+
+Never commit `.env` or real credentials.
+
+## Run
+
+```powershell
 python run.py
 ```
 
-Server: `http://127.0.0.1:5000`
+The default server is `http://127.0.0.1:5000`.
 
-## Starter endpoints
+## Test
+
+Run tests only from the backend directory:
+
+```powershell
+$env:PYTHONPATH = (Get-Location).Path
+.\venv\Scripts\python.exe -m pytest -v tests\
+```
+
+## API overview
+
 - `GET /api/health`
+- `POST /api/auth/register`
+- `POST /api/auth/login`
 - `GET /api/mudras`
 - `GET /api/mudras/<mudra_id>`
 - `POST /api/recognize`
+- `POST /api/hand-landmarks`
 - `POST /api/feedback`
-- `GET /api/progress`
+- `GET /api/progress` - protected
+- `POST /api/practice/sessions` - protected
+- `GET /api/practice/sessions` - protected
+- `PATCH /api/practice/sessions/<session_id>/complete` - protected
+- `PATCH /api/practice/sessions/<session_id>/cancel` - protected
+- `POST /api/practice/sessions/<session_id>/recognitions` - protected
+- `GET /api/practice/sessions/<session_id>/recognitions` - protected
 
-Recognition and data endpoints currently return clearly marked placeholder responses until their services and database are implemented.
+Protected routes require `Authorization: Bearer <Supabase access token>`.
 
-## Example recognition request
-```json
-{
-  "landmarks": [
-    [0.1, 0.2, 0.0]
-  ]
-}
-```
-The example above is deliberately incomplete; the final recognition API will validate 21 landmarks (x, y, z) after we implement the pipeline.
+## Recognition and feedback
 
-## Project layout
-```text
-backend/
-  app/
-    routes/       Flask blueprints
-    services/     Recognition and feedback logic
-    utils/        Input validation helpers
-  tests/
-  .env.example
-  requirements.txt
-  run.py
-```
+- Accepts exactly 21 MediaPipe landmarks with numeric `x`, `y`, and `z` values.
+- Normalizes by wrist centering and scale normalization.
+- Searches training embeddings only.
+- Uses cosine similarity and the existing `CONFIDENCE_THRESHOLD = 0.99`.
+- Learning mode feedback uses the selected target mudra.
+- Free-practice feedback uses the predicted mudra.
 
-## Next milestone
-Review the folder structure and endpoint names. After you approve them, we will design the PostgreSQL schema, enable pgvector, and implement the database connection and repository layer.
+Similarity is not a calibrated probability.
+
+## Database
+
+The existing Supabase database is the source of truth. `app/database/schema.sql` is only a placeholder and must not be used to recreate or migrate the database.
