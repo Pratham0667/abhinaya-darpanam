@@ -1,41 +1,37 @@
-// API base configuration
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:5000';
 
-/**
- * Generic fetch wrapper with JSON handling and error normalisation.
- */
+// Sends API requests and normalizes JSON, text, HTTP, and authentication errors.
 async function request(endpoint, options = {}) {
-  const url = `${API_BASE_URL}${endpoint}`;
-
-  const config = {
-    headers: {
-      'Content-Type': 'application/json',
-      ...options.headers,
-    },
-    ...options,
+  // Start with JSON headers and merge any caller-specific headers.
+  const headers = {
+    'Content-Type': 'application/json',
+    ...options.headers,
   };
-
-  // Attach JWT token from localStorage (key: 'ad_token') if present
   const token = localStorage.getItem('ad_token');
+
   if (token) {
-    config.headers['Authorization'] = `Bearer ${token}`;
+    headers.Authorization = `Bearer ${token}`;
   }
 
-  const response = await fetch(url, config);
+  const response = await fetch(`${API_BASE_URL}${endpoint}`, {
+    ...options,
+    headers,
+  });
+  const responseText = await response.text();
+  let data = {};
 
-  let data;
-  try {
-    data = await response.json();
-  } catch {
-    data = {};
+  // Accept JSON responses normally and fall back to a plain-text message for other responses.
+  if (responseText) {
+    try {
+      data = JSON.parse(responseText);
+    } catch {
+      data = { message: responseText };
+    }
   }
 
   if (!response.ok) {
-    const message =
-      data?.message ||
-      data?.detail ||
-      `Request failed with status ${response.status}`;
-    const error = new Error(message);
+    // Attach status and response data to the error for handlers that need specific API failures.
+    const error = new Error(data.message || data.detail || `Request failed with status ${response.status}`);
     error.status = response.status;
     error.data = data;
     throw error;
@@ -44,26 +40,14 @@ async function request(endpoint, options = {}) {
   return data;
 }
 
-export const api = {
-  get: (endpoint, options = {}) =>
-    request(endpoint, { method: 'GET', ...options }),
-
+const api = {
+  // Short HTTP method helpers keep endpoint calls consistent throughout the frontend.
+  get: (endpoint, options = {}) => request(endpoint, { ...options, method: 'GET' }),
   post: (endpoint, body, options = {}) =>
-    request(endpoint, {
-      method: 'POST',
-      body: JSON.stringify(body),
-      ...options,
-    }),
-
+    request(endpoint, { ...options, method: 'POST', body: JSON.stringify(body) }),
   put: (endpoint, body, options = {}) =>
-    request(endpoint, {
-      method: 'PUT',
-      body: JSON.stringify(body),
-      ...options,
-    }),
-
-  delete: (endpoint, options = {}) =>
-    request(endpoint, { method: 'DELETE', ...options }),
+    request(endpoint, { ...options, method: 'PUT', body: JSON.stringify(body) }),
+  delete: (endpoint, options = {}) => request(endpoint, { ...options, method: 'DELETE' }),
 };
 
 export default api;

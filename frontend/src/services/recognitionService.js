@@ -1,1 +1,1 @@
-// TODO: Implement recognitionService.js
+// Placeholder for mudra-image recognition API operations.

@@ -1,1 +1,1 @@
-// TODO: Implement useAuth.js
+// Placeholder for an authentication hook; useAuth currently lives in AuthContext.jsx.

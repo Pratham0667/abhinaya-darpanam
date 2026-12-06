@@ -1,1 +1,1 @@
-// TODO: Implement ProgressContext.jsx
+// Placeholder for shared practice-progress state across components.

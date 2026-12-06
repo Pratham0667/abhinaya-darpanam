@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
+/* Global document defaults shared by every route. */
 :root {
   font-family: Inter, system-ui, sans-serif;
 }

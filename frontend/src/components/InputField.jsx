@@ -1,1 +1,1 @@
-// TODO: Implement InputField.jsx
+// Placeholder for a reusable labeled form input.

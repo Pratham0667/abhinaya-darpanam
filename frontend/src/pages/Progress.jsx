@@ -7,6 +7,7 @@ import practiceImages from '../assets/progress_images/practice.png';
 import sessionImages from '../assets/progress_images/session.png';
 import './Progress.css';
 
+// Summary cards and chart data shown in the progress overview.
 const overviewItems = [
   {
     label: 'Mudras learned',
@@ -90,6 +91,7 @@ export default function Progress() {
           </div>
 
           <div className="progress-metrics">
+            {/* Render each metric from shared overview data instead of duplicating markup. */}
             {overviewItems.map((item) => (
               <article className="progress-metric" key={item.label}>
                 <div className={`metric-icon metric-icon--${item.tone}`}>
@@ -108,6 +110,7 @@ export default function Progress() {
         </section>
 
         <div className="progress-analytics-grid">
+          {/* Empty states keep the chart areas visible until real session data is available. */}
           <section className="progress-panel accuracy-panel" aria-labelledby="accuracy-heading">
             <div className="progress-section-heading">
               <div>

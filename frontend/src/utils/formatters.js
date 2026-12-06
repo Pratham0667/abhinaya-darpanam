@@ -1,1 +1,1 @@
-// TODO: Implement formatters.js
+// Placeholder for shared display-formatting helpers.
